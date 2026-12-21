@@ -1,0 +1,7 @@
+[
+ {"q":"Quelle est la valeur actuelle de 110 € reçus dans un an, avec un taux d'actualisation de 10 % ?","options":["99 €","100 €","110 €","121 €"],"answer":1,"explain":"110 ÷ 1,10 = 100 €."},
+ {"q":"Qu'est-ce que le TRI ?","options":["Le rendement de la première année","Le taux d'actualisation qui annule la VAN","Le taux de sortie","La moyenne des loyers"],"answer":1,"explain":"Le TRI est le taux pour lequel la somme des flux actualisés, prix d'achat compris, est nulle."},
+ {"q":"Loyer de l'année suivant la revente : 2 M€. Taux de sortie : 5 %. Quelle est la valeur de sortie hors droits ?","options":["10 M€","40 M€","25 M€","50 M€"],"answer":1,"explain":"2 ÷ 5 % = 40 M€."},
+ {"q":"Un modèle passe le taux de sortie de 5,00 % à 4,50 %, tout le reste égal. Qu'arrive-t-il au TRI ?","options":["Il baisse","Il monte, car la valeur de revente augmente","Il ne change pas","Il devient négatif"],"answer":1,"explain":"Un taux de sortie plus bas signifie un prix de revente plus élevé, donc un TRI plus haut. C'est pourquoi il faut le justifier."},
+ {"q":"Le rendement de l'immeuble est de 5 % et la dette coûte 6 %. Que fait la dette au TRI des fonds propres ?","options":["Elle l'augmente","Elle le diminue : levier négatif","Elle ne change rien","Elle l'annule"],"answer":1,"explain":"Quand la dette coûte plus que ce que rapporte l'actif, chaque euro emprunté réduit le rendement des fonds propres."}
+]

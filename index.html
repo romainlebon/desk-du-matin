@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'none'; form-action 'none'; base-uri 'self'">
+<title>Desk du matin</title>
+<meta name="description" content="Fiches, séances et quiz d'entraînement sur les fonds immobiliers, les taux, la valorisation et la dette. Contenu issu de sources publiques.">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230d7680'/%3E%3Ctext x='16' y='23' font-family='Georgia' font-size='20' font-weight='700' fill='white' text-anchor='middle'%3ED%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+<a class="skip" href="#view">Aller au contenu</a>
+<header class="mast">
+  <div class="in">
+    <div class="mtop">
+      <span id="mDate"></span>
+      <span class="who"><span>Série <b id="hStreak">0</b> j</span><span>Séances <b id="hDone">0</b></span><span>Fiches lues <b id="hRead">0</b></span><span><b id="hXp">0</b> pts</span></span>
+    </div>
+    <a class="brand" href="#/">Desk du matin</a>
+    <form class="sbar" id="sform" role="search">
+      <input id="sq" type="search" placeholder="Chercher une notion : LTV, valeur de reconstitution, Euribor…" aria-label="Rechercher" autocomplete="off">
+      <button class="btn pri" type="submit">Chercher</button>
+    </form>
+    <nav aria-label="Sections"><div class="tabs" id="tabs">
+      <a href="#/" data-t="accueil">Accueil</a>
+      <a href="#/seances" data-t="seances">Séances</a>
+      <a href="#/fiches" data-t="fiches">Encyclopédie</a>
+      <a href="#/glossaire" data-t="glossaire">Glossaire</a>
+      <a href="#/taux" data-t="taux">Taux et repères</a>
+      <a href="#/revision" data-t="revision">Révision</a>
+      <a href="#/parcours" data-t="parcours">Parcours</a>
+    </div></nav>
+  </div>
+</header>
+<main class="in" id="view" tabindex="-1"><p class="note">Chargement…</p></main>
+<footer class="foot in">
+  <p>Contenu pédagogique rédigé à partir de sources publiques citées sur chaque page (ASPIM, AMF, BCE, Légifrance, études de marché publiées). Aucune donnée interne d'entreprise. Les chiffres de marché sont datés : vérifiez-les avant de les réutiliser.</p>
+  <p>Votre progression reste dans ce navigateur (stockage local). Rien n'est envoyé nulle part. <a href="#/parcours">Sauvegarder ou restaurer</a>.</p>
+</footer>
+<script src="data/bundle.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

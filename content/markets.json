@@ -1,0 +1,78 @@
+[
+ {
+  "asOf": "2026-09-30",
+  "id": "collecte-scpi",
+  "label": "Collecte nette des SCPI",
+  "order": 5,
+  "period": "3e trimestre 2026 (cumul 2026 : 3 141 M€)",
+  "published": "2026-10",
+  "source": "ASPIM, Les fonds immobiliers grand public, 3T 2026",
+  "url": "https://www.aspim.fr/",
+  "value": "922 M€",
+  "what": "Souscriptions moins retraits sur le trimestre : -17,1 % sur un an (1,11 Md€ au 3T 2025). La collecte brute n'est que de 1 158 M€, soit 1,4 % de la capitalisation."
+ },
+ {
+  "asOf": "2026-09-30",
+  "id": "parts-attente-scpi",
+  "label": "Parts de SCPI en attente de retrait",
+  "num": null,
+  "order": 6,
+  "period": "Au 30 septembre 2026",
+  "published": "2026-10",
+  "source": "ASPIM, Les fonds immobiliers grand public, 3T 2026",
+  "url": "https://www.aspim.fr/",
+  "value": "2,55 %",
+  "what": "2 059 M€ de parts que leurs porteurs veulent vendre sans trouver d'acheteur, rapportés à une capitalisation de 80,1 Md€ (-8,9 % sur un an). C'est le thermomètre de la liquidité des SCPI."
+ },
+ {
+  "asOf": "2026-09-30",
+  "id": "prime-bureaux-qca",
+  "label": "Taux prime bureaux Paris QCA",
+  "num": 4.375,
+  "order": 1,
+  "period": "Fin du 3e trimestre 2026",
+  "published": "2026-10-06",
+  "source": "JLL, investissement en France au 3T 2026",
+  "url": "https://www.jll.com/fr-fr/newsroom/investissement-immobilier-france-t3-2026",
+  "value": "4,25 à 4,50 %",
+  "what": "Le rendement auquel se vendent les meilleurs immeubles de bureaux du quartier central des affaires parisien. C'est le plancher du marché : tout le reste se compare à lui."
+ },
+ {
+  "asOf": "2026-09-30",
+  "id": "prime-commerce",
+  "label": "Taux prime commerce de pied d'immeuble",
+  "num": 4.25,
+  "order": 3,
+  "period": "Fin du 3e trimestre 2026",
+  "published": "2026-10-06",
+  "source": "JLL, investissement en France au 3T 2026",
+  "url": "https://www.jll.com/fr-fr/newsroom/investissement-immobilier-france-t3-2026",
+  "value": "4,25 %",
+  "what": "Le rendement des meilleures boutiques sur les grandes artères commerçantes (rue Saint-Honoré, avenue Montaigne)."
+ },
+ {
+  "asOf": "2026-09-30",
+  "id": "prime-logistique",
+  "label": "Taux prime logistique France",
+  "num": 5.15,
+  "order": 2,
+  "period": "Fin du 3e trimestre 2026",
+  "published": "2026-10-06",
+  "source": "JLL, investissement en France au 3T 2026",
+  "url": "https://www.jll.com/fr-fr/newsroom/investissement-immobilier-france-t3-2026",
+  "value": "5,15 %",
+  "what": "Le rendement des meilleurs entrepôts. Plus haut que les bureaux QCA car les loyers montent moins vite et le risque d'obsolescence est plus fort."
+ },
+ {
+  "asOf": "2026-09-30",
+  "id": "volumes-france",
+  "label": "Volumes investis en immobilier d'entreprise en France",
+  "order": 4,
+  "period": "Cumul de janvier à septembre 2026",
+  "published": "2026-10-06",
+  "source": "JLL, investissement en France au 3T 2026",
+  "url": "https://www.jll.com/fr-fr/newsroom/investissement-immobilier-france-t3-2026",
+  "value": "10,3 Md€",
+  "what": "Ce qui a été acheté en bureaux, commerces, logistique, locaux d'activité et santé. JLL parle d'une légère reprise sur un an, portée par moins de 10 opérations de plus de 100 M€ qui font la moitié du volume."
+ }
+]

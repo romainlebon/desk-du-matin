@@ -1,0 +1,106 @@
+{
+ "intro": "Cinq étapes par jour, toujours dans le même ordre : les taux, l'actualité, une lecture, un concept avec un exercice chiffré, puis un quiz. Chaque jour de la semaine a sa couleur, et chaque semaine un thème. En treize semaines vous aurez fait le tour de ce qu'un analyste en investissement doit savoir expliquer sans notes, de la politique monétaire jusqu'à la signature d'une transaction.",
+ "rhythm": [
+  {
+   "day": "Lundi",
+   "focus": "Les fonds : SCPI, OPCI, sociétés civiles, foncières. Lecture d'un document de l'ASPIM ou d'un rapport annuel."
+  },
+  {
+   "day": "Mardi",
+   "focus": "Politique monétaire : BCE, Fed, Banque d'Angleterre, inflation, agenda des banques centrales, et comment chaque décision se transmet aux taux, à la dette et aux valeurs immobilières."
+  },
+  {
+   "day": "Mercredi",
+   "focus": "Valorisation : un calcul à faire à la main (rendement, DCF, TRI, valeur de part)."
+  },
+  {
+   "day": "Jeudi",
+   "focus": "Marché de l'investissement : transactions de la semaine, études des brokers."
+  },
+  {
+   "day": "Vendredi",
+   "focus": "Règles et structuration, puis quiz de révision de la semaine."
+  }
+ ],
+ "start": "2026-12-21",
+ "weeks": [
+  {
+   "goal": "Savoir dire en une phrase ce qui distingue SCPI, OPCI, OPPCI, société civile, SIIC et club deal, et qui investit dans quoi.",
+   "key": "vehicules",
+   "n": 1,
+   "title": "Les véhicules"
+  },
+  {
+   "goal": "Valeur comptable, valeur d'expertise, valeur de réalisation, valeur de reconstitution, prix de part : passer de l'une à l'autre.",
+   "key": "valeurs",
+   "n": 2,
+   "title": "Les valeurs"
+  },
+  {
+   "goal": "Collecte, retraits, parts en attente, fonds de remboursement, suspension de variabilité, marché secondaire.",
+   "key": "liquidite",
+   "n": 3,
+   "title": "La liquidité des fonds"
+  },
+  {
+   "goal": "Mandat et outils de la BCE et de la Fed : taux directeurs, forward guidance, achats et réductions de bilan, inflation. Puis la chaîne de transmission : taux directeur, taux de marché, coût de la dette, taux de rendement exigé, valeurs.",
+   "key": "monetaire",
+   "n": 4,
+   "title": "La politique monétaire"
+  },
+  {
+   "goal": "€STR, Euribor, swaps, OAT, Bund, courbe des taux : lire les taux de marché et en déduire le coût de la dette d'un investisseur.",
+   "key": "taux",
+   "n": 5,
+   "title": "Les taux de marché"
+  },
+  {
+   "goal": "Rendement initial net, rendement potentiel, taux prime, droits de mutation, prime de risque.",
+   "key": "rendements",
+   "n": 6,
+   "title": "Les rendements"
+  },
+  {
+   "goal": "Construire un flux sur dix ans, choisir un taux d'actualisation et un taux de sortie, lire un TRI avec et sans dette.",
+   "key": "dcf",
+   "n": 7,
+   "title": "DCF et TRI"
+  },
+  {
+   "goal": "LTV, ICR, DSCR, covenants, marge, couverture de taux, effet de levier positif ou négatif.",
+   "key": "dette",
+   "n": 8,
+   "title": "La dette"
+  },
+  {
+   "goal": "Bail 3-6-9, ILAT et ILC, WALB et WALT, franchises, taux d'occupation financier, réversion.",
+   "key": "baux",
+   "n": 9,
+   "title": "Les baux"
+  },
+  {
+   "goal": "Bureaux, commerce, logistique, résidentiel, hôtellerie, santé : les moteurs de valeur et les risques de chacune.",
+   "key": "actifs",
+   "n": 10,
+   "title": "Les classes d'actifs"
+  },
+  {
+   "goal": "Du teaser à l'acte : NDA, data room, offre indicative, exclusivité, due diligence, promesse, signature.",
+   "key": "process",
+   "n": 11,
+   "title": "Le déroulé d'une transaction"
+  },
+  {
+   "goal": "Vente d'actif ou de titres, SCI, OPPCI, droits et fiscalité, garanties de passif.",
+   "key": "structuration",
+   "n": 12,
+   "title": "La structuration"
+  },
+  {
+   "goal": "SFDR, taxonomie, décret tertiaire, AIFM, rôle de l'AMF.",
+   "key": "esg",
+   "n": 13,
+   "title": "ESG et réglementation"
+  }
+ ]
+}

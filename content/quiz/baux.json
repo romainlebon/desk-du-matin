@@ -1,0 +1,7 @@
+[
+ {"q":"Dans un bail commercial 3-6-9 classique, quand le locataire peut-il partir ?","options":["Quand il veut, avec un mois de préavis","À la fin de chaque période de trois ans, avec six mois de préavis","Seulement au bout de neuf ans","Jamais avant douze ans"],"answer":1,"explain":"C'est la faculté de résiliation triennale, sauf si le bail prévoit une durée ferme plus longue."},
+ {"q":"Quel indice sert en général à indexer le loyer d'un bureau ?","options":["L'ILC","L'ILAT","L'IRL","L'indice des prix à la consommation"],"answer":1,"explain":"ILAT pour les activités tertiaires (bureaux, entrepôts), ILC pour les commerces, IRL pour les logements."},
+ {"q":"Bail de 4 ans fermes à 400 k€ par an avec 6 mois de franchise. Quel est le loyer économique annuel ?","options":["400 k€","350 k€","300 k€","375 k€"],"answer":1,"explain":"48 mois dont 42 payés : 400 × 42 ÷ 48 = 350 k€."},
+ {"q":"Deux locataires : 800 k€ de loyer avec 1 an avant break, 200 k€ avec 6 ans. Quel est le WALB ?","options":["3,5 ans","2,0 ans","1,0 an","6,0 ans"],"answer":1,"explain":"(800 × 1 + 200 × 6) ÷ 1 000 = 2,0 ans. La moyenne simple (3,5 ans) ignore le poids des loyers."},
+ {"q":"Un immeuble est entièrement occupé, mais le TOF n'est que de 85 %. Quelle explication est la plus probable ?","options":["Des locaux vides","Des franchises de loyer en cours","Une erreur de calcul","Une hausse de l'ILAT"],"answer":1,"explain":"Le TOF compare les loyers facturés aux loyers potentiels : une franchise fait baisser le TOF même avec des locaux occupés."}
+]

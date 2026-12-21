@@ -1,0 +1,7 @@
+[
+ {"q":"Immeuble valant 80 M€, dette de 48 M€. Quelle est la LTV ?","options":["48 %","60 %","40 %","167 %"],"answer":1,"explain":"48 ÷ 80 = 60 %."},
+ {"q":"Loyer net 6 M€, dette de 60 M€ à 5 %. Quel est l'ICR ?","options":["1,0x","2,0x","3,0x","0,5x"],"answer":1,"explain":"Intérêts = 60 × 5 % = 3 M€. ICR = 6 ÷ 3 = 2,0x."},
+ {"q":"Dette de 45 M€, covenant de LTV maximale à 65 %. À partir de quelle valeur l'emprunteur est-il en défaut ?","options":["69,2 M€","65,0 M€","29,3 M€","45,0 M€"],"answer":0,"explain":"45 ÷ 65 % = 69,2 M€. En dessous, la LTV dépasse 65 %."},
+ {"q":"Un emprunteur à taux variable veut se protéger d'une hausse de l'Euribor tout en profitant d'une éventuelle baisse. Que fait-il ?","options":["Un swap","Un cap","Rien","Un remboursement anticipé"],"answer":1,"explain":"Le cap plafonne le taux contre une prime ; si l'Euribor baisse, l'emprunteur en profite. Le swap fige le taux dans les deux sens."},
+ {"q":"Immeuble de 100 M€ rapportant 5 M€, dette de 60 M€ à 7 %. Quel est le rendement des fonds propres ?","options":["5,0 %","2,0 %","1,5 %","8,0 %"],"answer":1,"explain":"Intérêts = 4,2 M€. (5 − 4,2) ÷ 40 = 2,0 %. Levier négatif : la dette à 7 % coûte plus que l'immeuble ne rapporte (5 %)."}
+]

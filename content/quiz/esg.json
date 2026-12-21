@@ -1,0 +1,7 @@
+[
+ {"q":"À partir de quelle surface tertiaire le décret tertiaire s'applique-t-il ?","options":["500 m²","1 000 m²","5 000 m²","10 000 m²"],"answer":1,"explain":"Bâtiments ou ensembles à usage tertiaire de 1 000 m² ou plus."},
+ {"q":"Quelle baisse de consommation d'énergie le décret tertiaire fixe-t-il pour 2030 ?","options":["−20 %","−40 %","−50 %","−60 %"],"answer":1,"explain":"−40 % en 2030, −50 % en 2040, −60 % en 2050, par rapport à une année de référence."},
+ {"q":"Un fonds qui a un objectif d'investissement durable relève de quel article de SFDR ?","options":["Article 6","Article 8","Article 9","Article 12"],"answer":2,"explain":"Article 9 = objectif d'investissement durable. Article 8 = promotion de caractéristiques environnementales ou sociales."},
+ {"q":"Depuis quand les logements classés G au DPE ne peuvent-ils plus être mis en location (nouveaux baux) ?","options":["2023","2025","2028","2034"],"answer":1,"explain":"G depuis 2025, F à partir de 2028, E à partir de 2034 (loi Climat et résilience)."},
+ {"q":"Quel est le rôle de l'AMF pour une SCPI ?","options":["Elle fixe le prix des parts","Elle agrée la société de gestion et le produit, et contrôle le respect des règles","Elle garantit le capital","Elle expertise les immeubles"],"answer":1,"explain":"L'AMF agrée et contrôle. Les expertises sont faites par des experts indépendants, et le capital n'est jamais garanti."}
+]

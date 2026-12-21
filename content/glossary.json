@@ -1,0 +1,450 @@
+[
+ {
+  "id": "acte-en-main",
+  "date": "2026-12-21",
+  "definition": "Prix d'un immeuble droits de mutation et frais d'acquisition inclus : ce que l'acheteur décaisse au total. Le prix hors droits est ce que touche le vendeur.",
+  "example": "La SCPI Cristal Care achète deux centres de soins aux États-Unis pour 27,2 M$ acte en main.",
+  "term": "Acte en main (AEM)",
+  "theme": "rendements"
+ },
+ {
+  "id": "apport-par-fusion",
+  "date": "2026-12-18",
+  "definition": "Entrée d'un immeuble dans le patrimoine d'un fonds parce que le fonds qui le détenait a été absorbé, et non parce qu'il a été acheté. La date d'entrée est celle de la fusion.",
+  "example": "Un immeuble acheté en 1986 par une SCPI absorbée en 2012 apparaît avec les deux dates dans le rapport annuel.",
+  "term": "Apport par fusion",
+  "theme": "vehicules"
+ },
+ {
+  "id": "capital-variable",
+  "date": "2026-12-18",
+  "definition": "SCPI qui émet et annule des parts en continu. Un porteur sort par retrait, au prix de retrait fixé par le gérant, à condition qu'une souscription vienne compenser sa sortie.",
+  "example": "Sans nouvelle souscription en face, la demande rejoint la file des parts en attente.",
+  "term": "SCPI à capital variable",
+  "theme": "liquidite"
+ },
+ {
+  "id": "ecart-oat-bund",
+  "date": "2026-12-18",
+  "definition": "Différence entre le taux à 10 ans de la France et celui de l'Allemagne, en points de base. Il mesure le risque que les marchés attachent à la dette française.",
+  "example": "OAT 4,49 %, Bund 3,14 % : écart de 135 pb.",
+  "term": "Écart OAT-Bund (spread)",
+  "theme": "taux"
+ },
+ {
+  "id": "euribor",
+  "date": "2026-12-18",
+  "definition": "Taux moyen auquel les grandes banques de la zone euro se prêtent entre elles, publié chaque jour pour plusieurs durées (1 semaine à 12 mois). L'Euribor 3 mois est l'indice de la plupart des prêts immobiliers à taux variable.",
+  "example": "Prêt à Euribor 3 mois + 180 pb : avec un Euribor à 2,93 %, la dette coûte 4,73 % avant couverture.",
+  "term": "Euribor",
+  "theme": "taux"
+ },
+ {
+  "id": "fpci",
+  "date": "2026-12-21",
+  "definition": "Fonds fermé à durée fixée, réservé aux investisseurs professionnels ou avertis (100 000 € minimum en pratique). En immobilier, il porte des opérations de transformation : acheter, restructurer, revendre. Pas de retrait avant la fin du fonds.",
+  "example": "Perial Suites Value : 6 ans, prorogeable deux fois d'un an, objectif de 11 % net par an non garanti.",
+  "term": "FPCI (fonds professionnel de capital investissement)",
+  "theme": "vehicules"
+ },
+ {
+  "id": "gre-a-gre",
+  "date": "2026-12-18",
+  "definition": "Vente conclue directement entre deux parties, hors marché organisé, à un prix librement négocié. Pour des parts de SCPI : cession directe entre un porteur et un acheteur qu'il a trouvé lui-même.",
+  "example": "Un porteur pressé cède ses parts à un proche avec 15 % de décote, sans passer par le carnet d'ordres.",
+  "term": "Gré à gré",
+  "theme": "liquidite"
+ },
+ {
+  "id": "ltv",
+  "date": "2026-12-18",
+  "definition": "Dette rapportée à la valeur des actifs. Quand les valeurs baissent, la LTV monte toute seule, même sans nouvel emprunt.",
+  "example": "60 M€ de dette sur un immeuble de 100 M€ : LTV de 60 %. Si l'immeuble tombe à 85 M€, elle passe à 71 %.",
+  "term": "LTV (loan to value)",
+  "theme": "dette"
+ },
+ {
+  "id": "marche-secondaire",
+  "date": "2026-12-18",
+  "definition": "Carnet d'ordres tenu par la société de gestion où acheteurs et vendeurs de parts déjà émises sont confrontés périodiquement. Le prix d'exécution est celui qui permet d'échanger le plus de parts.",
+  "example": "C'est le mode normal des SCPI à capital fixe, et le mode de secours des SCPI à capital variable suspendues.",
+  "term": "Marché secondaire (SCPI)",
+  "theme": "liquidite"
+ },
+ {
+  "id": "oat",
+  "date": "2026-12-18",
+  "definition": "Obligation assimilable du Trésor : la dette à moyen et long terme de l'État français. Le rendement de l'OAT 10 ans sert de taux sans risque en France.",
+  "example": "OAT 10 ans à 4,49 % : un immeuble à 4,93 % n'offre que 44 pb de prime.",
+  "term": "OAT",
+  "theme": "taux"
+ },
+ {
+  "id": "off-market",
+  "date": "2026-12-18",
+  "definition": "Vente d'un immeuble sans mise en concurrence publique : le vendeur ou son conseil approche un petit nombre d'acquéreurs, parfois un seul. C'est l'équivalent du gré à gré pour les actifs.",
+  "example": "Un fonds qui doit vendre vite et discrètement confie un mandat off-market à un broker auprès de trois investisseurs ciblés.",
+  "term": "Off-market",
+  "theme": "process"
+ },
+ {
+  "id": "opci",
+  "date": "2026-12-18",
+  "definition": "Organisme de placement collectif immobilier ouvert au grand public. Il détient de l'immobilier (au moins 60 %), des actifs financiers et une poche de liquidité, et calcule une valeur liquidative régulière.",
+  "example": "Les OPCI distribués en assurance vie affichent une valeur liquidative tous les quinze jours.",
+  "term": "OPCI",
+  "theme": "vehicules"
+ },
+ {
+  "id": "oppci",
+  "date": "2026-12-18",
+  "definition": "OPCI professionnel, réservé aux investisseurs professionnels ou assimilés. Règles plus souples sur l'endettement, la liquidité et la composition de l'actif ; c'est le véhicule réglementé le plus utilisé par les institutionnels en France.",
+  "example": "Un investisseur étranger loge un immeuble parisien dans un OPPCI détenu à 100 %.",
+  "term": "OPPCI",
+  "theme": "vehicules"
+ },
+ {
+  "id": "point-de-base",
+  "date": "2026-12-18",
+  "definition": "Un centième de point de pourcentage : 1 pb = 0,01 %. On l'utilise pour parler des variations de taux sans ambiguïté.",
+  "example": "Un taux qui passe de 4,40 % à 4,49 % a pris 9 pb. Une hausse de la BCE d'un quart de point, c'est 25 pb.",
+  "term": "Point de base (pb)",
+  "theme": "taux"
+ },
+ {
+  "id": "prime-de-risque",
+  "date": "2026-12-18",
+  "definition": "Écart entre le rendement d'un actif immobilier et le taux sans risque (OAT ou Bund 10 ans). Elle rémunère l'illiquidité, la vacance, l'obsolescence et le risque locatif.",
+  "example": "Rendement 4,93 % moins OAT 4,49 % = 44 pb de prime.",
+  "term": "Prime de risque immobilière",
+  "theme": "rendements"
+ },
+ {
+  "id": "siic",
+  "date": "2026-12-21",
+  "definition": "Foncière cotée en Bourse. Elle ne paie pas d'impôt sur les sociétés sur ses loyers, à condition d'en distribuer au moins 95 % à ses actionnaires, et 70 % de ses plus-values de cession.",
+  "example": "Le prix d'une SIIC est fixé chaque jour par la Bourse : il peut s'écarter fortement de la valeur d'expertise de ses immeubles.",
+  "term": "SIIC (société d'investissement immobilier cotée)",
+  "theme": "vehicules"
+ },
+ {
+  "id": "societe-civile-en-unites-de-compte",
+  "date": "2026-12-21",
+  "definition": "Société civile à capital variable vendue dans les contrats d'assurance vie. Elle détient des immeubles et surtout des parts d'autres fonds (SCPI, OPCI), et publie une valeur liquidative régulière.",
+  "example": "Au 30 septembre 2026, les sociétés civiles pèsent 19,9 Md€ d'actif net, avec une performance de -3 % depuis le début de l'année (ASPIM).",
+  "term": "Société civile en unités de compte (SC en UC)",
+  "theme": "vehicules"
+ },
+ {
+  "id": "suspension-de-variabilite",
+  "date": "2026-12-18",
+  "definition": "Décision de figer le capital d'une SCPI à capital variable quand les retraits ne sont plus compensés. Les retraits s'arrêtent et les parts s'échangent sur un marché secondaire par confrontation des ordres, sans prix garanti.",
+  "example": "Avec 8 % de parts en attente, un gérant peut préférer cette voie plutôt que de vendre des immeubles dans l'urgence.",
+  "term": "Suspension de variabilité",
+  "theme": "liquidite"
+ },
+ {
+  "id": "taux-de-depot-bce",
+  "date": "2026-12-18",
+  "definition": "Taux que la BCE verse aux banques sur l'argent qu'elles déposent chez elle pour 24 heures. C'est le taux directeur qui pilote les taux courts de la zone euro.",
+  "example": "Relevé de 2,50 % à 2,75 % le 17 décembre 2026, avec effet le 23.",
+  "term": "Taux de dépôt (BCE)",
+  "theme": "taux"
+ },
+ {
+  "id": "valeur-de-realisation",
+  "date": "2026-12-18",
+  "definition": "Valeur vénale des immeubles à dire d'expert, plus les autres actifs, moins les dettes. C'est l'actif net réévalué de la SCPI, ce que les porteurs toucheraient si tout était vendu au prix d'expertise.",
+  "example": "Accès Valeur Pierre : environ 1 496 M€ de valeur de réalisation pour 1 743 M€ de patrimoine, la différence étant surtout la dette.",
+  "term": "Valeur de réalisation",
+  "theme": "valeurs"
+ },
+ {
+  "id": "valeur-de-reconstitution",
+  "date": "2026-12-18",
+  "definition": "Valeur de réalisation augmentée des frais qu'il faudrait payer pour reconstituer le patrimoine (droits d'acquisition, commission de souscription). Elle sert de base au prix de souscription des parts de SCPI.",
+  "example": "Reconstitution à 320 € : le prix de part peut aller de 288 € à 352 € sans justification auprès de l'AMF.",
+  "term": "Valeur de reconstitution",
+  "theme": "valeurs"
+ },
+ {
+  "id": "valeur-de-retrait",
+  "term": "Prix de retrait",
+  "definition": "Ce que touche l'associé d'une SCPI à capital variable qui sort : prix de souscription moins la commission de souscription.",
+  "example": "Prix de souscription 250 €, commission 10 % : prix de retrait 225 €.",
+  "theme": "valeurs"
+ },
+ {
+  "id": "taux-de-distribution",
+  "term": "Taux de distribution (SCPI)",
+  "definition": "Dividende brut versé dans l'année, avant prélèvements fiscaux, divisé par le prix de souscription au 1er janvier. Définition ASPIM depuis 2022.",
+  "example": "12 € versés pour une part à 240 € : 5,0 %.",
+  "theme": "rendements"
+ },
+ {
+  "id": "rendement-initial-net",
+  "term": "Rendement initial net",
+  "definition": "Loyer net annuel divisé par le prix d'acquisition acte en main.",
+  "example": "1,2 M€ de loyer net pour 25,8 M€ AEM : 4,65 %.",
+  "theme": "rendements"
+ },
+ {
+  "id": "taux-prime",
+  "term": "Taux prime",
+  "definition": "Rendement auquel se vendent les meilleurs immeubles d'un marché donné. C'est le plancher des rendements de ce marché.",
+  "example": "Bureaux Paris QCA : 4,25 à 4,50 % fin septembre 2026 selon JLL.",
+  "theme": "rendements"
+ },
+ {
+  "id": "reversion",
+  "term": "Réversion",
+  "definition": "Écart entre le loyer en place et le loyer de marché. Positive si le loyer peut monter à la relocation.",
+  "example": "Loyer en place 400 €/m², marché 450 €/m² : réversion positive de 12,5 %.",
+  "theme": "baux"
+ },
+ {
+  "id": "hors-droits",
+  "term": "Hors droits (HD)",
+  "definition": "Prix net vendeur, sans les droits de mutation et frais payés par l'acheteur. C'est la base des expertises.",
+  "example": "24 M€ HD avec 7,5 % de frais = 25,8 M€ acte en main.",
+  "theme": "rendements"
+ },
+ {
+  "id": "estr",
+  "term": "€STR",
+  "definition": "Taux moyen auquel les banques de la zone euro empruntent au jour le jour sans garantie, publié chaque jour par la BCE. Il suit de près le taux de dépôt.",
+  "example": "Taux de dépôt à 2,50 % : €STR autour de 2,4 %.",
+  "theme": "taux"
+ },
+ {
+  "id": "swap",
+  "term": "Swap de taux",
+  "definition": "Contrat d'échange d'un taux fixe contre un taux variable sur une durée donnée. Le taux swap sert de référence aux prêts à taux fixe.",
+  "example": "Swap 5 ans à 2,70 % + marge 180 pb = prêt fixe à 4,50 %.",
+  "theme": "taux"
+ },
+ {
+  "id": "courbe-des-taux",
+  "term": "Courbe des taux",
+  "definition": "Les taux d'un même émetteur classés du plus court au plus long. Pentue : situation normale. Inversée : le marché anticipe des baisses de taux.",
+  "example": "OAT 2 ans à 2,6 %, 10 ans à 3,4 % : pente de 80 pb.",
+  "theme": "taux"
+ },
+ {
+  "id": "van",
+  "term": "VAN (valeur actuelle nette)",
+  "definition": "Somme des flux d'une opération actualisés à un taux donné, prix d'achat compris. Positive, l'opération bat le taux exigé.",
+  "example": "VAN à 6 % de −1,4 M€ : l'opération rapporte moins de 6 %.",
+  "theme": "dcf"
+ },
+ {
+  "id": "tri",
+  "term": "TRI (taux de rentabilité interne)",
+  "definition": "Taux d'actualisation qui annule la VAN : le rendement annuel moyen de l'opération, revente comprise.",
+  "example": "Achat 100, 5 par an pendant 5 ans, revente 100 : TRI de 5 %.",
+  "theme": "dcf"
+ },
+ {
+  "id": "taux-de-sortie",
+  "term": "Taux de sortie",
+  "definition": "Rendement retenu pour calculer la valeur de revente en fin de période dans un DCF : loyer de l'année suivante ÷ taux de sortie.",
+  "example": "Loyer 1,104 M€ ÷ 5,25 % = 21,0 M€.",
+  "theme": "dcf"
+ },
+ {
+  "id": "icr",
+  "term": "ICR (interest cover ratio)",
+  "definition": "Loyer net divisé par les intérêts de la dette. Mesure combien de fois les loyers couvrent les intérêts.",
+  "example": "5 M€ de loyer, 2,1 M€ d'intérêts : ICR de 2,38x.",
+  "theme": "dette"
+ },
+ {
+  "id": "dscr",
+  "term": "DSCR (debt service cover ratio)",
+  "definition": "Loyer net divisé par le service total de la dette (intérêts + amortissement).",
+  "example": "5 M€ ÷ (2,1 + 0,5) = 1,92x.",
+  "theme": "dette"
+ },
+ {
+  "id": "covenant",
+  "term": "Covenant",
+  "definition": "Seuil financier inscrit dans un contrat de prêt (LTV maximale, ICR minimum). Le franchir met l'emprunteur en défaut technique.",
+  "example": "Dette de 50 M€, covenant LTV à 60 % : défaut si la valeur passe sous 83,3 M€.",
+  "theme": "dette"
+ },
+ {
+  "id": "cap-de-taux",
+  "term": "Cap de taux",
+  "definition": "Option qui plafonne le taux variable payé par un emprunteur, contre une prime payée au départ.",
+  "example": "Cap à 3 % : si l'Euribor monte à 3,5 %, l'emprunteur ne paie que 3 % + marge.",
+  "theme": "dette"
+ },
+ {
+  "id": "effet-de-levier",
+  "term": "Effet de levier",
+  "definition": "Effet de la dette sur le rendement des fonds propres. Positif si la dette coûte moins que ce que rapporte l'immeuble.",
+  "example": "Immeuble à 5 %, dette à 4,2 % sur 50 % : 5,8 % sur les fonds propres.",
+  "theme": "dette"
+ },
+ {
+  "id": "bail-3-6-9",
+  "term": "Bail 3-6-9",
+  "definition": "Bail commercial de neuf ans minimum que le locataire peut résilier à la fin de chaque période de trois ans, avec six mois de préavis.",
+  "example": "Bail signé en 2026 : sorties possibles en 2029, 2032 et 2035.",
+  "theme": "baux"
+ },
+ {
+  "id": "ilat",
+  "term": "ILAT",
+  "definition": "Indice des loyers des activités tertiaires, publié par l'INSEE, utilisé pour indexer les loyers de bureaux et d'entrepôts.",
+  "example": "Indice de 130,0 à 133,9 : loyer +3,0 %.",
+  "theme": "baux"
+ },
+ {
+  "id": "ilc",
+  "term": "ILC",
+  "definition": "Indice des loyers commerciaux, publié par l'INSEE, utilisé pour indexer les loyers des commerces.",
+  "example": "Loyer de 100 k€, ILC +2 % : 102 k€.",
+  "theme": "baux"
+ },
+ {
+  "id": "walb",
+  "term": "WALB",
+  "definition": "Durée moyenne pondérée par les loyers jusqu'à la prochaine possibilité de départ des locataires.",
+  "example": "600 k€ à 2 ans, 300 k€ à 5 ans, 100 k€ à 8 ans : 3,5 ans.",
+  "theme": "baux"
+ },
+ {
+  "id": "walt",
+  "term": "WALT",
+  "definition": "Durée moyenne pondérée par les loyers jusqu'à la fin des baux, sans tenir compte des options de sortie.",
+  "example": "Même immeuble, baux finissant à 8, 9 et 9 ans : WALT d'environ 8,4 ans.",
+  "theme": "baux"
+ },
+ {
+  "id": "franchise-de-loyer",
+  "term": "Franchise de loyer",
+  "definition": "Période pendant laquelle le locataire ne paie pas de loyer, accordée pour l'attirer. Elle fait la différence entre loyer facial et loyer économique.",
+  "example": "9 mois de franchise sur 6 ans fermes : 12,5 % de mesures d'accompagnement.",
+  "theme": "baux"
+ },
+ {
+  "id": "tof",
+  "term": "TOF (taux d'occupation financier)",
+  "definition": "Loyers facturés divisés par les loyers qui seraient facturés si tout était loué. Publié par les SCPI chaque trimestre.",
+  "example": "Loyers facturés 8,5 M€ sur 10 M€ potentiels : TOF de 85 %.",
+  "theme": "baux"
+ },
+ {
+  "id": "qca",
+  "term": "QCA",
+  "definition": "Quartier central des affaires de Paris, autour de l'Étoile et de l'Opéra : le marché de bureaux le plus cher de France.",
+  "example": "Taux prime bureaux QCA : 4,25 à 4,50 % fin septembre 2026 (JLL).",
+  "theme": "actifs"
+ },
+ {
+  "id": "data-room",
+  "term": "Data room",
+  "definition": "Espace en ligne où le vendeur met à disposition les documents d'un immeuble (baux, titres, diagnostics, plans) pour les acheteurs ayant signé un NDA.",
+  "example": "Ouverte au second tour, elle sert aux due diligences.",
+  "theme": "process"
+ },
+ {
+  "id": "due-diligence",
+  "term": "Due diligence",
+  "definition": "Ensemble des vérifications juridiques, techniques, environnementales, fiscales et locatives faites par l'acheteur avant de s'engager définitivement.",
+  "example": "Un audit technique révèle 2 M€ de travaux : l'acheteur demande une baisse de prix.",
+  "theme": "process"
+ },
+ {
+  "id": "loi",
+  "term": "LOI (offre indicative)",
+  "definition": "Lettre d'intention : offre non engageante remise au premier tour d'une vente.",
+  "example": "Offre indicative à 48 M€ HD, sous réserve de due diligences.",
+  "theme": "process"
+ },
+ {
+  "id": "share-deal",
+  "term": "Share deal",
+  "definition": "Acquisition des titres de la société qui détient l'immeuble. Droits de 5 % sur le prix des titres, mais reprise du passé de la société.",
+  "example": "Titres valant 47,5 M€ : 2,4 M€ de droits.",
+  "theme": "structuration"
+ },
+ {
+  "id": "asset-deal",
+  "term": "Asset deal",
+  "definition": "Acquisition directe de l'immeuble. Droits de mutation sur le prix, mais aucun passif hérité.",
+  "example": "Immeuble à 50 M€ HD : environ 3,75 M€ de droits et frais.",
+  "theme": "structuration"
+ },
+ {
+  "id": "fiscalite-latente",
+  "term": "Fiscalité latente",
+  "definition": "Impôt qu'une société paierait sur la plus-value si elle vendait son immeuble. Négociée dans le prix d'un share deal.",
+  "example": "Valeur 50 M€, VNC 30 M€, IS 25 % : 5 M€ d'impôt latent.",
+  "theme": "structuration"
+ },
+ {
+  "id": "gap",
+  "term": "Garantie d'actif et de passif",
+  "definition": "Engagement du vendeur de titres d'indemniser l'acheteur si un passif antérieur à la cession apparaît.",
+  "example": "Redressement fiscal sur un exercice passé : pris en charge par le vendeur dans la limite prévue.",
+  "theme": "structuration"
+ },
+ {
+  "id": "decret-tertiaire",
+  "term": "Décret tertiaire",
+  "definition": "Obligation de réduire la consommation d'énergie des bâtiments tertiaires de 1 000 m² et plus : −40 % en 2030, −50 % en 2040, −60 % en 2050.",
+  "example": "200 kWh/m²/an en référence : objectif de 120 en 2030.",
+  "theme": "esg"
+ },
+ {
+  "id": "sfdr",
+  "term": "SFDR",
+  "definition": "Règlement européen de transparence sur la durabilité des produits financiers. Les fonds se déclarent article 6, 8 ou 9.",
+  "example": "Une SCPI article 8 promeut des caractéristiques environnementales ou sociales.",
+  "theme": "esg"
+ },
+ {
+  "id": "label-isr",
+  "term": "Label ISR",
+  "definition": "Label d'État pour l'investissement socialement responsable, ouvert aux fonds immobiliers depuis 2020.",
+  "example": "Une SCPI labellisée ISR évalue chaque immeuble sur des critères ESG.",
+  "theme": "esg"
+ },
+ {
+  "id": "aifm",
+  "term": "AIFM",
+  "definition": "Directive européenne qui encadre les gestionnaires de fonds d'investissement alternatifs : agrément, gestion des risques, dépositaire, reporting.",
+  "example": "SCPI, OPCI et OPPCI sont des FIA gérés selon AIFM.",
+  "theme": "esg"
+ },
+ {
+  "id": "collecte-nette",
+  "term": "Collecte nette",
+  "definition": "Souscriptions moins retraits sur une période.",
+  "example": "922 M€ de collecte nette pour les SCPI au 3T 2026 (ASPIM).",
+  "theme": "liquidite"
+ },
+ {
+  "id": "parts-en-attente",
+  "term": "Parts en attente",
+  "definition": "Demandes de retrait de SCPI non exécutées faute de souscripteurs en face.",
+  "example": "2,55 % de la capitalisation des SCPI au 30 septembre 2026 (ASPIM).",
+  "theme": "liquidite"
+ },
+ {
+  "id": "forward-guidance",
+  "term": "Forward guidance",
+  "definition": "Communication d'une banque centrale sur ses décisions futures, qui fait bouger les taux avant même la décision.",
+  "example": "« D'autres hausses pourraient être nécessaires » : l'Euribor 3 mois monte.",
+  "theme": "monetaire"
+ },
+ {
+  "id": "quantitative-tightening",
+  "term": "Réduction de bilan (QT)",
+  "definition": "Une banque centrale laisse ses obligations arriver à échéance sans les remplacer, ce qui pousse les taux longs à la hausse.",
+  "example": "La BCE réduit son portefeuille APP depuis 2023.",
+  "theme": "monetaire"
+ }
+]

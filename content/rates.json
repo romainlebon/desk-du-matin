@@ -1,0 +1,301 @@
+[
+ {
+  "id": "bce",
+  "label": "Taux de dépôt BCE",
+  "order": 5,
+  "points": {
+   "2026-06-16": 2,
+   "2026-06-17": 2.25,
+   "2026-09-16": 2.5,
+   "2026-12-17": 2.5
+  },
+  "source": "Banque centrale européenne",
+  "unit": "%",
+  "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.fr.html",
+  "what": "Le taux directeur qui compte : ce que la BCE verse aux banques sur leurs dépôts. Il ancre tous les taux courts (€STR, Euribor). Hausse de 25 pb décidée le 17 décembre 2026 : il passe à 2,75 % le 23 décembre."
+ },
+ {
+  "freq": "decision",
+  "id": "bns",
+  "label": "BNS (Suisse)",
+  "order": 7.1,
+  "points": {
+   "2026-12-10": 0
+  },
+  "source": "Banque nationale suisse",
+  "unit": "%",
+  "url": "https://www.snb.ch/fr/publications/communication/press-releases-restricted/pre_20261210",
+  "what": "Le taux directeur de la Banque nationale suisse, maintenu à 0 % le 10 décembre 2026. Avec un argent gratuit, l'immobilier suisse se paie très cher : c'est le marché aux rendements les plus bas d'Europe, et le franc sert de valeur refuge."
+ },
+ {
+  "freq": "decision",
+  "id": "boj",
+  "label": "Banque du Japon",
+  "order": 7.3,
+  "points": {
+   "2026-12-17": 1.25,
+   "2026-12-18": 1.5
+  },
+  "source": "Banque du Japon",
+  "unit": "%",
+  "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf",
+  "what": "Le taux directeur japonais, relevé de 1,25 % à 1,50 % le 18 décembre 2026 (effet le 21), son plus haut depuis 1995. La dette en yen reste la moins chère des grands marchés, ce qui explique l'appétit des investisseurs étrangers pour l'immobilier japonais à effet de levier."
+ },
+ {
+  "freq": "decision",
+  "id": "bok",
+  "label": "Banque de Corée",
+  "order": 7.5,
+  "points": {
+   "2026-10-22": 3,
+   "2026-11-26": 3.25
+  },
+  "source": "Banque de Corée (presse coréenne)",
+  "unit": "%",
+  "url": "https://view.asiae.co.kr/en/article/2026112610564805865",
+  "what": "Le taux de base coréen, relevé de 3,00 % à 3,25 % le 26 novembre 2026. Les institutionnels coréens (fonds de pension, assureurs, gérants) ont été de grands acheteurs de bureaux européens : leur coût de financement et de couverture de change pèse sur leur retour."
+ },
+ {
+  "id": "bund10",
+  "label": "Bund 10 ans",
+  "order": 2,
+  "points": {
+   "2026-11-06": 3.22,
+   "2026-11-09": 3.26,
+   "2026-11-10": 3.24,
+   "2026-11-11": 3.3,
+   "2026-11-12": 3.29,
+   "2026-11-13": 3.37,
+   "2026-11-16": 3.38,
+   "2026-11-17": 3.35,
+   "2026-11-18": 3.36,
+   "2026-11-19": 3.38,
+   "2026-11-20": 3.32,
+   "2026-11-23": 3.3,
+   "2026-11-24": 3.27,
+   "2026-11-25": 3.22,
+   "2026-11-26": 3.25,
+   "2026-11-27": 3.29,
+   "2026-11-30": 3.26,
+   "2026-12-01": 3.28,
+   "2026-12-02": 3.33,
+   "2026-12-03": 3.28,
+   "2026-12-04": 3.24,
+   "2026-12-07": 3.22,
+   "2026-12-08": 3.21,
+   "2026-12-09": 3.17,
+   "2026-12-10": 3.17,
+   "2026-12-11": 3.13,
+   "2026-12-14": 3.12,
+   "2026-12-15": 3.1,
+   "2026-12-16": 3.09,
+   "2026-12-17": 3.14,
+   "2026-12-18": 3.18
+  },
+  "source": "Idéal Investisseur (clôtures)",
+  "unit": "%",
+  "url": "https://www.ideal-investisseur.fr/en/markets/oat-bund-spread.html",
+  "what": "Le taux allemand à 10 ans, référence sans risque de la zone euro. Les investisseurs paneuropéens comparent souvent les rendements immobiliers au Bund plutôt qu'à l'OAT."
+ },
+ {
+  "id": "ch10",
+  "label": "Suisse 10 ans",
+  "order": 7.2,
+  "points": {
+   "2026-12-17": 0.477,
+   "2026-12-18": 0.503
+  },
+  "source": "Trading Economics (clôtures)",
+  "unit": "%",
+  "url": "https://tradingeconomics.com/bonds",
+  "what": "Le taux de la Confédération à 10 ans. C'est le taux sans risque en franc suisse : un immeuble à Zurich ou Genève à 2 % offre encore une prime confortable au-dessus."
+ },
+ {
+  "id": "euribor3m",
+  "label": "Euribor 3 mois",
+  "order": 4,
+  "points": {
+   "2026-11-24": 2.794,
+   "2026-11-25": 2.809,
+   "2026-11-26": 2.811,
+   "2026-11-27": 2.791,
+   "2026-11-30": 2.789,
+   "2026-12-01": 2.783,
+   "2026-12-02": 2.787,
+   "2026-12-03": 2.767,
+   "2026-12-04": 2.745,
+   "2026-12-07": 2.735,
+   "2026-12-08": 2.753,
+   "2026-12-09": 2.776,
+   "2026-12-10": 2.812,
+   "2026-12-11": 2.843,
+   "2026-12-14": 2.903,
+   "2026-12-15": 2.941,
+   "2026-12-16": 2.951,
+   "2026-12-17": 2.932,
+   "2026-12-18": 2.931
+  },
+  "source": "euribor-rates.eu",
+  "unit": "%",
+  "url": "https://www.euribor-rates.eu/",
+  "what": "Le taux auquel les banques de la zone euro se prêtent à 3 mois. C'est l'indice de la plupart des prêts immobiliers à taux variable : coût de la dette = Euribor 3 mois + marge de la banque."
+ },
+ {
+  "freq": "decision",
+  "id": "fedfunds",
+  "label": "Fed funds (haut de fourchette)",
+  "order": 6,
+  "points": {
+   "2026-12-09": 4.25
+  },
+  "source": "Réserve fédérale américaine (communiqué du FOMC)",
+  "unit": "%",
+  "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+  "what": "Le taux directeur américain, fixé en fourchette (4,00 % à 4,25 % depuis le 9 décembre 2026). Il pèse sur le dollar, sur les taux longs mondiaux et sur l'appétit des investisseurs américains pour l'immobilier européen."
+ },
+ {
+  "freq": "month",
+  "id": "hicp",
+  "label": "Inflation zone euro (sur un an)",
+  "order": 8,
+  "points": {
+   "2026-10-01": 4,
+   "2026-11-01": 3.7
+  },
+  "source": "Eurostat (IPCH)",
+  "unit": "%",
+  "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-17122026-ap",
+  "what": "La hausse des prix sur un an dans la zone euro, publiée chaque mois. C'est ce que la BCE cherche à ramener à 2 % ; elle nourrit aussi l'indexation des loyers (ILC, ILAT). Le point est daté du premier jour du mois mesuré."
+ },
+ {
+  "id": "jp10",
+  "label": "Japon 10 ans (JGB)",
+  "order": 7.4,
+  "points": {
+   "2026-12-17": 2.66,
+   "2026-12-18": 2.695
+  },
+  "source": "Trading Economics (clôtures)",
+  "unit": "%",
+  "url": "https://tradingeconomics.com/japan/government-bond-yield",
+  "what": "Le taux de l'État japonais à 10 ans. Longtemps proche de zéro, il remonte avec la normalisation de la Banque du Japon ; les investisseurs japonais, gros acheteurs d'actifs étrangers, ont alors moins de raisons de sortir du pays."
+ },
+ {
+  "id": "kr10",
+  "label": "Corée 10 ans",
+  "order": 7.6,
+  "points": {
+   "2026-12-17": 3.633,
+   "2026-12-18": 3.682
+  },
+  "source": "Trading Economics (clôtures)",
+  "unit": "%",
+  "url": "https://tradingeconomics.com/bonds",
+  "what": "Le taux de l'État coréen à 10 ans, taux sans risque en won. Un investisseur coréen compare le rendement d'un immeuble européen, une fois la couverture de change payée, à ce niveau."
+ },
+ {
+  "id": "oat10",
+  "label": "OAT 10 ans",
+  "order": 1,
+  "points": {
+   "2026-11-06": 4.76,
+   "2026-11-09": 4.79,
+   "2026-11-10": 4.66,
+   "2026-11-11": 4.76,
+   "2026-11-12": 4.76,
+   "2026-11-13": 4.89,
+   "2026-11-16": 4.93,
+   "2026-11-17": 4.91,
+   "2026-11-18": 4.84,
+   "2026-11-19": 4.88,
+   "2026-11-20": 4.87,
+   "2026-11-23": 4.83,
+   "2026-11-24": 4.77,
+   "2026-11-25": 4.73,
+   "2026-11-26": 4.75,
+   "2026-11-27": 4.74,
+   "2026-11-30": 4.65,
+   "2026-12-01": 4.67,
+   "2026-12-02": 4.69,
+   "2026-12-03": 4.57,
+   "2026-12-04": 4.57,
+   "2026-12-07": 4.49,
+   "2026-12-08": 4.46,
+   "2026-12-09": 4.47,
+   "2026-12-10": 4.48,
+   "2026-12-11": 4.46,
+   "2026-12-14": 4.42,
+   "2026-12-15": 4.4,
+   "2026-12-16": 4.41,
+   "2026-12-17": 4.49,
+   "2026-12-18": 4.52
+  },
+  "source": "Idéal Investisseur (clôtures)",
+  "unit": "%",
+  "url": "https://www.ideal-investisseur.fr/en/markets/oat-bund-spread.html",
+  "what": "Le taux auquel l'État français emprunte à 10 ans. C'est le « taux sans risque » auquel on compare un rendement immobilier : l'écart entre les deux est la prime de risque."
+ },
+ {
+  "id": "spread",
+  "label": "Écart OAT-Bund",
+  "order": 3,
+  "points": {
+   "2026-11-06": 153.9,
+   "2026-11-09": 152.9,
+   "2026-11-10": 142.4,
+   "2026-11-11": 145.7,
+   "2026-11-12": 147.2,
+   "2026-11-13": 151.8,
+   "2026-11-16": 155,
+   "2026-11-17": 156.3,
+   "2026-11-18": 147.6,
+   "2026-11-19": 150.4,
+   "2026-11-20": 155.4,
+   "2026-11-23": 153.1,
+   "2026-11-24": 149.6,
+   "2026-11-25": 151.1,
+   "2026-11-26": 149.5,
+   "2026-11-27": 145.1,
+   "2026-11-30": 139.1,
+   "2026-12-01": 138.9,
+   "2026-12-02": 135.6,
+   "2026-12-03": 129.3,
+   "2026-12-04": 132.8,
+   "2026-12-07": 126.9,
+   "2026-12-08": 125.3,
+   "2026-12-09": 129.5,
+   "2026-12-10": 131.3,
+   "2026-12-11": 132.5,
+   "2026-12-14": 130.4,
+   "2026-12-15": 129.6,
+   "2026-12-16": 131.8,
+   "2026-12-17": 134.8,
+   "2026-12-18": 133.6
+  },
+  "source": "Idéal Investisseur (clôtures)",
+  "unit": "pb",
+  "url": "https://www.ideal-investisseur.fr/en/markets/oat-bund-spread.html",
+  "what": "Ce que la France paie en plus de l'Allemagne pour emprunter à 10 ans. C'est le thermomètre du « risque France » : quand il s'écarte, les investisseurs étrangers demandent plus de rendement sur les actifs français."
+ },
+ {
+  "id": "ust10",
+  "label": "Treasury 10 ans (US)",
+  "order": 7,
+  "points": {
+   "2026-12-07": 5.01,
+   "2026-12-08": 5.01,
+   "2026-12-09": 4.92,
+   "2026-12-10": 4.93,
+   "2026-12-11": 4.88,
+   "2026-12-14": 4.86,
+   "2026-12-15": 4.84,
+   "2026-12-16": 4.9,
+   "2026-12-17": 4.99,
+   "2026-12-18": 4.98
+  },
+  "source": "Risk Curve (clôtures)",
+  "unit": "%",
+  "url": "https://riskcurve.markets/10-year-treasury-yield",
+  "what": "Le taux de l'État américain à 10 ans, référence mondiale. Quand il monte, les taux européens suivent souvent, et les fonds américains comparent leurs rendements immobiliers en Europe à ce niveau."
+ }
+]

@@ -1,0 +1,7 @@
+[
+ {"q":"L'OAT 10 ans passe de 3,42 % à 3,58 %. De combien a-t-elle bougé ?","options":["+0,16 pb","+16 pb","+1,6 pb","+160 pb"],"answer":1,"explain":"3,58 − 3,42 = 0,16 point de pourcentage = 16 points de base."},
+ {"q":"Quel taux sert de référence à un prêt immobilier à taux fixe sur sept ans ?","options":["L'Euribor 3 mois","Le swap 7 ans","Le taux de dépôt BCE","Le Bund 30 ans"],"answer":1,"explain":"La banque se couvre avec un swap de la même durée : taux fixe = swap 7 ans + marge."},
+ {"q":"Que mesure l'écart OAT-Bund ?","options":["La différence d'inflation entre la France et l'Allemagne","Le supplément de rendement exigé pour prêter à la France plutôt qu'à l'Allemagne","La marge des banques françaises","L'écart entre taux courts et longs"],"answer":1,"explain":"C'est une prime de risque pays. Quand elle s'élargit, tout le financement français renchérit."},
+ {"q":"Euribor 3 mois à 2,80 %, marge de 200 pb. Quel est le taux payé ?","options":["2,82 %","4,80 %","3,00 %","22,80 %"],"answer":1,"explain":"200 pb = 2,00 %. 2,80 + 2,00 = 4,80 %."},
+ {"q":"La courbe des taux est inversée. Qu'anticipe en général le marché ?","options":["Des hausses de taux à venir","Des baisses de taux à venir, souvent liées à un ralentissement","Une inflation qui accélère","Rien de particulier"],"answer":1,"explain":"Des taux longs sous les courts signifient que le marché s'attend à des taux plus bas dans le futur."}
+]

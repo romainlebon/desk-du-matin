@@ -1,0 +1,7 @@
+[
+ {"q":"Loyer net 900 k€, prix 18 M€ hors droits, frais d'acquisition 7,5 %. Quel est le rendement initial net ?","options":["5,00 %","4,65 %","5,38 %","4,50 %"],"answer":1,"explain":"Prix AEM = 18 × 1,075 = 19,35 M€. 0,9 ÷ 19,35 = 4,65 %. 5,00 % est le rendement sur le prix hors droits, le piège classique."},
+ {"q":"Un acheteur vise 5,00 % net sur un immeuble loué 1 M€ net, avec 7,5 % de frais. Quel prix hors droits peut-il offrir au maximum ?","options":["20,0 M€","18,6 M€","21,5 M€","19,0 M€"],"answer":1,"explain":"Prix AEM max = 1 ÷ 5 % = 20 M€. Hors droits : 20 ÷ 1,075 = 18,6 M€."},
+ {"q":"Le loyer en place est de 400 €/m², le loyer de marché de 450 €/m². Comment s'appelle cette situation ?","options":["Réversion négative, l'immeuble est surloué","Réversion positive, l'immeuble est sous-loué","Vacance","Franchise"],"answer":1,"explain":"Le loyer peut monter à la relocation : la réversion est positive."},
+ {"q":"Taux prime logistique 5,15 %, OAT 10 ans 3,40 %. Quelle est la prime de risque ?","options":["175 pb","1,75 pb","51 pb","8,55 %"],"answer":0,"explain":"5,15 − 3,40 = 1,75 point = 175 pb."},
+ {"q":"Une SCPI distribue 4,5 % et son prix de part baisse de 8 % sur l'année. Quelle est sa performance globale annuelle approximative ?","options":["+4,5 %","−8 %","−3,5 %","+12,5 %"],"answer":2,"explain":"Distribution + variation du prix = 4,5 − 8 = −3,5 %."}
+]

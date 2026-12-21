@@ -1,0 +1,57 @@
+[
+ {
+  "q": "Une SCPI a 3 000 000 de parts dont 240 000 en attente de retrait depuis plus de douze mois. Que doit faire la société de gestion ?",
+  "options": [
+   "Rien d'obligatoire : 8 % reste sous le seuil légal de 10 %",
+   "Liquider la SCPI immédiatement",
+   "Suspendre automatiquement la variabilité du capital",
+   "Rembourser les parts avec un emprunt bancaire"
+  ],
+  "answer": 0,
+  "explain": "240 000 ÷ 3 000 000 = 8 %. Le seuil légal de l'article L214-93 est de 10 % des parts en attente depuis douze mois : il n'est pas atteint. Aucune obligation légale, mais le signal est mauvais."
+ },
+ {
+  "q": "Que deviennent les demandes de retrait en attente quand une SCPI suspend la variabilité de son capital ?",
+  "options": [
+   "Elles sont payées en priorité",
+   "Elles sont annulées ; les porteurs passent par le marché secondaire",
+   "Elles sont converties en dette",
+   "Elles sont transférées à l'AMF"
+  ],
+  "answer": 1,
+  "explain": "La suspension arrête les émissions et les rachats. Les ordres en attente tombent, et la sortie passe par la confrontation des ordres sur le marché secondaire."
+ },
+ {
+  "q": "Qu'est-ce que la collecte nette ?",
+  "options": [
+   "Les souscriptions moins les frais",
+   "Les souscriptions moins les retraits",
+   "Les loyers moins les charges",
+   "La collecte brute après impôt"
+  ],
+  "answer": 1,
+  "explain": "Collecte nette = souscriptions − retraits. Positive, le fonds grossit ; négative, il doit financer des sorties."
+ },
+ {
+  "q": "Pourquoi un OPCI grand public est-il en général plus liquide qu'une SCPI ?",
+  "options": [
+   "Parce qu'il est coté",
+   "Parce qu'il détient au moins 5 % de liquidités et une poche financière vendable rapidement",
+   "Parce que l'État garantit ses rachats",
+   "Parce qu'il n'a pas d'immeubles"
+  ],
+  "answer": 1,
+  "explain": "La poche de liquidités et d'actifs financiers sert d'amortisseur aux rachats, au prix d'une valeur plus volatile."
+ },
+ {
+  "q": "Un fonds de 400 M€ a 40 M€ de parts en attente ; un autre de 4 Md€ en a 80 M€. Lequel est le plus fragile ?",
+  "options": [
+   "Celui de 4 Md€, le montant est plus élevé",
+   "Celui de 400 M€ : 10 % de sa taille contre 2 %",
+   "Les deux sont identiques",
+   "On ne peut pas comparer"
+  ],
+  "answer": 1,
+  "explain": "Il faut rapporter les parts en attente à la taille du fonds. 40 ÷ 400 = 10 % contre 80 ÷ 4 000 = 2 %."
+ }
+]

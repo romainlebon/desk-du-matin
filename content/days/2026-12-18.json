@@ -1,0 +1,141 @@
+{
+ "brief": "Séance zéro, avant le début du programme lundi. Elle prolonge nos échanges d'hier : pourquoi une SCPI baisse son prix, et ce que change vraiment une suspension de variabilité. Tout part d'une chose : les taux ont encore monté cette semaine.",
+ "concept": {
+  "definition": "Ce qu'il faudrait dépenser aujourd'hui pour reconstituer le patrimoine de la SCPI à l'identique : la valeur de réalisation (immeubles à dire d'expert + autres actifs - dettes), plus les frais d'acquisition des immeubles et la commission de souscription. Le prix de souscription d'une part est fixé à partir d'elle.",
+  "example": "Valeur de reconstitution de 320 € par part : le gérant peut fixer le prix entre 288 € et 352 € sans avoir à se justifier. Au-delà de 10 % d'écart, il doit le justifier et le notifier à l'AMF (article L. 214-94 du Code monétaire et financier).",
+  "pitfall": "Ne pas la confondre avec la valeur de réalisation, toujours plus basse puisqu'elle n'inclut pas les frais. Un porteur qui sort touche le prix de retrait (prix de souscription moins la commission), pas la valeur de reconstitution.",
+  "term": "Valeur de reconstitution"
+ },
+ "date": "2026-12-18",
+ "exercise": {
+  "hint": "Surcote = prix / valeur de reconstitution - 1. Une prime de risque est une simple soustraction de deux taux.",
+  "prompt": "Deux calculs. 1) Avant la baisse, Immorente valait 340 € la part, soit une surcote de 7,1 % sur sa valeur de reconstitution. Retrouvez cette valeur, puis la décote au nouveau prix de 300 €. 2) Les bureaux des Sablons se vendent à 4,93 % et l'OAT 10 ans est à 4,49 %. Quelle est la prime de risque, en points de base ?",
+  "solution": "1) 340 / 1,071 = 317,5 €. Au nouveau prix : 300 / 317,5 - 1 = -5,5 %, ce que rapporte bien l'article. 2) 4,93 % - 4,49 % = 0,44 point, soit 44 pb. C'est très peu : sur longue période, la prime des bureaux parisiens tournait plutôt autour de 150 à 250 pb (ordre de grandeur à vérifier dans une étude de broker). Soit l'acheteur parie sur une hausse des loyers, soit les prix n'ont pas fini de s'ajuster."
+ },
+ "generatedAt": "2026-12-18T13:30:00+01:00",
+ "headline": "La BCE remonte ses taux, les SCPI recalent leurs prix",
+ "news": [
+  {
+   "published": "2026-12-17",
+   "source": "XTB",
+   "summary": "Taux de dépôt à 2,75 % à compter du 23 décembre, refinancement à 2,90 %, prêt marginal à 3,15 %. La BCE prévoit une inflation de 3,1 % en 2027 et n'exclut pas un nouveau geste en mars.",
+   "tag": "Taux",
+   "title": "La BCE relève ses taux de 25 pb, troisième hausse de 2026",
+   "url": "https://www.xtb.com/fr/analyses-marches/bce-decision-taux-17-12-2026",
+   "why": "Chaque hausse renchérit la dette variable des acheteurs et tire les taux de rendement exigés vers le haut. À loyer constant, un rendement qui monte, c'est une valeur qui baisse."
+  },
+  {
+   "published": "2026-12-18",
+   "source": "pierrepapier.fr",
+   "summary": "Immorente -11,8 %, Sofiboutique -9,4 %, Sofipierre -7,6 %, Efimmo 1 -5,3 %, avec effet au 16 décembre. Les quatre prix passent d'une surcote à une décote de 5 à 6 % par rapport à la valeur de reconstitution.",
+   "tag": "Fonds",
+   "title": "Sofidy baisse le prix de quatre SCPI, dont Immorente (340 € à 300 €)",
+   "url": "https://pierrepapier.fr/scpi/scpi-baisse-et-hausse-de-prix-fusion-en-cours-encore-un-passage-au-capital-fixe-en-vue/",
+   "why": "C'est la mécanique vue hier : les expertises baissent, la valeur de reconstitution suit, et le prix de part doit rester dans la bande de plus ou moins 10 %. Un prix trop haut bloque aussi la collecte, donc les retraits."
+  },
+  {
+   "published": "2026-12-18",
+   "source": "pierrepapier.fr",
+   "summary": "Selon la presse spécialisée, une assemblée extraordinaire serait convoquée le 7 janvier 2027. Les parts en attente de retrait représentaient 8,08 % du capital fin octobre, contre 0,2 % mi-2025. Rien d'officiel au 16 décembre.",
+   "tag": "Fonds",
+   "title": "Novaxia NEO envisagerait de suspendre la variabilité de son capital",
+   "url": "https://pierrepapier.fr/scpi/scpi-baisse-et-hausse-de-prix-fusion-en-cours-encore-un-passage-au-capital-fixe-en-vue/",
+   "why": "Cas d'école de la question que vous posiez : en capital fixe, plus de retrait auprès du gérant, les porteurs vendent sur le marché secondaire à un prix qui n'est plus garanti. Le fonds, lui, n'est plus forcé de vendre des immeubles au pire moment."
+  },
+  {
+   "published": "2026-12-17",
+   "source": "CFNEWS Immo",
+   "summary": "Norma Capital gère 1,3 Md€ et trois SCPI ; Praemia REIM près de 30 Md€. Bouclage visé au printemps 2027, prix non communiqué.",
+   "tag": "Fonds",
+   "title": "Praemia REIM entre en négociation exclusive pour racheter Norma Capital",
+   "url": "https://www.cfnewsimmo.net/Les-Alertes-de-CFNEWS-IMMO/Praemia-REIM-rachete-Norma-Capital-510338",
+   "why": "Quand la collecte se tarit, les petites sociétés de gestion n'ont plus la taille pour absorber leurs coûts fixes. Attendez-vous à d'autres rapprochements : c'est un sujet de conversation avec n'importe quel client fonds."
+  },
+  {
+   "published": "2026-12-17",
+   "source": "CFNEWS Immo",
+   "summary": "Un peu plus de 1 000 m² de bureaux près de la place de Mexico changent de mains sur la base d'un rendement de 4,93 %.",
+   "tag": "Transaction",
+   "title": "Paris 16e : des bureaux cédés à 4,93 % au 13-15 Sablons",
+   "url": "https://www.cfnewsimmo.net/L-actualite/Transactions/Cession-a-4-93-au-13-15-Sablons-510504",
+   "why": "Un point de référence pour vos comparables : petit volume, bon quartier, moins de 5 %. Comparez ce taux à l'OAT du jour, c'est l'exercice plus bas."
+  }
+ ],
+ "quiz": [
+  {
+   "answer": 1,
+   "explain": "2,932 - 2,783 = 0,149 point de pourcentage, et 1 point = 100 pb, donc environ 15 pb.",
+   "options": [
+    "+1,5 pb",
+    "+15 pb",
+    "+149 pb",
+    "+0,15 pb"
+   ],
+   "q": "L'Euribor 3 mois est passé de 2,783 % le 1er décembre à 2,932 % le 17. Quelle est la variation ?"
+  },
+  {
+   "answer": 2,
+   "explain": "C'est la valeur de reconstitution (L. 214-94 du CMF). Au-delà de 10 %, l'écart doit être justifié et notifié à l'AMF.",
+   "options": [
+    "La valeur comptable",
+    "La valeur de réalisation",
+    "La valeur de reconstitution",
+    "Le prix d'acquisition des immeubles"
+   ],
+   "q": "Le prix de souscription d'une SCPI doit rester à plus ou moins 10 % de quelle valeur ?"
+  },
+  {
+   "answer": 1,
+   "explain": "La SCPI fonctionne alors comme une SCPI à capital fixe : les parts s'échangent sur un carnet d'ordres tenu par le gérant, sans prix garanti. La cession de gré à gré reste aussi possible.",
+   "options": [
+    "En demandant un retrait au gérant, comme avant",
+    "En vendant sur le marché secondaire, au prix issu de la confrontation des ordres",
+    "Il ne peut plus sortir avant la liquidation",
+    "Le gérant rachète les parts à la valeur de réalisation"
+   ],
+   "q": "Une SCPI suspend la variabilité de son capital. Comment un porteur peut-il sortir ?"
+  },
+  {
+   "answer": 1,
+   "explain": "4,49 % pour l'OAT contre 3,14 % pour le Bund : 1,35 point d'écart. C'est la mesure du risque que le marché attache à la dette française.",
+   "options": [
+    "L'OAT rapporte 134,8 % de plus que le Bund",
+    "La France emprunte à 10 ans environ 1,35 point plus cher que l'Allemagne",
+    "Le Bund a monté de 1,35 point cette année",
+    "La BCE a relevé ses taux de 134,8 pb"
+   ],
+   "q": "L'écart OAT-Bund est de 134,8 pb. Que faut-il comprendre ?"
+  },
+  {
+   "answer": 1,
+   "explain": "L'OPPCI est la version professionnelle : ticket d'entrée élevé, moins de contraintes de liquidité et d'endettement. C'est l'outil de structuration classique des investisseurs institutionnels en France.",
+   "options": [
+    "L'OPPCI est coté en Bourse",
+    "L'OPPCI est réservé aux investisseurs professionnels et a des règles plus souples",
+    "L'OPCI ne peut détenir que des bureaux",
+    "Il n'y en a aucune, c'est une faute de frappe"
+   ],
+   "q": "Quelle est la différence entre un OPCI et un OPPCI ?",
+   "review": true
+  }
+ ],
+ "ratesComment": "La BCE a relevé hier ses trois taux de 25 pb, troisième hausse de l'année : le taux de dépôt passe à 2,75 % le 23 décembre. L'Euribor 3 mois l'avait anticipé (+15 pb depuis le 1er décembre, à 2,932 %). L'OAT 10 ans termine à 4,49 %, soit 135 pb au-dessus du Bund. À ce niveau, un immeuble de bureaux parisien vendu sous 5 % ne rapporte presque rien de plus que la dette de l'État.",
+ "reading": {
+  "minutes": 10,
+  "questions": [
+   "Pourquoi dit-on que la liquidité d'une SCPI n'est « pas intrinsèque » au fonds ?",
+   "Qu'est-ce qu'un retrait compensé, et que se passe-t-il quand il n'y a plus de souscription en face ?",
+   "Quels outils le gérant a-t-il avant d'en arriver à la suspension de variabilité ?"
+  ],
+  "section": "L'introduction et la partie sur le retrait compensé, le fonds de remboursement et la suspension de variabilité. Laissez les comparaisons internationales pour plus tard.",
+  "source": "ASPIM, étude de Pierre Schoeffler",
+  "title": "Les outils de gestion de la liquidité des SCPI à capital variable (synthèse)",
+  "url": "https://www.aspim.fr/centre-de-documentation-fichier/926.html",
+  "why": "C'est le document de place sur le sujet du jour. Après l'avoir lu, vous saurez expliquer pourquoi une SCPI à capital variable n'est pas un fonds ouvert comme les autres."
+ },
+ "takeaway": "Quand les taux montent, tout se recale en chaîne : expertises, valeur de reconstitution, prix de part, puis liquidité. Une prime de 44 pb sur des bureaux parisiens dit que ce recalage n'est pas terminé.",
+ "theme": {
+  "key": "regles",
+  "title": "Vendredi : règles et structuration"
+ }
+}

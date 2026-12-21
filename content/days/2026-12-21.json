@@ -1,0 +1,164 @@
+{
+ "agenda": [
+  {
+   "bank": "BCE",
+   "date": "2026-12-21",
+   "event": "Conférence de Philip Lane, chef économiste de la BCE, à Dublin (12 h 30)",
+   "url": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.en.html",
+   "why": "C'est la première prise de parole de fond depuis la hausse du 17 décembre. Un ton ferme sur une nouvelle hausse en mars ferait monter les taux courts, donc l'Euribor et le coût de la dette à taux variable des acheteurs."
+  }
+ ],
+ "brief": "Première séance du programme, semaine 1 : les véhicules. On part des chiffres de l'ASPIM pour situer les trois fonds grand public (SCPI, OPCI, sociétés civiles), puis on regarde un quatrième véhicule que vous croiserez dans les dossiers value-add, le FPCI, avec le fonds que Perial vient de lancer. L'exercice porte sur Novaxia NEO, dont les chiffres sont maintenant officiels.",
+ "case": null,
+ "concept": {
+  "definition": "Un fonds fermé, réservé aux investisseurs professionnels ou avertis (en pratique 100 000 € minimum), qui lève des capitaux pour une durée fixée à l'avance, investit, puis revend et rend l'argent. En immobilier, il sert aux opérations de transformation : on achète, on restructure, on revend.",
+  "example": "Perial Suites Value : durée de 6 ans, prorogeable deux fois d'un an, donc jusqu'à 8 ans sans pouvoir sortir. L'objectif affiché est de 11 % net par an, non garanti. Si cet objectif était tenu et capitalisé sur 6 ans, 100 000 € deviendraient 100 000 x 1,11^6 = 187 000 € environ.",
+  "pitfall": "Ne lisez pas 11 % comme un rendement de SCPI. Une SCPI distribue des loyers chaque trimestre ; un FPCI ne verse presque rien en route et tout se joue à la revente. Et il n'y a ni retrait ni marché secondaire organisé : la liquidité est nulle jusqu'à la fin du fonds.",
+  "term": "FPCI (fonds professionnel de capital investissement)"
+ },
+ "date": "2026-12-21",
+ "exercise": {
+  "hint": "Surcote = prix / valeur de reconstitution - 1. Pour le seuil, le prix doit rester inférieur ou égal à 1,10 fois la valeur de reconstitution. Pour la capitalisation, retrouvez d'abord le nombre total de parts.",
+  "prompt": "Novaxia NEO, chiffres officiels : prix de souscription 187 €, valeur de reconstitution 171,25 €, 184 876 parts en attente de retrait, soit 8,08 % du capital. 1) Quelle est la surcote du prix sur la valeur de reconstitution ? 2) En dessous de quelle valeur de reconstitution le prix de 187 € sortirait-il de la bande de 10 % ? Quelle marge reste-t-il ? 3) Combien pèsent les parts en attente en euros, et quelle est la capitalisation approximative de la SCPI ?",
+  "solution": "1) 187 / 171,25 - 1 = 0,092, soit une surcote de 9,2 %. 2) Le prix peut monter jusqu'à 1,10 x la valeur de reconstitution. Le seuil est donc 187 / 1,10 = 170,00 €. Marge : 171,25 - 170,00 = 1,25 € par part, soit 1,25 / 171,25 = 0,7 %. Une baisse d'expertise de moins de 1 % suffirait à obliger le gérant à baisser le prix ou à se justifier auprès de l'AMF. 3) 184 876 x 187 = 34 571 812 €, soit 34,6 M€. Nombre total de parts : 184 876 / 0,0808 = 2 288 000 environ. Capitalisation : 2 288 000 x 187 = 428 M€ environ. L'erreur la plus fréquente est la base de calcul : diviser 171,25 par 187 donne -8,4 %, qui est la décote de la valeur par rapport au prix, pas la surcote du prix. Même piège pour le seuil : 187 x 0,90 = 168,30 € est faux, il faut diviser par 1,10. À retenir aussi : 8,08 % de parts en attente, c'est trois fois la moyenne du marché (2,6 % selon l'ASPIM)."
+ },
+ "generatedAt": "2026-12-21T06:50:16+01:00",
+ "headline": "Novaxia NEO vote le 7 janvier, la BoE hésite, l'OAT à 4,52 %",
+ "news": [
+  {
+   "published": "2026-12-18",
+   "source": "Idéal Investisseur",
+   "summary": "La convocation est officielle depuis le 18 décembre. 184 876 parts attendent un retrait (8,08 % du capital au 31 octobre), soit environ 34,6 M€ au prix de 187 €. La valeur de reconstitution est tombée à 171,25 € et la valeur de réalisation à 145,51 €. Si la suspension est votée puis activée, les demandes de retrait en attente seraient annulées.",
+   "tag": "Fonds",
+   "title": "Novaxia NEO : l'assemblée du 7 janvier votera la suspension de variabilité",
+   "url": "https://www.ideal-investisseur.fr/placements/scpi-novaxia-neo-face-a-laggravation-des-difficultes-les-demandes-de-retrait-pourraient-etre-annulees-34294.html",
+   "why": "Vendredi c'était au conditionnel, aujourd'hui c'est daté. Regardez l'écart : le prix de part est 9,2 % au-dessus de la valeur de reconstitution, à un cheveu de la limite de 10 %. C'est l'exercice du jour."
+  },
+  {
+   "published": "2026-12-18",
+   "source": "CFNEWS Immo",
+   "summary": "Le FPCI Perial Suites Value achète deux plateaux de bureaux au 17 quai de Grenelle (Paris 15e) pour les transformer en suites hôtelières haut de gamme. Promesse signée cet été, acte signé le 15 décembre. Prix non communiqué. Selon Hospitality ON, le fonds vise 11 % net par an (non garanti) sur six ans, avec un ticket d'entrée de 100 000 €.",
+   "tag": "Fonds",
+   "title": "Perial boucle la première acquisition de son FPCI de suites hôtelières",
+   "url": "https://www.cfnewsimmo.net/L-actualite/Transactions/Perial-reitere-ses-futures-suites-au-17-Grenelle-510574",
+   "why": "Un FPCI n'a rien à voir avec une SCPI : fonds fermé, investisseurs avertis, stratégie de transformation et revente. C'est le véhicule type des opérations value-add portées par des capitaux privés. C'est le concept du jour."
+  },
+  {
+   "published": "2026-12-18",
+   "source": "CFNEWS Immo",
+   "summary": "La SCPI gérée par Inter Gestion REIM signe ses deux premières acquisitions américaines, hors marché : deux centres de traitement des addictions à Westbrook et à Norfolk, pour 27,2 M$ acte en main au total. Taux de rendement et durée des baux non lus (article réservé aux abonnés).",
+   "tag": "Transaction",
+   "title": "La SCPI Cristal Care achète deux centres de soins aux États-Unis",
+   "url": "https://www.cfnewsimmo.net/L-actualite/International/Cristal-Care-boucle-ses-deux-premiers-deals-outre-Atlantique-510593",
+   "why": "Une SCPI grand public peut acheter hors zone euro, dans une classe d'actifs de niche. Le réflexe à avoir : risque de change, fiscalité locale, et un taux de rendement à comparer au Treasury (4,98 %), pas à l'OAT."
+  },
+  {
+   "published": "2026-12-18",
+   "source": "Banque de France",
+   "summary": "Projections de décembre : croissance française de 0,2 % en 2026 puis 0,5 % en 2027, inflation de 2,5 % puis 2,9 %. Les hypothèses retiennent une OAT 10 ans à 4,8 % en moyenne en 2027, 5,1 % en 2028 et 5,3 % en 2029. Chômage à 8,4 % en 2027.",
+   "tag": "Banques centrales",
+   "title": "Banque de France : l'OAT 10 ans à 4,8 % en moyenne en 2027",
+   "url": "https://www.banque-france.fr/fr/publications-et-statistiques/publications/projections-macroeconomiques-decembre-2026",
+   "why": "Ce n'est pas une prévision de taux mais l'hypothèse de marché retenue fin novembre. Elle dit quand même une chose : personne ne construit son business plan sur une baisse des taux longs. Peu de croissance, donc peu de hausse de loyers pour compenser."
+  },
+  {
+   "published": "2026-12-17",
+   "source": "Banque d'Angleterre",
+   "summary": "Quatre membres sur neuf voulaient monter à 4,25 %. L'inflation britannique est à 3,6 % en novembre et le comité écrit qu'une hausse est possible dès février. Prochaine décision le 4 février 2027.",
+   "tag": "Banques centrales",
+   "title": "La Banque d'Angleterre garde son taux à 4 %, à 5 voix contre 4",
+   "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+   "why": "Le même jour, la BCE montait ses taux. Les trois grandes banques centrales sont dans le même sens : pas de baisse en vue. Pour un investisseur paneuropéen, Londres ne sera pas un refuge de taux bas."
+  }
+ ],
+ "pitch": null,
+ "quiz": [
+  {
+   "answer": 2,
+   "explain": "4,50 % - 4,52 % = -0,02 point, soit -2 pb. Une prime négative : le meilleur immeuble de bureaux rapporte moins que la dette de l'État. Soit les loyers montent, soit les prix baissent.",
+   "options": [
+    "+2 pb",
+    "+20 pb",
+    "-2 pb",
+    "-0,2 pb"
+   ],
+   "q": "Révision. Le haut de la fourchette du taux prime des bureaux de Paris QCA est à 4,50 % (JLL, fin septembre). L'OAT 10 ans clôture à 4,52 %. Quelle est la prime de risque ?",
+   "review": true,
+   "theme": "rendements"
+  },
+  {
+   "answer": 0,
+   "explain": "Valeur de reconstitution = valeur de réalisation + frais pour reconstituer le patrimoine = 180 + 36 = 216 €. Elle est toujours au-dessus de la valeur de réalisation.",
+   "options": [
+    "216 €",
+    "144 €",
+    "180 €",
+    "198 €"
+   ],
+   "q": "Révision. Une SCPI a une valeur de réalisation de 180 € par part. Les frais d'acquisition des immeubles et la commission de souscription représentent 36 € par part. Quelle est sa valeur de reconstitution ?",
+   "review": true,
+   "theme": "valeurs"
+  },
+  {
+   "answer": 3,
+   "explain": "L'OPCI détient au moins 60 % d'immobilier, au moins 5 % de liquidités, et le reste en actifs financiers. La SCPI, elle, est investie en immobilier. C'est cette poche liquide qui permet à l'OPCI de racheter ses parts.",
+   "options": [
+    "100 % d'immobilier, comme une SCPI",
+    "Au moins 95 % d'immobilier coté",
+    "Au plus 60 % d'immobilier et au moins 40 % de liquidités",
+    "Au moins 60 % d'immobilier et au moins 5 % de liquidités"
+   ],
+   "q": "Quelle règle de composition distingue un OPCI grand public d'une SCPI ?",
+   "review": false,
+   "theme": "vehicules"
+  },
+  {
+   "answer": 1,
+   "explain": "Le FPCI lève des capitaux auprès d'investisseurs avertis (100 000 € en pratique), pour une durée fixée (6 ans ici, 8 au plus). On ne sort pas avant la fin : c'est l'opposé d'une SCPI à capital variable.",
+   "options": [
+    "Il est ouvert à tous dès une part, avec retrait auprès du gérant",
+    "C'est un fonds fermé à durée fixée, réservé aux investisseurs professionnels ou avertis",
+    "Il est coté en Bourse et doit distribuer ses loyers",
+    "Il doit garder son prix à plus ou moins 10 % de la valeur de reconstitution"
+   ],
+   "q": "Perial lance un FPCI pour transformer des bureaux en suites hôtelières. Qu'est-ce qui caractérise ce véhicule ?",
+   "review": false,
+   "theme": "vehicules"
+  },
+  {
+   "answer": 2,
+   "explain": "La SIIC ne paie pas d'impôt sur les sociétés sur ses loyers, mais doit en distribuer au moins 95 % à ses actionnaires, et 70 % des plus-values de cession. Son prix, lui, est fixé chaque jour par la Bourse.",
+   "options": [
+    "Racheter ses actions à la valeur d'expertise",
+    "Garder au moins 5 % de liquidités",
+    "Distribuer au moins 95 % de ses loyers et 70 % de ses plus-values",
+    "Rester à plus ou moins 10 % de la valeur de reconstitution"
+   ],
+   "q": "Une SIIC est une foncière cotée. Quelle obligation est la contrepartie de son régime fiscal ?",
+   "review": false,
+   "theme": "vehicules"
+  }
+ ],
+ "ratesComment": "Vendredi, l'OAT 10 ans a fini à 4,52 % (+3 pb) et le Bund à 3,18 % (+4 pb) : le marché continue de digérer la hausse de la BCE de jeudi, qui prendra effet mercredi 23 décembre (taux de dépôt à 2,75 %). L'écart OAT-Bund recule d'un point, à 133,6 pb, l'Euribor 3 mois ne bouge pas (2,931 %) et le Treasury américain reste à 4,98 %. Sur une semaine, l'OAT a repris 6 pb. Conséquence pour vous : à 4,52 %, l'État français rapporte autant que le haut de la fourchette du taux prime des bureaux parisiens (4,25 à 4,50 % fin septembre selon JLL), ce qui veut dire que la prime de risque est nulle et que les valeurs d'expertise de fin d'année seront sous pression. Je n'ai pas ajouté l'€STR : la dernière valeur lisible date du 16 décembre.",
+ "reading": {
+  "minutes": 10,
+  "questions": [
+   "Combien pèsent les SCPI, les OPCI grand public et les sociétés civiles au 30 septembre 2026, et lequel recule le plus vite sur un an ?",
+   "Pourquoi les SCPI collectent-elles encore alors que les OPCI et les sociétés civiles décollectent ?",
+   "Que représentent les parts de SCPI en attente, en euros et en pourcentage de la capitalisation ?"
+  ],
+  "section": "Page 1 (l'introduction), page 3 (collecte nette et parts en attente), puis pages 5 et 6 (capitalisation des SCPI, OPCI grand public, sociétés civiles, fonds ELTIF). Laissez la page 2 et le détail des valeurs page 4 pour la semaine prochaine.",
+  "source": "ASPIM et IEIF, communiqué du 4 novembre 2026",
+  "title": "Les fonds immobiliers grand public au troisième trimestre 2026",
+  "url": "https://www.aspim.fr/content/uploads/2026/11/ASPIM_CP-3T-2026_Vdef.pdf",
+  "why": "C'est la photographie de place des trois véhicules grand public. En les lisant côte à côte, vous verrez qu'ils ne pèsent pas pareil (80 Md€, 10 Md€, 20 Md€) et qu'ils ne réagissent pas pareil à la hausse des taux."
+ },
+ "takeaway": "Avant de regarder un rendement, demandez-vous dans quel véhicule il est logé : qui peut y entrer, comment on en sort, et qui fixe le prix. SCPI, OPCI, société civile, SIIC et FPCI donnent cinq réponses différentes.",
+ "test": false,
+ "theme": {
+  "key": "vehicules",
+  "title": "Lundi : les fonds",
+  "week": 1,
+  "weekTitle": "Les véhicules"
+ }
+}
