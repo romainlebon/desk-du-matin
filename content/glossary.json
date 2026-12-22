@@ -446,5 +446,13 @@
   "definition": "Une banque centrale laisse ses obligations arriver à échéance sans les remplacer, ce qui pousse les taux longs à la hausse.",
   "example": "La BCE réduit son portefeuille APP depuis 2023.",
   "theme": "monetaire"
+ },
+ {
+  "id": "marge-de-credit",
+  "date": "2026-12-22",
+  "term": "Marge de crédit",
+  "definition": "Ce que la banque ajoute au taux de référence (Euribor ou swap) pour se payer du risque de l'emprunteur. Elle se négocie et dépend surtout des garanties, du niveau de dette et de la qualité des immeubles. Le taux de référence, lui, vient du marché.",
+  "example": "Euribor 3 mois à 2,931 % (18 décembre 2026) + marge de 1,77 % = 4,70 % de coût de la dette, avant frais et couverture.",
+  "theme": "dette"
  }
 ]

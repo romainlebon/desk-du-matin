@@ -90,7 +90,8 @@
    "2026-12-15": 3.1,
    "2026-12-16": 3.09,
    "2026-12-17": 3.14,
-   "2026-12-18": 3.18
+   "2026-12-18": 3.18,
+   "2026-12-21": 3.2
   },
   "source": "Idéal Investisseur (clôtures)",
   "unit": "%",
@@ -103,11 +104,12 @@
   "order": 7.2,
   "points": {
    "2026-12-17": 0.477,
-   "2026-12-18": 0.503
+   "2026-12-18": 0.503,
+   "2026-12-21": 0.55
   },
   "source": "Trading Economics (clôtures)",
   "unit": "%",
-  "url": "https://tradingeconomics.com/bonds",
+  "url": "https://tradingeconomics.com/switzerland/government-bond-yield",
   "what": "Le taux de la Confédération à 10 ans. C'est le taux sans risque en franc suisse : un immeuble à Zurich ou Genève à 2 % offre encore une prime confortable au-dessus."
  },
  {
@@ -173,7 +175,8 @@
   "order": 7.4,
   "points": {
    "2026-12-17": 2.66,
-   "2026-12-18": 2.695
+   "2026-12-18": 2.695,
+   "2026-12-21": 2.71
   },
   "source": "Trading Economics (clôtures)",
   "unit": "%",
@@ -228,7 +231,8 @@
    "2026-12-15": 4.4,
    "2026-12-16": 4.41,
    "2026-12-17": 4.49,
-   "2026-12-18": 4.52
+   "2026-12-18": 4.52,
+   "2026-12-21": 4.54
   },
   "source": "Idéal Investisseur (clôtures)",
   "unit": "%",
@@ -270,7 +274,8 @@
    "2026-12-15": 129.6,
    "2026-12-16": 131.8,
    "2026-12-17": 134.8,
-   "2026-12-18": 133.6
+   "2026-12-18": 133.6,
+   "2026-12-21": 133.9
   },
   "source": "Idéal Investisseur (clôtures)",
   "unit": "pb",
@@ -291,11 +296,12 @@
    "2026-12-15": 4.84,
    "2026-12-16": 4.9,
    "2026-12-17": 4.99,
-   "2026-12-18": 4.98
+   "2026-12-18": 4.98,
+   "2026-12-21": 5.02
   },
-  "source": "Risk Curve (clôtures)",
+  "source": "Risk Curve (clôtures) ; Daily Letter pour le 21 décembre 2026",
   "unit": "%",
-  "url": "https://riskcurve.markets/10-year-treasury-yield",
+  "url": "https://dailyletter.us/story/10-year-treasury-yield-closes-5-02-percent-chicago-fed-index-falls-minus-0",
   "what": "Le taux de l'État américain à 10 ans, référence mondiale. Quand il monte, les taux européens suivent souvent, et les fonds américains comparent leurs rendements immobiliers en Europe à ce niveau."
  }
 ]

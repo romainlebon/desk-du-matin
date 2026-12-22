@@ -1,0 +1,162 @@
+{
+ "date": "2026-12-22",
+ "generatedAt": "2026-12-22T07:00:00+01:00",
+ "theme": {
+  "key": "vehicules",
+  "title": "Mardi : politique monétaire",
+  "week": 1,
+  "weekTitle": "Les véhicules"
+ },
+ "headline": "La hausse de la BCE s'applique demain : qui la paie, et dans quel véhicule ?",
+ "brief": "Le taux de dépôt passe à 2,75 % demain, mercredi 23 décembre. Une foncière cotée, un fonds fermé et une SCPI ne ressentent pas cette hausse de la même façon, parce qu'ils ne trouvent pas leur argent au même endroit. L'actualité d'hier donne un exemple de chaque. Le concept et l'exercice portent sur la marge de crédit, la seule partie du taux d'un prêt que l'emprunteur peut négocier.",
+ "ratesComment": "Lundi, l'OAT 10 ans a fini à 4,54 % et le Bund à 3,20 %, chacun en hausse de 2 pb. L'écart ne bouge presque pas (133,9 pb) : c'est tout le marché européen qui monte, pas le risque français. Sur une semaine, l'OAT a pris 12 pb. Aux États-Unis, le Treasury 10 ans repasse au-dessus de 5 %, à 5,02 % (+4 pb), avant l'indice de prix PCE de mercredi. L'Euribor 3 mois affiché est celui du vendredi 18 décembre (2,931 %) : le fixing de lundi n'était pas encore disponible sur les sources gratuites consultées. Pour un acheteur qui emprunte à Euribor + 180 pb (marge prise comme exemple), la dette coûte environ 4,73 %, soit plus que le haut de la fourchette du taux prime des bureaux parisiens (4,50 % fin septembre selon JLL). Emprunter pour acheter ce type d'immeuble réduit donc le rendement courant au lieu de l'augmenter.",
+ "agenda": [
+  {
+   "date": "2026-12-23",
+   "bank": "BCE",
+   "event": "Entrée en vigueur de la hausse du 17 décembre : dépôt 2,75 %, refinancement 2,90 %, prêt marginal 3,15 %",
+   "url": "https://www.banque-france.fr/system/files/2026-12/communique-de-presse-bce_2026-12-17_Decisions-de-politique-monetaire.pdf",
+   "why": "La décision date de jeudi dernier, mais les banques ne touchent 2,75 % sur leurs dépôts qu'à partir de demain. L'Euribor avait commencé à monter avant même la réunion."
+  },
+  {
+   "date": "2026-12-23",
+   "bank": "Fed",
+   "event": "Publication de l'indice de prix PCE aux États-Unis",
+   "url": "https://dailyletter.us/story/10-year-treasury-yield-closes-5-02-percent-chicago-fed-index-falls-minus-0",
+   "why": "C'est la mesure d'inflation que suit la Fed. Un chiffre élevé renforcerait l'attente d'une hausse en janvier, estimée à environ 83 % par le marché, et pousserait les taux longs vers le haut, en Europe aussi."
+  }
+ ],
+ "news": [
+  {
+   "tag": "Financement",
+   "source": "Pandox, communiqué relayé par Inderes",
+   "published": "2026-12-21",
+   "title": "Pandox refinance 10,6 milliards de couronnes et ramène sa marge de 2,50 % à 1,77 %",
+   "url": "https://www.inderes.fi/en/releases/pandox-has-entered-into-agreements-for-new-secured-financing-of-sek-106-billion",
+   "summary": "La foncière hôtelière cotée à Stockholm signe avec cinq banques (AIB, Bank of Ireland, DNB, NatWest, SEB) pour 10,6 MdSEK, soit environ 943 M€ selon CRE Herald. Ce prêt garanti remplace le crédit sans garantie qui avait financé le rachat du groupe hôtelier Dalata. Durée moyenne de 3,8 ans, deux tiers en euros et un tiers en livres. La réserve de liquidité augmente d'environ 3,1 MdSEK.",
+   "why": "Les banques centrales montent leurs taux et Pandox paie pourtant une marge plus basse. Une partie de l'explication tient à la garantie : si l'emprunteur fait défaut, la banque peut se rembourser sur les actifs donnés en gage. C'est le concept du jour, et l'exercice reprend ces chiffres."
+  },
+  {
+   "tag": "Banques centrales",
+   "source": "BCE, présentation de Philip Lane à Dublin",
+   "published": "2026-12-21",
+   "title": "Philip Lane détaille la décision de décembre : l'inflation encore à 2,4 % fin 2027",
+   "url": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf",
+   "summary": "Le chef économiste de la BCE a présenté les projections de décembre. L'inflation de la zone euro passerait de 3,8 % au quatrième trimestre 2026 à 2,4 % fin 2027, puis 2,3 % fin 2028 et 1,9 % fin 2029. Le chiffre de fin 2027 est relevé de 0,5 point par rapport à septembre. Le document est un jeu de graphiques, sans indication sur la prochaine décision.",
+   "why": "Tant que la cible de 2 % n'est pas en vue avant 2029, un business plan qui compte sur une baisse rapide de l'Euribor prend un pari. Testez toujours votre coût de dette avec un Euribor stable, puis avec 50 pb de plus."
+  },
+  {
+   "tag": "Fonds",
+   "source": "EuropaProperty",
+   "published": "2026-12-21",
+   "title": "Urban Partners lève 4 Md€ et prévoit environ 200 M€ pour la Pologne",
+   "url": "https://europaproperty.com/urban-partners-may-invest-approx-eur-200-million-in-poland-from-its-record-nsf-vi-fund/",
+   "summary": "Le fonds NSF VI termine sa levée à 4 Md€, pour un objectif de 3,5 Md€. L'article le présente comme le plus gros fonds value-add européen jamais levé. Logement et logistique doivent représenter environ 75 % des capitaux, surtout dans les pays nordiques et en Allemagne. Le niveau d'endettement et le rendement visé ne sont pas indiqués.",
+   "why": "Value-add veut dire acheter un immeuble à améliorer, faire les travaux ou relouer, puis revendre plus cher. C'est la même famille que le FPCI vu hier, en version institutionnelle. L'argent est déjà promis par les investisseurs : le gérant peut acheter pendant que d'autres sont obligés de vendre."
+  },
+  {
+   "tag": "Fonds",
+   "source": "10minhotel",
+   "published": "2026-12-21",
+   "title": "La SCPI Transitions Europe achète un second hôtel à Gijón, en Espagne",
+   "url": "https://10minhotel.com/blog/2026/12/21/transitions-europe-acquiert-hotel-begona-park-gijon/",
+   "summary": "La SCPI d'Arkéa REIM acquiert le Begoña Park, un 4 étoiles d'environ 90 chambres exploité par B&B Hotels avec un bail ferme de 15 ans. Elle participe au financement de la rénovation. Elle a investi 440 M€ depuis janvier et détient 70 actifs. Prix et taux de rendement non communiqués.",
+   "why": "Une SCPI qui collecte peut acheter avec l'argent des nouveaux porteurs, donc avec peu ou pas de dette. La hausse de la BCE l'atteint surtout par un autre chemin : les épargnants comparent son rendement à celui des placements sans risque. Bail ferme signifie que le locataire ne peut pas partir avant 15 ans."
+  }
+ ],
+ "reading": {
+  "source": "BCE, traduction publiée par la Banque de France, 17 décembre 2026",
+  "title": "Déclaration de politique monétaire",
+  "url": "https://www.banque-france.fr/fr/node/1926111",
+  "minutes": 10,
+  "section": "L'introduction, puis « Évaluation des risques » et « Conditions financières et monétaires ». Parcourez plus vite les parties sur l'activité et l'inflation.",
+  "why": "C'est le texte lu par Christine Lagarde après chaque décision. La partie sur les conditions financières montre comment la hausse des taux arrive jusqu'aux entreprises qui empruntent.",
+  "questions": [
+   "À quel taux moyen les entreprises empruntaient-elles auprès des banques en octobre, et quel était ce taux en août ?",
+   "Quelle inflation la BCE prévoit-elle en moyenne pour 2027, et en quelle année revient-elle à 2 % ?",
+   "La BCE voit-elle les risques sur la croissance plutôt à la hausse ou à la baisse ? Même question pour l'inflation."
+  ]
+ },
+ "concept": {
+  "term": "Marge de crédit",
+  "definition": "Le taux d'un prêt immobilier a deux étages. Le premier est le taux de référence, Euribor 3 mois ou swap, que personne ne négocie : il vient du marché et suit la BCE. Le second est la marge, que la banque ajoute pour se payer du risque. Elle dépend des garanties, du niveau de dette par rapport à la valeur des immeubles (la LTV), de la qualité des locataires et de la concurrence entre banques.",
+  "example": "Euribor 3 mois à 2,931 % (18 décembre) + marge de 1,77 % = 4,701 %. Sur 100 M€ empruntés, cela fait 4,70 M€ d'intérêts par an, dont 2,93 M€ au titre du taux de référence et 1,77 M€ au titre de la marge.",
+  "pitfall": "Une marge qui baisse ne veut pas dire que la dette coûte moins cher au total. Si la marge recule de 30 pb pendant que l'Euribor monte de 50 pb, l'emprunteur paie 20 pb de plus. Demandez aussi ce qui a été donné en échange : des hypothèques et des covenants (ratios à respecter) font baisser la marge, mais réduisent la liberté de vendre ou de se réendetter."
+ },
+ "exercise": {
+  "prompt": "On simplifie le cas Pandox : une foncière a 943 M€ de dette, entièrement en euros et à taux variable, sans couverture (la vraie dette est en partie en livres). Euribor 3 mois : 2,931 %. La marge passe de 2,50 % à 1,77 %. 1) Combien économise-t-elle par an ? 2) Quel est son nouveau coût de la dette, en % et en M€ par an ? 3) De combien l'Euribor devrait-il monter pour effacer l'économie, et combien de hausses de 25 pb cela représente-t-il ? 4) Elle achète un hôtel à 5,25 % de rendement (hypothèse). Jusqu'à quel niveau d'Euribor la dette coûte-t-elle moins cher que ce que rapporte l'hôtel ?",
+  "hint": "Coût de la dette = Euribor + marge. Travaillez d'abord en points de base, puis convertissez : 1 pb sur 943 M€ représente 94 300 € par an.",
+  "solution": "1) Baisse de marge : 2,50 % - 1,77 % = 0,73 %, soit 73 pb. Économie : 943 x 0,73 % = 6,9 M€ par an. 2) 2,931 % + 1,77 % = 4,701 %. Intérêts : 943 x 4,701 % = 44,3 M€ par an, contre 943 x 5,431 % = 51,2 M€ avec l'ancienne marge. L'écart est bien de 6,9 M€. 3) Il faut que l'Euribor prenne 73 pb, donc 2,931 % + 0,73 % = 3,661 %. En hausses de 25 pb : 73 / 25 = 2,9, donc trois hausses suffisent si l'Euribor les suit entièrement. 4) Le seuil est 5,25 % - 1,77 % = 3,48 %. L'Euribor peut encore monter de 3,48 - 2,931 = 0,549 point, soit 55 pb. Au-delà, l'effet de levier devient négatif : chaque euro emprunté coûte plus qu'il ne rapporte. L'erreur classique est de calculer la baisse en pourcentage de la marge (0,73 / 2,50 = 29 %) et de l'appliquer aux intérêts totaux. Les intérêts ne baissent que de 6,9 / 51,2 = 13 %, parce que l'Euribor, lui, n'a pas changé."
+ },
+ "quiz": [
+  {
+   "q": "La BCE a décidé le 17 décembre de porter le taux de dépôt de 2,50 % à 2,75 %. Quel taux touchent les banques sur leurs dépôts ce mardi 22 décembre ?",
+   "options": [
+    "2,75 %, la hausse s'applique dès l'annonce",
+    "2,90 %",
+    "2,50 %, la hausse prend effet le 23 décembre",
+    "2,625 %, la moyenne des deux"
+   ],
+   "answer": 2,
+   "explain": "Il y a la date de décision et la date d'effet. La hausse s'applique à partir du mercredi 23 décembre. Le taux de 2,90 % est celui des opérations de refinancement, pas du dépôt.",
+   "theme": "monetaire",
+   "review": false
+  },
+  {
+   "q": "Un prêt est signé à Euribor 3 mois + 1,77 %. L'Euribor est à 2,931 %. Sur 50 M€ empruntés, quels sont les intérêts sur un an, à taux constant ?",
+   "options": [
+    "2,35 M€",
+    "0,89 M€",
+    "1,47 M€",
+    "4,70 M€"
+   ],
+   "answer": 0,
+   "explain": "2,931 % + 1,77 % = 4,701 %, et 50 x 4,701 % = 2,35 M€. 0,89 M€ ne compte que la marge, 1,47 M€ que l'Euribor, et 4,70 M€ correspond à 100 M€ empruntés.",
+   "theme": "dette",
+   "review": false
+  },
+  {
+   "q": "Pourquoi une banque accepte-t-elle en général une marge plus basse sur un prêt garanti par des immeubles ?",
+   "options": [
+    "Parce que la BCE fixe la marge des prêts garantis",
+    "Parce que l'Euribor est plus bas pour ces prêts",
+    "Parce que l'emprunteur ne paie plus d'intérêts la première année",
+    "Parce qu'elle peut se rembourser sur les immeubles si l'emprunteur fait défaut"
+   ],
+   "answer": 3,
+   "explain": "La garantie réduit la perte de la banque en cas de défaut, donc le risque qu'elle doit se faire payer. L'Euribor est le même pour tous, et la BCE ne fixe pas les marges commerciales.",
+   "theme": "dette",
+   "review": false
+  },
+  {
+   "q": "Révision. Quel véhicule a une durée fixée à l'avance et ne permet en principe pas de retrait avant la fin ?",
+   "options": [
+    "Une SCPI à capital variable",
+    "Un FPCI",
+    "Une foncière cotée (SIIC)",
+    "Un OPCI grand public"
+   ],
+   "answer": 1,
+   "explain": "Le FPCI est un fonds fermé : on entre à la levée et on récupère son argent à la fin. Une SCPI à capital variable prévoit le retrait s'il y a des souscriptions en face, l'OPCI rachète ses parts et l'action d'une SIIC se vend en Bourse.",
+   "theme": "vehicules",
+   "review": true
+  },
+  {
+   "q": "Révision. L'OAT gagne 2 pb et le Bund aussi. Que devient l'écart OAT-Bund, et que faut-il en conclure ?",
+   "options": [
+    "Il gagne 4 pb : le risque France augmente",
+    "Il ne bouge pas : les taux montent partout, sans défiance propre à la France",
+    "Il gagne 2 pb : la France emprunte plus cher",
+    "Il perd 2 pb : le risque France diminue"
+   ],
+   "answer": 1,
+   "explain": "L'écart est une soustraction : si les deux taux montent autant, il reste le même. La France emprunte bien plus cher, mais l'Allemagne aussi. C'est ce qui s'est passé lundi, à un arrondi près (133,6 puis 133,9 pb).",
+   "theme": "taux",
+   "review": true
+  }
+ ],
+ "pitch": null,
+ "case": null,
+ "test": false,
+ "takeaway": "Dans un taux d'emprunt, l'Euribor se subit et la marge se négocie. Avant de juger l'effet d'une hausse de la BCE sur un véhicule, regardez combien il a de dette, à taux fixe ou variable, et quand il doit la refinancer."
+}
