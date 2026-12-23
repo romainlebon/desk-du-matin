@@ -454,5 +454,13 @@
   "definition": "Ce que la banque ajoute au taux de référence (Euribor ou swap) pour se payer du risque de l'emprunteur. Elle se négocie et dépend surtout des garanties, du niveau de dette et de la qualité des immeubles. Le taux de référence, lui, vient du marché.",
   "example": "Euribor 3 mois à 2,931 % (18 décembre 2026) + marge de 1,77 % = 4,70 % de coût de la dette, avant frais et couverture.",
   "theme": "dette"
+ },
+ {
+  "id": "anr",
+  "date": "2026-12-23",
+  "term": "ANR (actif net réévalué)",
+  "definition": "Valeur d'expertise des immeubles d'une foncière, moins ses dettes, en général ramenée à une action. On le compare au cours de Bourse : un cours plus bas donne une décote. La version la plus utilisée est le NTA, défini par l'association européenne EPRA.",
+  "example": "Inéa : NTA de 46,40 € par action au 30 juin 2026, cours de 31,10 € le 22 décembre 2026. Décote : 31,10 / 46,40 - 1 = -33,0 %.",
+  "theme": "vehicules"
  }
 ]

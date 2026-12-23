@@ -1,0 +1,153 @@
+{
+ "date": "2026-12-23",
+ "generatedAt": "2026-12-23T07:00:00+01:00",
+ "theme": {
+  "key": "vehicules",
+  "title": "Mercredi : valorisation",
+  "week": 1,
+  "weekTitle": "Les véhicules"
+ },
+ "headline": "Inéa vend à la valeur d'expertise, la Bourse la paie un tiers de moins",
+ "brief": "Une foncière cotée vend un parc d'activités au prix estimé par les experts. Mardi, son action a clôturé environ 33 % sous la valeur de ses immeubles, dettes déduites. Les deux prix portent sur le même patrimoine, mais pas dans le même véhicule. Le concept du jour est l'ANR, l'actif net réévalué, et l'exercice vous fait calculer la décote à la main.",
+ "ratesComment": "Mardi, l'OAT 10 ans a fini à 4,61 % (+7 pb) et le Bund à 3,23 % (+3 pb). Cette fois, la France monte plus vite que l'Allemagne : l'écart passe de 133,9 à 137,7 pb, son plus haut depuis le 1er décembre. Je n'ai pas trouvé d'explication vérifiable à cet écart, donc je ne vous en donne pas. Sur une semaine, l'OAT a pris 21 pb. L'Euribor 3 mois est passé de 2,915 % lundi à 2,939 % mardi, et le Treasury américain reste à 5,02 %. Conséquence pour vous : à 4,61 %, l'OAT dépasse de 11 pb le haut de la fourchette du taux prime des bureaux parisiens (4,50 % fin septembre selon JLL). La prime de risque calculée ainsi est négative, à une réserve près : le taux prime a trois mois, l'OAT date d'hier.",
+ "agenda": [
+  {
+   "date": "2026-12-23",
+   "bank": "BCE",
+   "event": "Le taux de dépôt passe à 2,75 % aujourd'hui (refinancement 2,90 %, prêt marginal 3,15 %)",
+   "url": "https://www.banque-france.fr/system/files/2026-12/communique-de-presse-bce_2026-12-17_Decisions-de-politique-monetaire.pdf",
+   "why": "La hausse votée le 17 décembre s'applique ce matin. L'Euribor l'avait déjà intégrée : n'attendez pas de saut des taux courts aujourd'hui."
+  },
+  {
+   "date": "2026-12-23",
+   "bank": "Fed",
+   "event": "Indice de prix PCE américain de novembre, à 14 h 30 heure de Paris",
+   "url": "https://www.newsquawk.com/headlines/primer-us-pce-due-wednesday-december-23rd-at-1330gmt0830est",
+   "why": "Le consensus attend 3,7 % sur un an, après 3,8 %, et 3,4 % hors énergie et alimentation, après 3,3 %. Un chiffre plus élevé pousserait les taux longs vers le haut, y compris en Europe."
+  }
+ ],
+ "news": [
+  {
+   "tag": "Transaction",
+   "source": "CFNEWS Immo ; communiqué d'Inéa du 18 décembre",
+   "published": "2026-12-21",
+   "title": "Inéa vend le parc d'activités Innovespace de Lieusaint pour 23 M€",
+   "url": "https://www.cfnewsimmo.net/L-actualite/Transactions/Inea-arbitre-l-un-de-ses-parcs-d-activites-historiques-510632",
+   "summary": "La foncière cotée cède 17 525 m² en Seine-et-Marne, entièrement loués à 18 occupants. Ses ventes réalisées ou sécurisées en 2026 atteignent 43 M€, pour un objectif relevé à 40 M€ en juillet. Selon la société, toutes se sont faites à la valeur d'expertise. L'acheteur et le taux de rendement ne figurent pas dans les textes accessibles.",
+   "why": "Une vente au prix de l'expert est un bon test : elle montre qu'un acheteur réel accepte cette valeur, au moins pour cet immeuble. Inéa a aussi besoin de ventes pour sa dette. Son ratio dette sur valeur (LTV) était de 53,8 % fin juin, pour une limite bancaire de 55 %. C'est l'exercice du jour."
+  },
+  {
+   "tag": "Transaction",
+   "source": "Le 10 Minutes Hôtelier et CFNEWS Immo",
+   "published": "2026-12-22",
+   "title": "Extendam et Valotel cèdent le Mercure Paris Alésia, à plus de 325 000 € par chambre",
+   "url": "https://10minhotel.com/blog/2026/12/22/extendam-cede-mercure-paris-alesia-valotel/",
+   "summary": "L'hôtel 4 étoiles de 91 chambres, dans le 14e arrondissement, avait été acquis en 2022. Les vendeurs avaient réuni l'exploitation et les murs, vendus ensemble aujourd'hui. Extendam annonce un TRI supérieur à l'objectif de départ, sans donner le chiffre. L'acheteur n'est pas nommé. Le prix par chambre vient du titre de CFNEWS Immo.",
+   "why": "Un hôtel se compare en prix par chambre, comme un bureau en prix au m². Ici, 325 000 x 91 donne au moins 29,6 M€, un ordre de grandeur que je calcule et non un prix publié. C'est la logique d'un investisseur qui achète, améliore et revend en quelques années : il se juge au TRI, le rendement annuel moyen revente comprise, pas au loyer distribué."
+  },
+  {
+   "tag": "Transaction",
+   "source": "Real Times",
+   "published": "2026-12-21",
+   "title": "Pologne : Żabka vend deux entrepôts pour environ 110 M€ et y reste locataire 15 ans",
+   "url": "https://www.realtimes.co/news/zabka-two-warehouses-1100-store-openings/",
+   "summary": "L'enseigne de supérettes cède ses plateformes de Kąty Wrocławskie et de Rzgów, environ 77 000 m² au total, à une société du groupe LCN Capital Partners. Elle signe deux baux de 15 ans avec options de prolongation. L'argent servira à l'exploitation et à l'expansion. Ni le loyer ni le taux de rendement ne sont publiés.",
+   "why": "C'est un sale and leaseback : l'entreprise vend ses murs et les loue aussitôt. Elle récupère du cash, l'acheteur obtient un loyer long. Le prix ressort à environ 1 430 €/m² (110 M€ / 77 000 m²). Le vrai sujet à vérifier est le loyer : s'il est fixé au-dessus du marché, le prix est gonflé et l'acheteur porte le risque au départ du locataire."
+  }
+ ],
+ "reading": {
+  "source": "La Centrale des SCPI, 22 octobre 2026",
+  "title": "Foncières cotées et prix des parts de SCPI : quel décalage ?",
+  "url": "https://www.centraledesscpi.com/article/foncieres-cotees-signal-avance-prix-parts-scpi",
+  "minutes": 10,
+  "section": "« Les quatre phases d'un retournement », « Ce que l'épisode 2022-2023 a montré », « Où le signal s'est-il trompé ? » et « Foncières cotées et marché : la photographie du premier semestre 2026 ». Laissez la foire aux questions.",
+  "why": "L'article compare deux véhicules qui détiennent les mêmes types d'immeubles. L'un a un prix de Bourse chaque jour, l'autre un prix fixé par la société de gestion à partir d'expertises. Gardez en tête que le site est spécialisé dans les SCPI : ce n'est pas une étude académique.",
+  "questions": [
+   "Pourquoi le cours d'une foncière bouge-t-il avant le prix de part d'une SCPI ?",
+   "De combien de mois les foncières ont-elles précédé les SCPI lors des trois retournements étudiés, et où le signal s'est-il trompé ?",
+   "Quelle est la LTV moyenne des foncières du panel au premier semestre 2026 ? Comparez-la à celle d'Inéa (53,8 %)."
+  ]
+ },
+ "concept": {
+  "term": "ANR (actif net réévalué) et décote",
+  "definition": "L'ANR est ce qui resterait aux actionnaires d'une foncière si l'on prenait ses immeubles à leur valeur d'expertise et que l'on retirait ses dettes. On le divise par le nombre d'actions pour le comparer au cours. Si le cours est plus bas, l'action se paie avec une décote : décote = cours / ANR - 1. Les foncières européennes publient trois versions, définies par l'association EPRA. Le NTA suppose que la société continue son activité, et c'est celui qu'on compare d'habitude au cours. Le NRV ajoute les frais pour reconstituer le patrimoine. Le NDV simule une liquidation.",
+  "example": "Inéa au 30 juin 2026 : NTA de 46,40 € par action, NRV de 52,40 €, NDV de 46,70 €. L'action a clôturé à 31,10 € le 22 décembre (Idéal Investisseur). Décote sur le NTA : 31,10 / 46,40 - 1 = -33,0 %. L'investisseur paie 67 centimes pour 1 € d'actif net estimé.",
+  "pitfall": "Une décote n'est pas forcément une bonne affaire. Le cours est d'hier, l'expertise a six mois, et la Bourse anticipe peut-être une baisse des valeurs. La dette amplifie tout : si les immeubles d'Inéa (1 120,2 M€) perdaient 5 %, soit 56 M€, l'ANR perdrait 56 / 501,6 = 11,2 %, parce que la dette, elle, ne baisse pas."
+ },
+ "exercise": {
+  "prompt": "Inéa, chiffres publiés au 30 juin 2026 : NTA de 46,40 € par action, 10,819 millions d'actions, immeubles à 1 120,2 M€ et dette nette de 603,1 M€ au sens des contrats bancaires, limite de LTV à 55 %. Cours : 31,10 €. 1) Quelle est la décote sur le NTA ? 2) De combien les immeubles devraient-ils baisser pour que l'ANR rejoigne le cours ? 3) Inéa vend un immeuble 23 M€, à la valeur d'expertise, et rembourse de la dette avec la totalité. Que devient la LTV ? 4) Quelle baisse de valeur des immeubles ferait atteindre 55 %, avant puis après la vente ?",
+  "hint": "Pour la 2, calculez l'écart en euros par action, puis en millions, et rapportez-le à la valeur des immeubles. Pour la 3, les 23 M€ sortent à la fois de la dette et du patrimoine. Pour la 4, la valeur limite est dette / 0,55.",
+  "solution": "1) 31,10 / 46,40 - 1 = -33,0 %. 2) Écart : 46,40 - 31,10 = 15,30 € par action, soit 15,30 x 10,819 = 165,5 M€. Rapporté aux immeubles : 165,5 / 1 120,2 = 14,8 %. Une décote de 33 % sur l'action correspond donc à une baisse d'environ 15 % des immeubles, à cause de la dette. 3) Avant : 603,1 / 1 120,2 = 53,8 %. Après : (603,1 - 23) / (1 120,2 - 23) = 580,1 / 1 097,2 = 52,9 %. 4) Avant : 603,1 / 0,55 = 1 096,5 M€, soit une baisse de 1 - 1 096,5 / 1 120,2 = 2,1 %. Après : 580,1 / 0,55 = 1 054,7 M€, soit 1 - 1 054,7 / 1 097,2 = 3,9 %. La vente ne réduit la LTV que de 0,9 point, mais elle double presque la marge avant la limite. Deux erreurs fréquentes. Diviser l'écart par le cours (15,30 / 31,10 = 49 %) donne la hausse nécessaire pour rejoindre l'ANR, pas la décote. Et retirer les 23 M€ de la dette seulement (580,1 / 1 120,2 = 51,8 %) oublie que l'immeuble n'est plus là. Le calcul est simplifié : il part des comptes de juin et ignore les frais, les autres ventes et les loyers perdus."
+ },
+ "quiz": [
+  {
+   "q": "Une foncière cotée a un ANR de 80 € par action et un cours de 60 €. Quelle est sa décote ?",
+   "options": [
+    "-33 %",
+    "-20 %",
+    "-25 %",
+    "-75 %"
+   ],
+   "answer": 2,
+   "explain": "60 / 80 - 1 = -25 %. On divise toujours par l'ANR. Diviser l'écart par le cours (20 / 60 = 33 %) donne la hausse nécessaire pour rejoindre l'ANR.",
+   "theme": "vehicules",
+   "review": false
+  },
+  {
+   "q": "Une foncière possède 500 M€ d'immeubles, 250 M€ de dette et 10 millions d'actions. Les immeubles perdent 10 %. Que devient l'ANR par action ?",
+   "options": [
+    "Il passe de 25 € à 20 €, soit -20 %",
+    "Il passe de 25 € à 22,50 €, soit -10 %",
+    "Il passe de 50 € à 45 €, soit -10 %",
+    "Il ne bouge pas, seul le cours baisse"
+   ],
+   "answer": 0,
+   "explain": "Avant : (500 - 250) / 10 = 25 €. Après : (450 - 250) / 10 = 20 €. La dette reste à 250 M€, donc les actionnaires absorbent toute la baisse. Avec une LTV de 50 %, elle est multipliée par deux.",
+   "theme": "dette",
+   "review": false
+  },
+  {
+   "q": "Pourquoi l'action d'une SIIC peut-elle valoir un tiers de moins que son ANR, alors que le prix d'une SCPI à capital variable reste en général proche de sa valeur de reconstitution ?",
+   "options": [
+    "Parce que la SIIC n'a pas d'immeubles en direct",
+    "Parce que l'AMF fixe chaque jour la décote des SIIC",
+    "Parce que la SCPI n'a jamais de dette",
+    "Parce que le cours vient des acheteurs et vendeurs en Bourse, alors que le prix de la SCPI est fixé par le gérant dans une bande de 10 %"
+   ],
+   "answer": 3,
+   "explain": "Le prix de l'action se forme en Bourse, sans lien obligatoire avec l'expertise. Celui de la SCPI est fixé par la société de gestion, qui doit se justifier au-delà de 10 % d'écart avec la valeur de reconstitution.",
+   "theme": "vehicules",
+   "review": false
+  },
+  {
+   "q": "Révision. Un emprunteur renégocie sa marge de 2,10 % à 1,80 %. Pendant ce temps, l'Euribor 3 mois passe de 2,44 % à 2,94 %. Que devient son coût de dette total ?",
+   "options": [
+    "Il baisse de 30 pb",
+    "Il monte de 20 pb",
+    "Il monte de 50 pb",
+    "Il monte de 80 pb"
+   ],
+   "answer": 1,
+   "explain": "Avant : 2,44 + 2,10 = 4,54 %. Après : 2,94 + 1,80 = 4,74 %. La marge fait gagner 30 pb, l'Euribor en coûte 50 : le total monte de 20 pb.",
+   "theme": "dette",
+   "review": true
+  },
+  {
+   "q": "Révision. Le prix d'Immorente est de 300 € et sa valeur de reconstitution provisoire de 301,40 € (Sofidy, décembre 2026). Où se situe le prix ?",
+   "options": [
+    "Il est 0,5 % sous la valeur de reconstitution, dans la bande de 10 %",
+    "Il est 0,5 % au-dessus, dans la bande de 10 %",
+    "Il est 5 % en dessous, dans la bande de 10 %",
+    "Il est sorti de la bande de 10 %"
+   ],
+   "answer": 0,
+   "explain": "300 / 301,40 - 1 = -0,46 %, arrondi à -0,5 %. La bande va de 271,26 € à 331,54 €. La baisse du 16 décembre a donc ramené le prix presque au niveau de la valeur de reconstitution.",
+   "theme": "valeurs",
+   "review": true
+  }
+ ],
+ "pitch": null,
+ "case": null,
+ "test": false,
+ "takeaway": "Le même immeuble a deux prix selon le véhicule : celui de l'expert et celui de la Bourse. Quand vous lisez une décote, demandez quelle baisse des immeubles elle suppose, et combien de dette l'amplifie."
+}
