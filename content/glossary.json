@@ -462,5 +462,13 @@
   "definition": "Valeur d'expertise des immeubles d'une foncière, moins ses dettes, en général ramenée à une action. On le compare au cours de Bourse : un cours plus bas donne une décote. La version la plus utilisée est le NTA, défini par l'association européenne EPRA.",
   "example": "Inéa : NTA de 46,40 € par action au 30 juin 2026, cours de 31,10 € le 22 décembre 2026. Décote : 31,10 / 46,40 - 1 = -33,0 %.",
   "theme": "vehicules"
+ },
+ {
+  "id": "club-deal",
+  "date": "2026-12-24",
+  "term": "Club deal",
+  "definition": "Quelques investisseurs réunis pour acheter un actif précis, choisi avant qu'ils apportent leur argent, dans une société créée pour l'occasion. Ils savent ce qu'ils achètent, mais ne sont pas diversifiés et ne sortent en pratique qu'à la revente. Selon la façon dont il est géré, un club deal peut être un FIA (fonds d'investissement alternatif), avec société de gestion et dépositaire obligatoires.",
+  "example": "Dix investisseurs apportent 2 M€ chacun et la société emprunte 30 M€ pour acheter un immeuble de 50 M€. Si l'immeuble perd 10 % (5 M€), leur mise de 20 M€ en perd 25 %.",
+  "theme": "vehicules"
  }
 ]

@@ -1,0 +1,153 @@
+{
+ "date": "2026-12-24",
+ "generatedAt": "2026-12-24T07:00:00+01:00",
+ "theme": {
+  "key": "vehicules",
+  "title": "Jeudi : marché de l'investissement",
+  "week": 1,
+  "weekTitle": "Les véhicules"
+ },
+ "headline": "Hôtels de Disneyland Paris : 240 M€ en 2019, environ 360 M€ aujourd'hui",
+ "brief": "Un fonds et un groupe d'investisseurs privés revendent ensemble trois hôtels achetés il y a sept ans. Ce montage se rapproche du club deal, le dernier véhicule de la semaine : quelques investisseurs, un actif choisi d'avance, une sortie à la revente. L'exercice reprend les deux prix publiés et montre ce que la dette change au résultat, à la hausse comme à la baisse.",
+ "ratesComment": "Mercredi, l'OAT 10 ans a fini à 4,66 % (+5 pb) et le Bund à 3,24 % (+1 pb). L'écart passe de 137,7 à 141,6 pb, son plus haut depuis le 27 novembre. Pour le deuxième jour de suite, la France monte plus vite que l'Allemagne. Trading Economics relie la hausse du taux français au retour des investisseurs vers les actions et à l'attente d'une nouvelle hausse de la BCE en mars, mais cela n'explique pas pourquoi l'Allemagne bouge si peu. Sur une semaine, l'OAT a pris 25 pb. L'Euribor 3 mois monte à 2,948 % (+0,9 pb). Le Treasury américain reste à 5,02 % : l'inflation PCE hors énergie et alimentation est sortie à 3,4 % sur un an, comme prévu. Pour vous : l'OAT dépasse maintenant de 16 pb le taux prime des bureaux du QCA parisien (4,50 % fin septembre, selon Knight Frank et le haut de fourchette de JLL).",
+ "agenda": [
+  {
+   "date": "2026-12-24",
+   "bank": "Euronext",
+   "event": "Demi-séance à Paris aujourd'hui, Bourse fermée demain, reprise lundi 28 décembre",
+   "url": "https://live.euronext.com/en/resources/trading-hours-holidays",
+   "why": "Il y a peu d'acheteurs et de vendeurs entre Noël et le Nouvel An. Un taux ou un cours peut bouger plus que d'habitude sans vraie nouvelle : évitez de tirer une conclusion d'une seule clôture."
+  },
+  {
+   "date": "2027-01-06",
+   "bank": "Eurostat",
+   "event": "Première estimation de l'inflation de décembre en zone euro",
+   "url": "https://www.ecb.europa.eu/press/calendars/statscal/ges/html/sthicp.fr.html",
+   "why": "Elle était de 3,7 % en novembre, après 4,0 % en octobre. Un nouveau recul affaiblirait l'argument pour une hausse de la BCE en mars, donc la pression sur l'Euribor."
+  }
+ ],
+ "news": [
+  {
+   "tag": "Transaction",
+   "source": "CoStar ; communiqué de TPG du 23 décembre",
+   "published": "2026-12-23",
+   "title": "TPG et QuinSpark achètent trois hôtels près de Disneyland Paris, pour environ 360 M€ selon CoStar",
+   "url": "https://www.costar.com/article/1249191574/5-things-to-know-for-date",
+   "summary": "Dream Castle, Grand Magic et Explorers totalisent 1 183 chambres. TPG AG Europe Real Estate apporte les capitaux avec QuinSpark, qui investit aussi et pilote l'exploitation. Des rénovations sont prévues. Les vendeurs sont un fonds géré par Benson Elliot et un groupe d'investisseurs privés, associés à 50/50 lors de l'achat de 2019, pour environ 240 M€. Le communiqué ne donne pas le prix : CoStar parle d'environ 360 M€.",
+   "why": "Cela fait environ 304 000 € par chambre, à comparer aux 325 000 € et plus du Mercure Paris Alésia, vu hier. Regardez aussi qui est autour de la table : côté acheteur, un investisseur financier et un spécialiste de l'exploitation qui met son propre argent. Cette mise compte, parce que celui qui gère perd aussi si l'opération rate."
+  },
+  {
+   "tag": "Fonds",
+   "source": "Idéal Investisseur",
+   "published": "2026-12-23",
+   "title": "La SCPI Eurovalys baisse son prix de part de 14,6 %, de 48 à 41 €",
+   "url": "https://www.ideal-investisseur.fr/placements/scpi-eurovalys-le-prix-de-la-part-chute-de-146-les-demandes-de-retrait-saccumulent-34323.html",
+   "summary": "Le nouveau prix s'applique depuis le 22 décembre. La SCPI d'Advenis REIM pèse 951 M€. Fin septembre, 22 105 parts attendaient un acheteur (2,23 % du total), contre 6 363 fin 2025. La dette représente 34,33 % et le taux d'occupation financier 90,85 %. Au troisième trimestre, elle a vendu deux immeubles allemands pour 62,5 M€, au-dessus de leur dernière estimation.",
+   "why": "La valeur de reconstitution publiée au 30 juin est de 46,80 €. Le prix de 41 € est 12,4 % en dessous, donc hors de la bande de 10 %. L'explication : le gérant s'attend à une valeur nettement plus basse, publiée fin janvier, et dit que 41 € sera légèrement en dessous. Comparez toujours un prix de part à une valeur de la même date."
+  },
+  {
+   "tag": "Transaction",
+   "source": "M&G, communiqué",
+   "published": "2026-12-21",
+   "title": "M&G achète deux entrepôts de 126 000 m² près de Rome",
+   "url": "https://group.mandg.com/news-and-insights/press-releases/2026/21-12-2026",
+   "summary": "Le M&G European Property Fund acquiert deux bâtiments livrés en 2022 et 2024 à Passo Corese, loués à long terme à des acteurs italiens de la distribution alimentaire et du pneu. Le fonds, lancé en 2006, affiche une GAV de 5,9 Md€ au 30 septembre et plus de 100 actifs dans 12 pays. Prix, rendement, durée des baux et vendeur ne sont pas communiqués.",
+   "why": "C'est l'inverse du club deal : l'investisseur achète un morceau de plus de 100 immeubles, sans choisir chacun d'eux. La GAV est la valeur totale des actifs, avant de retirer la dette. Avec 25 % de dette (hypothèse), il resterait 5,9 x 0,75 = 4,4 Md€ aux investisseurs. Ne comparez jamais la GAV d'un fonds à l'actif net d'un autre."
+  }
+ ],
+ "reading": {
+  "source": "Knight Frank, octobre 2026",
+  "title": "Le marché de l'investissement en France, 3e trimestre 2026",
+  "url": "https://www.knightfrank.fr/fichiers/publications2020/file//knight-frank-investissement-france-t3-2026-6aeb0b4d1110c777680630.pdf",
+  "minutes": 10,
+  "section": "Pages 10 à 13 : les investisseurs étrangers, les fonds et les privés, les SCPI et OPCI, puis les taux de rendement prime. Laissez les chapitres par classe d'actifs pour plus tard.",
+  "why": "Cette semaine, vous avez vu les véhicules un par un. Ces quatre pages montrent lesquels achètent vraiment en France en 2026, et avec quel poids.",
+  "questions": [
+   "Quelle part des volumes les fonds d'investissement représentent-ils sur neuf mois, et combien sans l'opération Blackstone / Proudreed ?",
+   "Quel est le poids des investisseurs privés en 2026, et leur moyenne habituelle ?",
+   "Quelle part reste-t-il aux SCPI et OPCI, et pourquoi leur argent va-t-il ailleurs ?"
+  ]
+ },
+ "concept": {
+  "term": "Club deal",
+  "definition": "Un club deal réunit quelques investisseurs autour d'un actif précis, choisi avant qu'ils apportent leur argent. Ils passent en général par une société créée pour l'occasion, qui achète, emprunte, encaisse les loyers et revend. La différence avec un fonds classique : dans un fonds, vous confiez votre argent à un gérant qui choisira les immeubles ; dans un club deal, vous connaissez l'immeuble avant de signer. En échange, vous n'êtes pas diversifié et vous ne sortez en pratique qu'à la revente.",
+  "example": "Dix investisseurs apportent 2 M€ chacun, soit 20 M€. La société emprunte 30 M€ à Euribor 2,948 % + marge de 1,80 % (hypothèse), soit 4,748 %, et achète un immeuble 50 M€, frais compris. Loyer net : 2,40 M€, soit 4,80 %. Intérêts : 30 x 4,748 % = 1,42 M€. Il reste 0,98 M€, soit 4,9 % des 20 M€ apportés, avant frais de gestion et impôts. Si le locataire unique part, le loyer tombe à zéro mais les 1,42 M€ d'intérêts restent dus.",
+  "pitfall": "Un club deal n'échappe pas forcément aux règles des fonds. Le 9 septembre 2025, la Commission des sanctions de l'AMF a jugé que deux club deals hôteliers, avec 14 et 7 investisseurs, étaient des FIA (fonds d'investissement alternatifs) : l'argent était collecté auprès de plusieurs personnes, selon une politique définie, et les associés ne décidaient pas de la gestion courante. Il fallait donc une société de gestion et un dépositaire (décision SAN-2025-08, sur amf-france.org). La question à poser est : qui décide vraiment ?"
+ },
+ "exercise": {
+  "prompt": "Les trois hôtels de Disneyland Paris : achat pour environ 240 M€ fin septembre 2019, revente pour environ 360 M€ (CoStar) fin décembre 2026, 1 183 chambres. Comptez 7,2 ans. 1) Quel est le prix par chambre à l'achat et à la revente ? 2) Quelle est la hausse totale du prix, et la hausse moyenne par an ? 3) Hypothèse : l'achat a été financé à moitié par une dette remboursée en une fois à la revente. Par combien les investisseurs multiplient-ils leur mise, et que reçoit celui qui a mis 3 M€ ? 4) Même dette, mais les hôtels se revendent 20 % moins cher qu'à l'achat. Quelle est la perte des investisseurs ?",
+  "hint": "Hausse moyenne par an = (prix final / prix initial) puissance (1 / nombre d'années) - 1. Pour les 3 et 4, remboursez d'abord la banque : les investisseurs reçoivent ce qui reste.",
+  "solution": "1) Achat : 240 M€ / 1 183 = 202 900 € par chambre. Revente : 360 M€ / 1 183 = 304 300 €. 2) 360 / 240 - 1 = +50 %. Par an : 1,5 puissance (1 / 7,2) - 1 = 5,8 %. Diviser 50 % par 7,2 donne 6,9 % : c'est faux, car cela oublie que chaque hausse s'applique à un prix déjà augmenté. 3) Dette : 120 M€. Mise : 120 M€. À la revente, 360 - 120 = 240 M€ pour les investisseurs, soit 240 / 120 = 2,0 fois la mise, au lieu de 1,5 fois sans dette. Par an, 2 puissance (1 / 7,2) - 1 = 10,1 %. Celui qui a mis 3 M€ reçoit 6 M€. 4) Prix de revente : 240 x 0,80 = 192 M€. Après la banque : 192 - 120 = 72 M€. Perte : 72 / 120 - 1 = -40 %. Avec 50 % de dette, une variation du prix est multipliée par deux, dans les deux sens. Limite importante : ce calcul ne regarde que les prix. Il ignore les bénéfices d'exploitation, les intérêts, les frais et les travaux faits depuis 2019. Ce n'est donc pas le TRI réel des vendeurs, et leur dette n'est pas publiée dans les textes consultés."
+ },
+ "quiz": [
+  {
+   "q": "Qu'est-ce qui distingue le mieux un club deal d'un fonds diversifié comme celui de M&G ?",
+   "options": [
+    "Il est garanti par l'AMF",
+    "L'investisseur connaît l'actif avant d'apporter son argent",
+    "Il n'a jamais de dette",
+    "On peut en sortir chaque jour"
+   ],
+   "answer": 1,
+   "explain": "Dans un club deal, l'actif est choisi d'avance. Dans un fonds diversifié, le gérant choisit les immeubles. Un club deal peut très bien s'endetter, et la sortie se fait en général à la revente. L'AMF ne garantit aucun placement.",
+   "theme": "vehicules",
+   "review": false
+  },
+  {
+   "q": "Un club deal achète un immeuble 40 M€ avec 24 M€ de dette, puis le revend 48 M€. Hors loyers et frais, quel est le gain des investisseurs sur leur mise ?",
+   "options": [
+    "+20 %",
+    "+33 %",
+    "+100 %",
+    "+50 %"
+   ],
+   "answer": 3,
+   "explain": "La mise est de 40 - 24 = 16 M€. À la revente, il reste 48 - 24 = 24 M€. 24 / 16 - 1 = +50 %. L'immeuble n'a pris que 20 % : la dette, de 60 %, multiplie la variation par 2,5. Une baisse serait multipliée de la même façon.",
+   "theme": "dette",
+   "review": false
+  },
+  {
+   "q": "Pourquoi l'AMF a-t-elle considéré en 2025 que deux club deals hôteliers étaient des FIA ?",
+   "options": [
+    "Parce que plusieurs investisseurs apportaient de l'argent selon une politique définie, sans décider de la gestion courante",
+    "Parce que tout achat d'hôtel à plusieurs est un FIA",
+    "Parce qu'ils étaient cotés en Bourse",
+    "Parce qu'ils avaient plus de 100 investisseurs"
+   ],
+   "answer": 0,
+   "explain": "Ils n'avaient que 14 et 7 investisseurs. Ce qui compte : l'argent est collecté auprès de plusieurs personnes, investi selon une politique définie, et les associés n'ont pas le pouvoir direct sur les décisions courantes.",
+   "theme": "vehicules",
+   "review": false
+  },
+  {
+   "q": "Révision. Eurovalys fixe son prix à 41 €. Sa dernière valeur de reconstitution publiée, au 30 juin, est de 46,80 €. Quel est l'écart ?",
+   "options": [
+    "-14,6 %, hors de la bande de 10 %",
+    "-5,8 %, dans la bande de 10 %",
+    "-12,4 %, hors de la bande de 10 %",
+    "+14,1 %, hors de la bande de 10 %"
+   ],
+   "answer": 2,
+   "explain": "41 / 46,80 - 1 = -12,4 %. Les -14,6 % sont la baisse du prix (de 48 à 41 €), et +14,1 % vient d'une division dans le mauvais sens. 5,80 est l'écart en euros. La valeur de juin est ancienne : la prochaine est attendue fin janvier.",
+   "theme": "valeurs",
+   "review": true
+  },
+  {
+   "q": "Révision. Une foncière a un ANR de 50 € par action et l'action cote 35 €. Elle a une LTV de 50 %. Quelle baisse des immeubles ramènerait l'ANR au niveau du cours ?",
+   "options": [
+    "30 %",
+    "15 %",
+    "43 %",
+    "60 %"
+   ],
+   "answer": 1,
+   "explain": "La décote est de 35 / 50 - 1 = -30 %. Avec 50 % de dette, 50 € d'ANR correspondent à 100 € d'immeubles. Il faut perdre 15 €, soit 15 / 100 = 15 %. C'est le même mécanisme que dans l'exercice du jour : la dette double l'effet.",
+   "theme": "vehicules",
+   "review": true
+  }
+ ],
+ "pitch": null,
+ "case": null,
+ "test": false,
+ "takeaway": "Dans un club deal, on connaît l'immeuble, mais on n'en a qu'un. Avant de regarder le rendement, demandez qui décide, combien il y a de dette et comment on sort."
+}
