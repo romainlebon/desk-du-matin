@@ -1,0 +1,160 @@
+{
+ "date": "2026-12-28",
+ "generatedAt": "2026-12-28T07:00:00+01:00",
+ "theme": {
+  "key": "valeurs",
+  "title": "Lundi : les fonds",
+  "week": 2,
+  "weekTitle": "Les valeurs"
+ },
+ "headline": "SCPI en 2026 : 20 hausses de prix de 1,8 % en moyenne, 11 baisses de 12,1 %",
+ "brief": "Nouvelle semaine, nouveau thème : les valeurs. Tout part d'un chiffre que presque personne ne regarde, la valeur d'expertise des immeubles. Les experts rendent leurs estimations de fin d'année, et les prix de parts suivent. L'exercice montre comment une baisse de moins de 5 % des immeubles peut donner une baisse de près de 12 % du prix de la part.",
+ "ratesComment": "Dernière cotation avant Noël, jeudi 24 : l'OAT 10 ans finit à 4,70 % (+4 pb) et le Bund à 3,26 % (+2 pb). L'écart passe à environ 144 pb, contre 141,6 mercredi. L'OAT a pris 18 pb depuis le vendredi 18. Attention à la source : notre série habituelle s'arrête au 23, ces deux taux viennent de Trading Economics et l'écart est calculé à partir d'eux. Une petite partie du mouvement peut donc venir du changement de source. L'Euribor 3 mois monte à 2,971 % (+2,3 pb), alors que Yannis Stournaras, membre du Conseil des gouverneurs de la BCE, demandait le même jour une pause à la prochaine réunion (Boursorama). Le Treasury américain finit vers 5,03 % (+1 pb). Pour vous : l'OAT dépasse de 20 pb le haut de la fourchette du taux prime des bureaux du QCA (4,50 % fin septembre, JLL). C'est exactement ce qui pousse les experts à relever leurs taux de rendement, donc à baisser leurs valeurs.",
+ "agenda": [
+  {
+   "date": "2026-12-30",
+   "bank": "Fed",
+   "event": "Compte rendu de la réunion des 8 et 9 décembre, à 20 h heure de Paris",
+   "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+   "why": "Il détaille les débats derrière la hausse du 9 décembre. S'il confirme d'autres hausses en 2027, le Treasury peut rester au-dessus de 5 % et tirer les taux européens. Une partie de la presse annonce le 31 : nous retenons le calendrier de la Fed."
+  },
+  {
+   "date": "2026-12-31",
+   "bank": "Conseil constitutionnel",
+   "event": "Décision attendue sur le budget 2027 (date non annoncée)",
+   "url": "https://stephanelarue.com/budget-2027-au-25-decembre-aucune-des-deux-lois-n-est-encore-en-vigueur/",
+   "why": "Le texte a été adopté le 18 décembre, mais il ne peut pas être publié avant la décision, et il doit l'être avant le 31 pour s'appliquer au 1er janvier. Le budget est une des raisons citées pour la hausse du taux français."
+  },
+  {
+   "date": "2027-01-06",
+   "bank": "Eurostat",
+   "event": "Première estimation de l'inflation de décembre en zone euro",
+   "url": "https://www.ecb.europa.eu/press/calendars/statscal/ges/html/sthicp.fr.html",
+   "why": "Elle était de 3,7 % en novembre. C'est le prochain chiffre qui peut changer l'avis du marché sur une hausse de la BCE en mars."
+  }
+ ],
+ "news": [
+  {
+   "tag": "Fonds",
+   "source": "Pierrepapier.fr",
+   "published": "2026-12-24",
+   "title": "SCPI : 20 hausses et 11 baisses de prix de part en 2026",
+   "url": "https://pierrepapier.fr/scpi/scpi-20-hausses-11-baisses-de-prix-de-part-en-2026/",
+   "summary": "Les hausses sont de 1,8 % en moyenne, les baisses de 12,1 %. Les deux dernières hausses sont Corum USA (200 à 202 €) et NCap Continent (210 à 214 €). Côté baisses, la liste va d'Atout Pierre Diversification (-6,98 %) à Elysées Pierre (-16,82 %), avec Eurovalys et quatre SCPI de Sofidy en décembre. Environ la moitié des hausses ont été décidées au dernier trimestre. 14 SCPI ont suspendu la variabilité de leur capital.",
+   "why": "Le nombre de hausses ne dit pas grand-chose : regardez la taille des mouvements. Une hausse de 1 % décidée fin décembre ajoute un point à la performance globale annuelle, autant que si elle datait de février : cela aide à comprendre pourquoi elles tombent en fin d'année. Vérifiez aussi les moyennes : 12,1 % ne se retrouve qu'en comptant Efimmo 1 pour ses deux baisses de l'année, soit -15,09 % au total."
+  },
+  {
+   "tag": "Transaction",
+   "source": "Praemia REIM France, communiqué repris par Pierrepapier.fr",
+   "published": "2026-12-23",
+   "title": "Praemia Healthcare vend les murs de la Polyclinique de Limoges, 95 M€ droits inclus",
+   "url": "https://pierrepapier.fr/communique/praemia-healthcare-cede-les-murs-de-la-polyclinique-de-limoges-pour-95-millions-deuros/",
+   "summary": "L'acheteur est l'exploitant lui-même, un groupe de santé régional soutenu par ses médecins actionnaires et par Elsan, actionnaire minoritaire. Praemia Healthcare avait acheté le site en 2012, déjà à son exploitant. Il compte environ 31 000 m². L'argent servira à réduire la dette du vendeur. Ni le rendement ni la valeur d'expertise ne sont publiés. Selon CFNEWS IMMO, c'est la première opération de santé de plus de 50 M€ de l'année.",
+   "why": "95 M€ droits inclus, ce n'est pas ce que touche le vendeur. Avec 7 % de frais (hypothèse), le prix hors droits serait de 95 / 1,07 = 88,8 M€. C'est ce second chiffre qu'il faudrait comparer à l'expertise. Quand vous lisez un prix, cherchez toujours s'il est droits inclus ou hors droits : ici, l'écart est de 6 M€."
+  },
+  {
+   "tag": "Dette",
+   "source": "Selectirente, communiqué",
+   "published": "2026-12-23",
+   "title": "Selectirente signe un crédit de 120 M€ sur cinq ans",
+   "url": "https://www.boursorama.com/bourse/actualites/selectirente-selectirente-signe-un-credit-corporate-de-120-m-eur-87bd8909110dcd7fa4a2212d9f26b553",
+   "summary": "La foncière cotée de commerces de centre-ville rembourse en avance un crédit de 100 M€ qui arrivait à échéance en février 2027. Société Générale, BECM et Natixis prêtent 40 M€ chacune. Le crédit peut être prolongé deux fois d'un an et augmenté de 40 M€. Le patrimoine vaut 588 M€ fin septembre. La marge n'est pas dans le texte consulté.",
+   "why": "La banque prête en regardant l'expertise : la LTV était de 35,5 % fin juin, pour un patrimoine de 583 M€ hors droits. Le coût moyen de la dette était de 2,6 %. Avec un Euribor à 2,971 % et une marge de 1,80 % (hypothèse), un nouvel emprunt coûterait 4,77 % avant couverture. Refinancer deux mois avant l'échéance évite le risque de ne pas trouver de banque, pas la hausse du coût."
+  }
+ ],
+ "reading": {
+  "source": "Sofidy, 16 décembre 2026",
+  "title": "Point sur les valorisations de nos SCPI",
+  "url": "https://www.sofidy.com/actualites/valorisations-scpi-sofidy-decembre-2026/",
+  "minutes": 10,
+  "section": "L'introduction, puis les parties Immorente et Efimmo 1. Comptez 6 minutes de lecture et 4 pour les questions.",
+  "why": "Vous avez vu ces baisses de prix dans l'actualité du 18 décembre. Lisez maintenant le gérant à la source : il part des expertises et arrive au prix de part. Gardez en tête que c'est lui qui a fixé les prix, donc il défend sa décision.",
+  "questions": [
+   "De combien les immeubles d'Immorente ont-ils baissé au second semestre, et de combien le prix de la part ? Le texte explique-t-il l'écart ?",
+   "Quel type d'actif explique près de 90 % des corrections d'Immorente ?",
+   "Le prix d'Efimmo 1 est-il au-dessus ou en dessous de sa valeur de reconstitution estimée, et de combien en % ?"
+  ]
+ },
+ "concept": {
+  "term": "Valeur d'expertise",
+  "definition": "C'est le prix auquel un expert indépendant estime qu'un immeuble se vendrait aujourd'hui, dans des conditions normales. Elle est donnée hors droits : ce que toucherait le vendeur, sans les frais que paie l'acheteur. L'expert croise en général trois méthodes : diviser le loyer par un taux de rendement, actualiser les flux futurs, comparer avec des ventes récentes. C'est la première marche de l'escalier : expertise, puis valeur de réalisation (on retire la dette), puis valeur de reconstitution (on ajoute les frais), puis prix de la part.",
+  "example": "Un immeuble rapporte 3,0 M€ de loyer net par an. L'expert retient un taux de rendement de 5,00 % : 3,0 / 5,00 % = 60 M€ hors droits. Avec 7 % de frais, l'acheteur paierait 64,2 M€. Si l'expert passe à 5,25 %, la valeur tombe à 57,1 M€, soit -4,8 %. Le loyer n'a pas bougé : seul le taux exigé a changé.",
+  "pitfall": "Une expertise est une opinion datée, pas un prix de vente. Elle s'appuie sur des ventes passées, donc elle suit le marché avec retard, surtout quand il y a peu de transactions. Ne comparez jamais un prix droits inclus à une expertise hors droits : avec 7 % de frais, un immeuble vendu 100 M€ droits inclus ne vaut que 93,5 M€ hors droits. Vous croiriez à une bonne vente alors que le prix est peut-être sous l'expertise."
+ },
+ "exercise": {
+  "prompt": "Une SCPI fictive possède des immeubles qui rapportent 50 M€ de loyers nets par an. L'expert les valorise à 5,00 %. La SCPI a 200 M€ de dette nette et 4 millions de parts. Frais d'acquisition : 7 % de la valeur des immeubles. Commission de souscription : 10 %, ajoutée au total. Prix de la part : 255 €. 1) Calculez la valeur d'expertise, puis les valeurs de réalisation et de reconstitution par part. Où est le prix par rapport à la reconstitution ? 2) L'expert passe à 5,25 %. De combien baissent les immeubles, puis la valeur de réalisation ? 3) Le prix de 255 € reste-t-il dans la bande de 10 % ? 4) Le gérant fixe le nouveau prix à 225 €. Quelle est la baisse, et pourquoi dépasse-t-elle autant celle des immeubles ?",
+  "hint": "Expertise = loyer / taux. Réalisation = expertise - dette. Reconstitution = (réalisation + 7 % de l'expertise) x 1,10. La dette ne bouge pas quand les immeubles baissent.",
+  "solution": "1) Expertise : 50 / 5,00 % = 1 000 M€. Réalisation : 1 000 - 200 = 800 M€, soit 200 € par part. Reconstitution : (800 + 70) x 1,10 = 957 M€, soit 239,25 € par part. Prix : 255 / 239,25 - 1 = +6,6 %, dans la bande. 2) Expertise : 50 / 5,25 % = 952,4 M€, soit -4,8 %. Réalisation : 952,4 - 200 = 752,4 M€, soit -6,0 % (188,10 € par part). La dette amplifie la baisse : 4,8 % x 1 000 / 800 = 6,0 %. 3) Reconstitution : (752,4 + 66,7) x 1,10 = 901,0 M€, soit 225,2 € par part. Prix : 255 / 225,2 - 1 = +13,2 %. Il est hors de la bande, dont le haut est à 225,2 x 1,10 = 247,8 €. 4) 225 / 255 - 1 = -11,8 %. Deux effets se cumulent : la valeur de reconstitution baisse de 5,9 %, et la surcote de 6,6 % disparaît. C'est le même mécanisme qu'Immorente : des immeubles à -3 % au second semestre et un prix à -11,8 %, de 340 à 300 €, alors que l'ancien prix était 7,1 % au-dessus de la reconstitution. Le gérant de notre SCPI aurait pu s'arrêter à 247 €, mais la moindre nouvelle baisse d'expertise l'aurait fait sortir de la bande."
+ },
+ "quiz": [
+  {
+   "q": "Une SCPI achète un immeuble 53,5 M€ droits inclus, avec 7 % de frais. Le lendemain, l'expert confirme que le prix payé était le bon. Quelle valeur d'expertise inscrit-il ?",
+   "options": [
+    "53,5 M€",
+    "49,8 M€",
+    "50,0 M€",
+    "57,2 M€"
+   ],
+   "answer": 2,
+   "explain": "L'expertise est hors droits : 53,5 / 1,07 = 50,0 M€. Faire 53,5 x 0,93 = 49,8 M€ est l'erreur classique : les 7 % se calculent sur le prix hors droits, pas sur le total. Les 3,5 M€ de frais ne se retrouvent donc pas dans la valeur de réalisation.",
+   "theme": "valeurs",
+   "review": false
+  },
+  {
+   "q": "Un immeuble rapporte 3,0 M€ de loyer net. L'expert fait passer son taux de rendement de 5,00 % à 5,50 %. Que devient la valeur ?",
+   "options": [
+    "Elle baisse de 9,1 %, à 54,5 M€",
+    "Elle baisse de 0,5 %, à 59,7 M€",
+    "Elle baisse de 10 %, à 54,0 M€",
+    "Elle monte de 10 %, à 66,0 M€"
+   ],
+   "answer": 0,
+   "explain": "3,0 / 5,00 % = 60 M€ et 3,0 / 5,50 % = 54,5 M€, soit -9,1 %. Le taux augmente de 10 % en proportion, mais la valeur se divise par 1,10 : elle perd 9,1 %, pas 10 %. Et 50 pb ne font pas une baisse de 0,5 %.",
+   "theme": "valeurs",
+   "review": false
+  },
+  {
+   "q": "Les immeubles d'une SCPI perdent 3 % et le gérant baisse le prix de part de 12 %. Quelle est l'explication la plus probable ?",
+   "options": [
+    "Le gérant s'est trompé d'un facteur quatre",
+    "Les loyers ont baissé de 9 %",
+    "La commission de souscription a augmenté",
+    "La dette amplifie la baisse, et le prix était au-dessus de la valeur de reconstitution"
+   ],
+   "answer": 3,
+   "explain": "La dette ne baisse pas, donc l'actif net recule plus que les immeubles. Et si le prix portait une surcote, l'aligner sur la valeur de reconstitution l'efface d'un coup. C'est ce que montre l'exercice : -4,8 % sur les immeubles, -11,8 % sur le prix.",
+   "theme": "valeurs",
+   "review": false
+  },
+  {
+   "q": "Révision. Un fonds annonce une GAV de 5,9 Md€. Il a 30 % de dette par rapport à cette valeur. Quel montant revient aux investisseurs ?",
+   "options": [
+    "5,9 Md€",
+    "4,1 Md€",
+    "1,8 Md€",
+    "7,7 Md€"
+   ],
+   "answer": 1,
+   "explain": "La GAV est la valeur totale des actifs, avant dette. Il reste 5,9 x (1 - 30 %) = 4,1 Md€. Les 1,8 Md€ sont la dette. C'est la même marche que de l'expertise à la valeur de réalisation d'une SCPI.",
+   "theme": "vehicules",
+   "review": true
+  },
+  {
+   "q": "Révision. Au 30 juin 2026, Selectirente publie un NTA de 88,57 € et un NRV de 99,39 € par action. Que représente surtout l'écart de 12 % ?",
+   "options": [
+    "La décote du cours de Bourse",
+    "La dette de la foncière",
+    "Les frais qu'il faudrait payer pour reconstituer le patrimoine",
+    "La hausse attendue des loyers"
+   ],
+   "answer": 2,
+   "explain": "Le NRV ajoute au NTA les frais d'acquisition des immeubles : 99,39 / 88,57 - 1 = +12,2 %. C'est l'équivalent, pour une foncière cotée, du passage de la valeur de réalisation à la valeur de reconstitution. La dette est déjà retirée dans les deux.",
+   "theme": "vehicules",
+   "review": true
+  }
+ ],
+ "pitch": null,
+ "case": null,
+ "test": false,
+ "takeaway": "Expertise, réalisation, reconstitution, prix : quatre marches dans cet ordre. Quand un prix de part tombe, remontez l'escalier pour savoir ce qui vient des immeubles, de la dette et de la surcote."
+}

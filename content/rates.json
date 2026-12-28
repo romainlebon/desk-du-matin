@@ -94,9 +94,10 @@
    "2026-12-18": 3.18,
    "2026-12-21": 3.2,
    "2026-12-22": 3.23,
-   "2026-12-23": 3.24
+   "2026-12-23": 3.24,
+   "2026-12-24": 3.26
   },
-  "source": "Idéal Investisseur (clôtures)",
+  "source": "Idéal Investisseur (clôtures) ; Trading Economics pour le 24 décembre 2026",
   "unit": "%",
   "url": "https://www.ideal-investisseur.fr/en/markets/oat-bund-spread.html",
   "what": "Le taux allemand à 10 ans, référence sans risque de la zone euro. Les investisseurs paneuropéens comparent souvent les rendements immobiliers au Bund plutôt qu'à l'OAT."
@@ -143,11 +144,12 @@
    "2026-12-18": 2.931,
    "2026-12-21": 2.915,
    "2026-12-22": 2.939,
-   "2026-12-23": 2.948
+   "2026-12-23": 2.948,
+   "2026-12-24": 2.971
   },
-  "source": "euribor-rates.eu ; Diário Imobiliário pour les 22 et 23 décembre 2026",
+  "source": "euribor-rates.eu",
   "unit": "%",
-  "url": "https://www.diarioimobiliario.pt/Euribor-2026-12-23T00-00-00-0000",
+  "url": "https://www.euribor-rates.eu/en/current-euribor-rates/2/euribor-rate-3-months/",
   "what": "Le taux auquel les banques de la zone euro se prêtent à 3 mois. C'est l'indice de la plupart des prêts immobiliers à taux variable : coût de la dette = Euribor 3 mois + marge de la banque."
  },
  {
@@ -186,7 +188,9 @@
    "2026-12-18": 2.695,
    "2026-12-21": 2.71,
    "2026-12-22": 2.72,
-   "2026-12-23": 2.73
+   "2026-12-23": 2.73,
+   "2026-12-24": 2.73,
+   "2026-12-25": 2.72
   },
   "source": "Trading Economics (clôtures)",
   "unit": "%",
@@ -246,9 +250,10 @@
    "2026-12-18": 4.52,
    "2026-12-21": 4.54,
    "2026-12-22": 4.61,
-   "2026-12-23": 4.66
+   "2026-12-23": 4.66,
+   "2026-12-24": 4.7
   },
-  "source": "Idéal Investisseur (clôtures)",
+  "source": "Idéal Investisseur (clôtures) ; Trading Economics pour le 24 décembre 2026",
   "unit": "%",
   "url": "https://www.ideal-investisseur.fr/en/markets/oat-bund-spread.html",
   "what": "Le taux auquel l'État français emprunte à 10 ans. C'est le « taux sans risque » auquel on compare un rendement immobilier : l'écart entre les deux est la prime de risque."
@@ -291,9 +296,10 @@
    "2026-12-18": 133.6,
    "2026-12-21": 133.9,
    "2026-12-22": 137.7,
-   "2026-12-23": 141.6
+   "2026-12-23": 141.6,
+   "2026-12-24": 143.6
   },
-  "source": "Idéal Investisseur (clôtures)",
+  "source": "Idéal Investisseur (clôtures) ; calcul à partir de Trading Economics pour le 24 décembre 2026",
   "unit": "pb",
   "url": "https://www.ideal-investisseur.fr/en/markets/oat-bund-spread.html",
   "what": "Ce que la France paie en plus de l'Allemagne pour emprunter à 10 ans. C'est le thermomètre du « risque France » : quand il s'écarte, les investisseurs étrangers demandent plus de rendement sur les actifs français."
@@ -315,11 +321,12 @@
    "2026-12-18": 4.98,
    "2026-12-21": 5.02,
    "2026-12-22": 5.02,
-   "2026-12-23": 5.02
+   "2026-12-23": 5.02,
+   "2026-12-24": 5.03
   },
-  "source": "Risk Curve (clôtures) ; Daily Letter pour le 21 décembre 2026 ; Babypips pour les 22 et 23",
+  "source": "Risk Curve (clôtures) ; Daily Letter pour le 21 décembre 2026 ; Babypips pour les 22 et 23 ; Kavi Market Brief pour le 24",
   "unit": "%",
-  "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-23",
+  "url": "https://kavimarketbrief.substack.com/p/market-brief-dec-24-2026-a-three",
   "what": "Le taux de l'État américain à 10 ans, référence mondiale. Quand il monte, les taux européens suivent souvent, et les fonds américains comparent leurs rendements immobiliers en Europe à ce niveau."
  }
 ]

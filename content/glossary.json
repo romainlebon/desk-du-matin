@@ -470,5 +470,13 @@
   "definition": "Quelques investisseurs réunis pour acheter un actif précis, choisi avant qu'ils apportent leur argent, dans une société créée pour l'occasion. Ils savent ce qu'ils achètent, mais ne sont pas diversifiés et ne sortent en pratique qu'à la revente. Selon la façon dont il est géré, un club deal peut être un FIA (fonds d'investissement alternatif), avec société de gestion et dépositaire obligatoires.",
   "example": "Dix investisseurs apportent 2 M€ chacun et la société emprunte 30 M€ pour acheter un immeuble de 50 M€. Si l'immeuble perd 10 % (5 M€), leur mise de 20 M€ en perd 25 %.",
   "theme": "vehicules"
+ },
+ {
+  "id": "valeur-d-expertise",
+  "date": "2026-12-28",
+  "term": "Valeur d'expertise",
+  "definition": "Prix auquel un expert indépendant estime qu'un immeuble se vendrait aujourd'hui, hors droits. C'est le point de départ de la valeur de réalisation, puis de la valeur de reconstitution d'un fonds.",
+  "example": "Loyer net de 3,0 M€ et taux de rendement de 5,00 % : 3,0 / 5,00 % = 60 M€. À 5,25 %, la valeur tombe à 57,1 M€, soit -4,8 %.",
+  "theme": "valeurs"
  }
 ]
