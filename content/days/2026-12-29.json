@@ -1,0 +1,167 @@
+{
+ "date": "2026-12-29",
+ "generatedAt": "2026-12-29T07:00:00+01:00",
+ "theme": {
+  "key": "valeurs",
+  "title": "Mardi : politique monétaire",
+  "week": 2,
+  "weekTitle": "Les valeurs"
+ },
+ "headline": "Fed : le marché voit une hausse en janvier à 85 %. Ce que l'inflation change à la valeur d'un immeuble",
+ "brief": "Hier, l'expert baissait sa valeur parce que le taux exigé montait. Aujourd'hui, on ajoute la pièce qui manquait : l'inflation. Un État qui paie 4,71 % et un immeuble qui rapporte 4,50 % ne se comparent pas directement, parce que le loyer est indexé et le coupon de l'OAT ne l'est pas. Encore faut-il que l'indexation suive les prix, et en ce moment elle ne les suit pas.",
+ "ratesComment": "Lundi, l'OAT 10 ans a fini à 4,71 % (+1 pb) et le Bund à 3,27 % (+1 pb). L'écart est à 144,1 pb, contre 143,6 jeudi. Les sources divergent un peu : Reuters voit le Bund à 3,25 %, en très légère baisse. Retenez que rien n'a vraiment bougé, dans un marché de fin d'année où peu de monde échange. Le Treasury américain a clôturé à 5,03 %, stable. L'Euribor 3 mois de lundi n'était pas encore publié ce matin sur notre source : le dernier connu est 2,971 %, le 24 décembre. Pour la réunion de la BCE en mars, le marché donne environ 50 % de chances à une nouvelle hausse selon Reuters, 60 % selon Trading Economics. Pour vous : l'OAT dépasse de 21 pb le haut de la fourchette du taux prime des bureaux du QCA (4,50 % fin septembre, JLL). Je vous présente cet écart chaque jour comme une prime de risque négative. C'est un raccourci, et le concept du jour le corrige.",
+ "agenda": [
+  {
+   "date": "2026-12-30",
+   "bank": "Fed",
+   "event": "Compte rendu de la réunion des 8 et 9 décembre, à 20 h heure de Paris",
+   "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+   "why": "Le marché attend déjà une hausse fin janvier. Cherchez ce que les membres disent de la suite : c'est ce qui peut faire bouger le Treasury à 10 ans, donc les taux européens."
+  },
+  {
+   "date": "2026-12-30",
+   "bank": "Conseil constitutionnel",
+   "event": "Décisions attendues sur le budget de l'État et celui de la Sécurité sociale pour 2027",
+   "url": "https://fr.headtopics.com/news/constitutionnalite-des-budgets-2027-le-conseil-91096782",
+   "why": "La date, inconnue hier, est maintenant annoncée pour mercredi (BFMTV). Onze recours ont été déposés. Une censure large relancerait la question du budget, et l'écart OAT-Bund y serait sensible."
+  },
+  {
+   "date": "2027-01-06",
+   "bank": "Eurostat",
+   "event": "Première estimation de l'inflation de décembre en zone euro",
+   "url": "https://www.ecb.europa.eu/press/calendars/statscal/ges/html/sthicp.fr.html",
+   "why": "Elle était de 3,7 % en novembre. Avec un taux de dépôt à 2,75 %, le taux réel de la BCE est donc encore négatif, d'environ 1 point. C'est l'argument de ceux qui veulent une hausse de plus."
+  },
+  {
+   "date": "2027-02-04",
+   "bank": "BCE",
+   "event": "Première réunion de politique monétaire de 2027",
+   "url": "https://sandman-research.com/taux/decision-bce-communique",
+   "why": "Le marché attend une pause, comme Yannis Stournaras l'a dit le 24 décembre. La vraie question porte sur la réunion suivante, le 18 mars, avec de nouvelles prévisions d'inflation."
+  }
+ ],
+ "news": [
+  {
+   "tag": "Banques centrales",
+   "source": "Seoul Economic Daily, d'après CME FedWatch",
+   "published": "2026-12-28",
+   "title": "Fed : le marché donne 85 % de chances à une hausse dès janvier",
+   "url": "https://en.sedaily.com/world/2026/12/28/fed-seen-lifting-rates-in-january-for-first-time-in-21-years",
+   "summary": "La probabilité était de 65,5 % il y a un mois. La réunion a lieu les 26 et 27 janvier. Une hausse de 25 pb porterait la fourchette à 4,25-4,50 %. Ce serait la première hausse décidée en janvier depuis 2006. L'inflation PCE hors énergie et alimentation était de 3,4 % en novembre, pour un objectif de 2 %.",
+   "why": "Une hausse attendue à 85 % est déjà en grande partie dans les prix. Ce qui ferait bouger les taux longs, c'est une surprise. Pour l'immobilier européen, le lien passe par l'arbitrage : un fonds américain qui touche 5,03 % par an sur dix ans sans risque de crédit demandera davantage pour acheter un immeuble à Paris."
+  },
+  {
+   "tag": "Transaction",
+   "source": "Property Forum ; Portfolio.hu",
+   "published": "2026-12-28",
+   "title": "Budapest : BIG achète 50 % du centre Etele Plaza, valorisé environ 300 M€",
+   "url": "https://www.property-forum.eu/news/big-enters-hungary-with-50-stake-in-budapests-etele-plaza/22802",
+   "summary": "Le groupe israélien BIG Shopping Centers entre en Hongrie en s'associant au vendeur, Futureal. Le centre, ouvert en 2021, compte environ 55 000 m². Le revenu net attendu est d'environ 21 M€ par an, soit un rendement d'environ 7 %. La dette passera à environ 180 M€. Futureal complète le revenu s'il n'atteint pas 21 M€, dans la limite de 2 M€ par an jusqu'à fin 2030. La signature finale est prévue avant fin mars 2027.",
+   "why": "Regardez la garantie, pas seulement le rendement. Si le centre ne gagne en réalité que 19 M€, un acheteur au même rendement de 7 % ne paierait que 19 / 7 % = 271 M€, soit 29 M€ de moins. La garantie compense le revenu manquant jusqu'en 2030, pas cette perte de valeur ensuite. Quand un vendeur garantit un loyer, calculez toujours la valeur avec et sans la garantie."
+  },
+  {
+   "tag": "Fonds",
+   "source": "La Centrale des SCPI",
+   "published": "2026-12-28",
+   "title": "29 SCPI n'avaient aucune part en attente de retrait fin septembre",
+   "url": "https://www.centraledesscpi.com/article/scpi-sans-part-en-attente-de-retrait-2027",
+   "summary": "Le site a relevé la liste, non exhaustive, dans les bulletins du troisième trimestre. On y trouve entre autres quatre SCPI de Corum, Iroko Zen, Transitions Europe et Comète. Pour l'ensemble du marché, 2,06 Md€ de parts attendent un acheteur, soit 2,6 % de la capitalisation. Comète a collecté 116,5 M€ sur le trimestre, pour 0,55 M€ de retraits.",
+   "why": "Zéro part en attente ne prouve pas que les immeubles se vendraient bien. Cela montre que les nouveaux souscripteurs suffisent à rembourser ceux qui sortent. Si la collecte s'arrête, la file peut se former. Autre point : une part de Comète s'achète 250 € et se revend 225 €. Il faut donc que le prix monte de 11,1 % (250 / 225) pour récupérer sa mise, hors dividendes. Le site vend des SCPI : lisez sa liste comme un point de départ, avec des chiffres de trois mois."
+  }
+ ],
+ "reading": {
+  "source": "Banque de France, L'Éco en bref, 2026",
+  "title": "Taux d'intérêt nominal et réel",
+  "url": "https://www.banque-france.fr/system/files/2026-08/826260%20Eco-en-bref%20Taux%20interet%20nominal%20reel.pdf",
+  "minutes": 10,
+  "section": "Le document entier, il est court. Lisez surtout « Quelques chiffres » et les deux exemples, côté emprunteur et côté prêteur. Gardez 5 minutes pour les questions.",
+  "why": "C'est la version la plus simple du concept du jour, écrite par une banque centrale. Elle montre qu'un taux élevé n'est pas forcément cher, et qu'un taux bas n'est pas forcément une bonne affaire.",
+  "questions": [
+   "Entre 1985 et 2025, le taux nominal des crédits à l'habitat en France est passé de 13,5 % à 3,15 %. De combien le taux réel a-t-il baissé, et pourquoi moins ?",
+   "Dans l'exemple du dépôt à 2 % avec 2 % d'inflation, que gagne vraiment l'épargnant ?",
+   "Reprenez le calcul pour un emprunteur immobilier qui paie 4,77 % (Euribor à 2,971 % + marge de 1,80 %, hypothèse) avec 2,8 % d'inflation. Quel est son taux réel ? Et si ses loyers n'augmentent que de 1,28 % ?"
+  ]
+ },
+ "concept": {
+  "term": "Taux réel",
+  "definition": "Le taux nominal est celui du contrat. Le taux réel est ce qu'il en reste une fois la hausse des prix retirée : taux réel = taux nominal - inflation, en première approximation. Il dit ce que vous gagnez en pouvoir d'achat. Une OAT classique verse un coupon fixe, donc l'inflation le ronge chaque année. Un loyer de bureau est indexé, en général sur l'ILAT, l'indice des loyers des activités tertiaires publié par l'INSEE. C'est pour cela qu'un investisseur accepte parfois un rendement immobilier inférieur à l'OAT : il compte sur la hausse des loyers pour combler l'écart.",
+  "example": "OAT à 4,71 % et inflation française de 2,8 % en novembre (INSEE) : taux réel d'environ 1,9 %. Côté immeuble, le meilleur bureau du QCA rapporte 4,50 % la première année. Si le loyer suit l'ILAT, à +1,28 % sur un an au troisième trimestre 2026 (INSEE, 16 décembre), et si le taux de rendement ne bouge pas, l'investisseur gagne environ 4,50 + 1,28 = 5,78 % par an. C'est 107 pb de plus que l'OAT, alors que la comparaison directe donnait -21 pb.",
+  "pitfall": "L'indexation n'est pas l'inflation. Avec un ILAT à +1,28 % et des prix à +2,8 %, le loyer monte en euros mais perd environ 1,5 % de pouvoir d'achat en un an. Dire « l'immobilier protège de l'inflation » sans regarder l'indice du bail est donc faux en ce moment. Deuxième piège : l'inflation du mois dernier n'est pas celle des dix prochaines années. Pour une OAT à 10 ans, c'est l'inflation attendue sur dix ans qui compte, et personne ne la connaît."
+ },
+ "exercise": {
+  "prompt": "Un immeuble de bureaux fictif rapporte 2,25 M€ de loyer net et s'affiche à 50 M€. OAT 10 ans : 4,71 %. Inflation : 2,8 %. ILAT : +1,28 % par an. 1) Quel est le taux réel de l'OAT, en calcul simple puis exact ? 2) Quel sera le loyer l'an prochain, et combien manque-t-il pour suivre l'inflation ? 3) Un acheteur veut gagner 150 pb de plus que l'OAT, en comptant l'indexation à 1,28 % chaque année. Quel prix peut-il payer ? 4) Même exigence, mais il suppose une indexation à 2,8 %. Que devient le prix, et que faut-il en penser ?",
+  "hint": "Calcul exact du taux réel : (1 + taux) / (1 + inflation) - 1. Pour les 3 et 4 : rendement de départ exigé = gain total voulu - hausse annuelle du loyer, puis valeur = loyer / rendement de départ.",
+  "solution": "1) Simple : 4,71 - 2,8 = 1,91 %. Exact : 1,0471 / 1,028 - 1 = 1,86 %. L'écart est faible, la version simple suffit à l'oral. 2) Loyer indexé : 2,25 x 1,0128 = 2,279 M€. Pour suivre l'inflation : 2,25 x 1,028 = 2,313 M€. Il manque environ 34 000 €. 3) Gain voulu : 4,71 + 1,50 = 6,21 %. Rendement de départ exigé : 6,21 - 1,28 = 4,93 %. Prix : 2,25 / 4,93 % = 45,6 M€, soit -8,7 % par rapport aux 50 M€ affichés. À 50 M€, il ne gagnerait que 4,50 + 1,28 = 5,78 %, soit 107 pb au-dessus de l'OAT. 4) Rendement de départ : 6,21 - 2,80 = 3,41 %. Prix : 2,25 / 3,41 % = 66,0 M€, soit +32 % par rapport au prix affiché et +45 % par rapport à la question 3. L'immeuble est le même, seule l'hypothèse a changé, de 1,52 point. Méfiez-vous donc d'un vendeur qui suppose une forte indexation pour toujours : demandez-lui l'indice du bail et son niveau réel. Ce calcul est une version simplifiée, dite de Gordon-Shapiro. Il suppose un loyer qui monte au même rythme sans fin, sans locataire qui part, ni travaux, ni frais d'acquisition."
+ },
+ "quiz": [
+  {
+   "q": "L'inflation est de 2,8 % et l'ILAT progresse de 1,28 % sur un an. Que se passe-t-il pour un loyer de bureau indexé sur l'ILAT ?",
+   "options": [
+    "Il monte de 2,8 %, comme les prix",
+    "Il baisse de 1,5 % en euros",
+    "Il monte en euros mais perd du pouvoir d'achat",
+    "Il ne bouge pas avant la fin du bail"
+   ],
+   "answer": 2,
+   "explain": "Le loyer gagne 1,28 % en euros. Les prix montent de 2,8 %, donc son pouvoir d'achat recule d'environ 1,5 % (1,0128 / 1,028 - 1). Le bail suit son indice, pas l'inflation.",
+   "theme": "baux",
+   "review": false
+  },
+  {
+   "q": "Le taux de dépôt de la BCE est de 2,75 % et l'inflation de la zone euro de 3,7 % (novembre 2026). Quel est le taux réel, en calcul simple ?",
+   "options": [
+    "-0,95 %",
+    "+0,95 %",
+    "+6,45 %",
+    "+2,75 %"
+   ],
+   "answer": 0,
+   "explain": "2,75 - 3,7 = -0,95 %. L'argent placé à ce taux perd du pouvoir d'achat, malgré trois hausses en 2026. Un taux nominal qui monte ne suffit donc pas à dire que la politique monétaire est sévère.",
+   "theme": "monetaire",
+   "review": false
+  },
+  {
+   "q": "Un immeuble rapporte 1,0 M€ net. L'acheteur veut 6,5 % par an et attend +1,5 % de loyer par an. Il révise cette hausse à +1,0 %. Que devient sa valeur ?",
+   "options": [
+    "Elle baisse de 0,5 %",
+    "Elle ne change pas, le loyer actuel est le même",
+    "Elle monte de 10 %",
+    "Elle baisse de 9,1 %"
+   ],
+   "answer": 3,
+   "explain": "Avant : 1,0 / (6,5 - 1,5) % = 20,0 M€. Après : 1,0 / (6,5 - 1,0) % = 18,2 M€, soit -9,1 %. Un demi-point de croissance en moins a le même effet qu'un demi-point de rendement exigé en plus.",
+   "theme": "valeurs",
+   "review": false
+  },
+  {
+   "q": "Révision. Un immeuble se vend 64,2 M€ droits inclus, avec 7 % de frais. L'expertise est de 61 M€ hors droits. Comment s'est faite la vente ?",
+   "options": [
+    "5,2 % au-dessus de l'expertise",
+    "1,6 % sous l'expertise",
+    "Au prix exact de l'expertise",
+    "2,1 % sous l'expertise"
+   ],
+   "answer": 1,
+   "explain": "Il faut d'abord passer hors droits : 64,2 / 1,07 = 60,0 M€. Puis 60 / 61 - 1 = -1,6 %. Comparer 64,2 à 61 donne +5,2 % et fait croire à une bonne vente. Faire 64,2 x 0,93 = 59,7 M€ donne -2,1 %, l'autre erreur classique.",
+   "theme": "valeurs",
+   "review": true
+  },
+  {
+   "q": "Révision. Une foncière a une dette égale à 40 % de la valeur de ses immeubles. L'expert baisse les immeubles de 6 %. De combien recule l'actif net ?",
+   "options": [
+    "6 %",
+    "2,4 %",
+    "10 %",
+    "15 %"
+   ],
+   "answer": 2,
+   "explain": "Pour 100 M€ d'immeubles et 40 M€ de dette, l'actif net est de 60 M€. Il perd 6 M€, soit 6 / 60 = 10 %. La dette ne baisse pas. L'erreur à 15 % vient de 6 / 40 : on a divisé par la dette au lieu de l'actif net.",
+   "theme": "dette",
+   "review": true
+  }
+ ],
+ "pitch": null,
+ "case": null,
+ "test": false,
+ "takeaway": "Ne comparez pas un rendement immobilier à l'OAT sans parler d'indexation. Demandez quel indice est dans le bail, combien il a donné sur un an, et si le prix suppose qu'il fera mieux."
+}

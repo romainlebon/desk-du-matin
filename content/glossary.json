@@ -478,5 +478,13 @@
   "definition": "Prix auquel un expert indépendant estime qu'un immeuble se vendrait aujourd'hui, hors droits. C'est le point de départ de la valeur de réalisation, puis de la valeur de reconstitution d'un fonds.",
   "example": "Loyer net de 3,0 M€ et taux de rendement de 5,00 % : 3,0 / 5,00 % = 60 M€. À 5,25 %, la valeur tombe à 57,1 M€, soit -4,8 %.",
   "theme": "valeurs"
+ },
+ {
+  "id": "taux-reel",
+  "date": "2026-12-29",
+  "term": "Taux réel",
+  "definition": "Taux d'intérêt une fois l'inflation retirée : environ taux nominal (celui du contrat) moins inflation. Il mesure ce que l'argent placé rapporte vraiment en pouvoir d'achat. Pour un immeuble, l'équivalent est de comparer l'indexation des loyers à l'inflation.",
+  "example": "OAT 10 ans à 4,71 % (28 décembre 2026) et inflation française de 2,8 % (novembre 2026, INSEE) : taux réel d'environ 4,71 - 2,8 = 1,9 %.",
+  "theme": "monetaire"
  }
 ]
