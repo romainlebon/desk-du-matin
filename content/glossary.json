@@ -486,5 +486,13 @@
   "definition": "Taux d'intérêt une fois l'inflation retirée : environ taux nominal (celui du contrat) moins inflation. Il mesure ce que l'argent placé rapporte vraiment en pouvoir d'achat. Pour un immeuble, l'équivalent est de comparer l'indexation des loyers à l'inflation.",
   "example": "OAT 10 ans à 4,71 % (28 décembre 2026) et inflation française de 2,8 % (novembre 2026, INSEE) : taux réel d'environ 4,71 - 2,8 = 1,9 %.",
   "theme": "monetaire"
+ },
+ {
+  "id": "valeur-comptable",
+  "date": "2026-12-30",
+  "term": "Valeur comptable",
+  "definition": "Valeur inscrite au bilan du fonds, fondée sur le prix payé à l'achat. Dans une SCPI, elle ne suit ni les hausses ni les baisses d'expertise. L'écart entre l'expertise et le bilan est la plus-value latente (ou moins-value latente) : un gain ou une perte pas encore encaissé.",
+  "example": "Épargne Foncière au 31 décembre 2025 (rapport annuel) : immeubles et titres inscrits 4 716,6 M€, expertisés 3 985,7 M€, soit une moins-value latente de 730,9 M€ (-15,5 %).",
+  "theme": "valeurs"
  }
 ]

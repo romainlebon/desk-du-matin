@@ -1,0 +1,160 @@
+{
+ "date": "2026-12-30",
+ "generatedAt": "2026-12-30T07:00:00+01:00",
+ "theme": {
+  "key": "valeurs",
+  "title": "Mercredi : valorisation",
+  "week": 2,
+  "weekTitle": "Les valeurs"
+ },
+ "headline": "Épargne Foncière a vendu 25 % au-dessus du bilan, et 0,7 % sous l'expertise : les deux sont vrais",
+ "brief": "En 2025, cette SCPI a cédé 39 actifs. Au bilan, c'est un gain de 35,7 M€. Face à l'expert, c'est 1,3 M€ de moins que prévu. La différence vient du point de comparaison. Aujourd'hui, on ajoute la valeur la plus ancienne de l'escalier, la valeur comptable, et vous passez du bilan au prix de la part avec les vrais chiffres du rapport annuel.",
+ "ratesComment": "Mardi, l'OAT 10 ans a fini à 4,76 % (+5 pb), son plus haut depuis le 24 novembre. Le Bund finit à 3,32 % (+5 pb). Les deux pays montent ensemble, donc l'écart ne bouge presque pas : 143,7 pb, contre 144,1 lundi. Cette fois, le mouvement n'est pas français. Le Treasury américain a pris environ 4 pb, à 5,07 %. Investing.com l'explique par une inflation américaine qui reste élevée et par l'attente de nouvelles hausses de la Fed. Les sources divergent sur les niveaux : Trading Economics donne le Bund à 3,28 % et l'OAT à 4,71 %, sans doute relevés à une autre heure. L'Euribor 3 mois de lundi est à 2,972 % (+0,1 pb) ; celui de mardi n'était pas encore publié ce matin. Pour vous : l'OAT dépasse de 26 pb le haut de la fourchette du taux prime des bureaux du QCA (4,50 % fin septembre, JLL). Mardi, vous avez vu pourquoi cet écart ne suffit pas : il faut y ajouter l'indexation du loyer.",
+ "agenda": [
+  {
+   "date": "2026-12-30",
+   "bank": "Conseil constitutionnel",
+   "event": "Décisions sur le budget de l'État et celui de la Sécurité sociale pour 2027",
+   "url": "https://lejdf.fr/budgets-2027-le-conseil-constitutionnel-statue-mercredi-1e502a/",
+   "why": "Onze recours ont été déposés, un record. Les deux textes doivent être publiés avant le 31 décembre. Surveillez l'écart OAT-Bund après la décision : c'est lui qui réagirait à une censure large, plus que le niveau de l'OAT."
+  },
+  {
+   "date": "2026-12-30",
+   "bank": "Fed",
+   "event": "Compte rendu de la réunion des 8 et 9 décembre, à 20 h heure de Paris",
+   "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+   "why": "Le Treasury est déjà monté avant la publication. Un texte plus dur que prévu pourrait pousser les taux européens dès demain matin."
+  },
+  {
+   "date": "2026-12-31",
+   "bank": "Euronext",
+   "event": "Demi-séance à Paris demain, Bourse fermée vendredi 1er janvier",
+   "url": "https://live.euronext.com/en/resources/trading-hours-holidays",
+   "why": "Peu d'échanges, donc des mouvements parfois exagérés. La clôture du 31 compte quand même : elle sert de référence à beaucoup de comptes annuels."
+  }
+ ],
+ "news": [
+  {
+   "tag": "Fonds",
+   "source": "MeilleureSCPI.com ; Idéal Investisseur pour les termes de la fusion",
+   "published": "2026-12-28",
+   "title": "La SCPI NewGen absorbe Vitality et double son nombre d'immeubles",
+   "url": "https://www.meilleurescpi.com/actualites/la-scpi-newgen-double-le-nombre-de-ses-actifs-en-fusionnant-avec-vitality/",
+   "summary": "La fusion, votée le 14 décembre, est effective depuis le 17. NewGen passe à six immeubles aux Pays-Bas et en Espagne, avec plus de 15 M€ de capitalisation et environ 700 associés. Le taux d'occupation financier est de 100 %, avec cinq locataires. Chaque part de Vitality donne 2,03 parts de NewGen. Selon Idéal Investisseur (26 novembre), les actifs apportés sont évalués à 6,30 M€, moins 0,28 M€ de dettes.",
+   "why": "Refaites le calcul. Apport net : 6,30 - 0,28 = 6,02 M€, soit environ 178 € pour chacune des 33 791 parts de Vitality. Or la part se souscrivait à 200 €. L'écart d'environ 11 % n'est pas une perte due à la fusion : l'apport se mesure sur l'actif net, alors que le prix de souscription contient des frais. Dans une fusion, regardez la parité, pas le prix affiché : 2,03 parts à 100 € font 203 €, très proche des 200 € de départ."
+  },
+  {
+   "tag": "Transaction",
+   "source": "MeilleureSCPI.com, d'après Iroko",
+   "published": "2026-12-29",
+   "title": "Iroko Atlas achète un retail park au Luxembourg pour 18,5 M€ hors droits",
+   "url": "https://www.meilleurescpi.com/actualites/la-scpi-iroko-atlas-investit-18-5-meur-dans-un-retail-park-au-luxembourg/",
+   "summary": "Le Borders Shopping Center, à Remerschen, compte 6 906 m² et 12 locataires, dont Delhaize, Action et Paul. Il a été livré en 2017. Le rendement acte en main annoncé est de 7,83 %, le loyer annuel d'environ 1,65 M€ et la durée moyenne ferme des baux de 4,7 ans. C'est la première acquisition de la SCPI dans le pays.",
+   "why": "Vérifiez toujours un rendement annoncé. Loyer sur prix hors droits : 1,65 / 18,48 = 8,9 %. Pour obtenir 7,83 % avec le même loyer, il faudrait un coût total de 1,65 / 7,83 % = 21,1 M€, soit 14 % de frais. C'est beaucoup. Il est possible que le taux soit calculé sur un loyer plus bas, après des charges non récupérées, mais l'article ne le dit pas. La bonne question à poser au vendeur est donc : quel loyer, et quels frais ?"
+  },
+  {
+   "tag": "Règles",
+   "source": "MeilleureSCPI.com, d'après l'ASPIM",
+   "published": "2026-12-28",
+   "title": "L'ASPIM veut séparer ce qui vient des loyers et ce qui vient des ventes",
+   "url": "https://www.meilleurescpi.com/actualites/l-aspim-renforce-la-transparence-financiere-des-scpi/",
+   "summary": "La méthode de l'association des fonds immobiliers est mise à jour en décembre 2026. À partir des comptes 2026, les SCPI publieront un résultat économique qui exclut les plus-values, avec un historique de cinq ans. Un tableau montrera aussi ce qui a fait varier la valeur du patrimoine : collecte, expertises, travaux, ventes, distributions. Le détail de la dette devient obligatoire. Première publication en 2027.",
+   "why": "Une SCPI fictive verse 50 € par part, dont 5 € viennent d'une plus-value de vente. Avec un prix de part de 1 000 €, elle affiche 5,0 %. Ses loyers n'en financent que 4,5 %. Les 5 € restants ne reviendront pas l'an prochain, sauf nouvelle vente. C'est ce que ce résultat permettra de voir, et c'est le lien avec le concept du jour : une plus-value dépend du prix auquel l'immeuble est inscrit au bilan."
+  }
+ ],
+ "reading": {
+  "source": "La Française REM, rapport annuel 2025 de la SCPI Épargne Foncière",
+  "title": "Rapport annuel 2025, les pages de valeurs et de ventes",
+  "url": "https://francescpi.com/scpi-de-rendement/epargne-fonciere/ra/epargne-fonciere-rapport-annuel-2025.pdf",
+  "minutes": 10,
+  "section": "Pages 4 à 6 (synthèse, chiffres clés, valeurs de la société), puis le tableau des ventes pages 12 et 13. Laissez le reste, il est long.",
+  "why": "Une seule page du rapport, la page 6, donne les trois valeurs l'une sous l'autre. C'est la première à ouvrir quand on étudie une SCPI. Le document est écrit par le gérant : les chiffres sont utiles, les commentaires défendent sa gestion.",
+  "questions": [
+   "Page 6 : comparez ligne à ligne la valeur comptable et la valeur de réalisation. Quelle ligne change à peine, et laquelle explique presque tout l'écart ?",
+   "Page 12 : trouvez la vente du Carré Feydeau. Le prix est-il au-dessus ou en dessous du bilan, et de l'expertise ?",
+   "Quelle part des surfaces vendues était vide ? Qu'est-ce que cela change à votre lecture des prix ?"
+  ]
+ },
+ "concept": {
+  "term": "Valeur comptable et plus-value latente",
+  "definition": "La valeur comptable est celle du bilan : ce que le fonds a payé, pas ce que l'immeuble vaut aujourd'hui. Dans une SCPI, les règles comptables n'amortissent pas les immeubles et ne baissent pas leur valeur quand l'expertise recule, sauf destruction physique importante (règlement de l'Autorité des normes comptables, article 131-33). Le chiffre reste donc figé pendant des années. L'écart avec l'expertise s'appelle une plus-value latente si l'expertise est plus haute, une moins-value latente si elle est plus basse. Latente veut dire : pas encore encaissée, seule une vente la rend réelle.",
+  "example": "Corum Origin a vendu deux magasins loués à Metro, à Modène et Vintimille, pour 23 M€, selon MeilleureSCPI.com (24 décembre). Le gain est de 3,8 M€ avant frais. Le prix d'achat de 2017 était donc d'environ 23 - 3,8 = 19,2 M€, et la hausse de 3,8 / 19,2 = 20 %. Réparti sur neuf ans environ, cela fait 2,0 % par an, en plus des loyers : moins impressionnant que « 20 % ». La commission de vente prévue est de 5 % du prix, soit environ 1,15 M€. Il reste 2,65 M€ pour les associés, avant impôts.",
+  "pitfall": "« Vendu avec une plus-value » ne veut pas dire « bien vendu ». La plus-value mesure le chemin depuis l'achat. Pour juger la vente, comparez le prix hors droits à la dernière expertise. Deuxième piège : un gérant choisit ce qu'il vend. S'il cède les immeubles achetés il y a longtemps et bon marché, il affiche des gains pendant que le reste du patrimoine vaut moins que son prix d'achat. L'exercice en donne un cas réel."
+ },
+ "exercise": {
+  "prompt": "Épargne Foncière au 31 décembre 2025 (rapport annuel) : immeubles et titres au bilan 4 716,6 M€, valeur d'expertise des mêmes actifs 3 985,7 M€, autres actifs moins dettes -395,8 M€ au bilan et -389,1 M€ en valeur de marché, 6,1847 millions de parts. Ventes de 2025 : 39 actifs, inscrits au bilan pour 142,0 M€, expertisés 179,0 M€, vendus 177,7 M€. 1) Calculez la valeur comptable et la valeur de réalisation, en M€ puis par part. 2) Quelle est la moins-value latente sur les immeubles, en M€ et en % ? 3) Les ventes de 2025 sont-elles bonnes ? Comparez au bilan, puis à l'expertise. 4) Au 30 juin 2026, la valeur de reconstitution est tombée de 704,15 à 637,91 € par part, et le prix est toujours de 670 €. Où est le prix par rapport à la bande de 10 %, et de combien la reconstitution peut-elle encore baisser avant qu'il en sorte ?",
+  "hint": "Pour la 1, immeubles + autres actifs nets (qui sont négatifs), puis divisez par le nombre de parts. Pour la 4, la limite est atteinte quand la reconstitution vaut 670 / 1,10.",
+  "solution": "1) Comptable : 4 716,6 - 395,8 = 4 320,8 M€, soit 698,6 € par part. Réalisation : 3 985,7 - 389,1 = 3 596,6 M€, soit 581,5 € par part. L'écart est de 117 € par part, -16,8 %. 2) 3 985,7 - 4 716,6 = -730,9 M€, soit -730,9 / 4 716,6 = -15,5 %. Presque tout l'écart entre les deux valeurs vient de là. 3) Face au bilan : 177,7 - 142,0 = +35,7 M€, soit +25,1 %. Face à l'expertise : 177,7 / 179,0 - 1 = -0,7 %. Les ventes se sont donc faites au prix de l'expert, ni mieux ni moins bien, ce qui est rassurant sur ces expertises. Mais les actifs vendus valaient 26 % de plus que leur bilan, alors que ceux qui restent valent 15,5 % de moins. Les 35,7 M€ de gains ne disent donc rien de l'état du reste. Une exception dans la liste : le Carré Feydeau, à Paris 2e, inscrit 14,2 M€, expertisé 12,9 M€, vendu 12,5 M€, soit -12,1 % face au bilan et -3,3 % face à l'expertise. 4) Fin 2025 : 670 / 704,15 - 1 = -4,8 %. Fin juin 2026 : 670 / 637,91 - 1 = +5,0 %. Le prix n'a pas bougé d'un euro, mais il est passé de sous la reconstitution à au-dessus. Il reste dans la bande. Seuil : 670 / 1,10 = 609,09 €, soit 609,09 / 637,91 - 1 = -4,5 %. Au premier semestre, la reconstitution a perdu 9,4 %. Une deuxième baisse de cette taille sortirait donc le prix de la bande. C'est un calcul, pas une prévision : la valeur de fin 2026 n'est pas encore publiée. L'erreur fréquente est de prendre 698,6 € de valeur comptable et de croire que le prix de 670 € est une bonne affaire."
+ },
+ "quiz": [
+  {
+   "q": "Une SCPI a acheté un immeuble 20 M€. L'expert l'estime à 30 M€. Elle le vend 29 M€ hors droits. Que faut-il dire ?",
+   "options": [
+    "Une mauvaise affaire, la SCPI perd 1 M€ sur son achat",
+    "Un gain de 9 M€ sur l'achat, mais une vente 3,3 % sous l'expertise",
+    "Un gain de 45 %, donc une vente au-dessus du marché",
+    "Un gain de 10 M€, égal à la plus-value latente"
+   ],
+   "answer": 1,
+   "explain": "Face au bilan : 29 - 20 = +9 M€, soit +45 %. Face à l'expertise : 29 / 30 - 1 = -3,3 %. Le premier chiffre raconte l'histoire depuis l'achat, le second juge la vente.",
+   "theme": "valeurs",
+   "review": false
+  },
+  {
+   "q": "Une SCPI vend exactement au prix de l'expertise, 30 M€, un immeuble inscrit au bilan pour 20 M€. Hors frais et impôts, que devient sa valeur de réalisation ?",
+   "options": [
+    "Elle monte de 10 M€",
+    "Elle baisse de 30 M€",
+    "Elle monte de 30 M€",
+    "Elle ne change pas"
+   ],
+   "answer": 3,
+   "explain": "La valeur de réalisation comptait déjà l'immeuble pour 30 M€. Il est remplacé par 30 M€ d'argent. C'est la valeur comptable qui monte de 10 M€, parce que le gain y entre au moment de la vente.",
+   "theme": "valeurs",
+   "review": false
+  },
+  {
+   "q": "Au bilan, les immeubles d'une SCPI valent 500 M€. L'expert les estime à 440 M€. Les dettes nettes sont de 100 M€ et il y a 4 millions de parts. Quelle est la valeur de réalisation par part ?",
+   "options": [
+    "85 €",
+    "100 €",
+    "110 €",
+    "125 €"
+   ],
+   "answer": 0,
+   "explain": "(440 - 100) / 4 = 85 €. À 100 €, vous avez utilisé le bilan (500 - 100) : c'est la valeur comptable. À 110 €, vous avez oublié la dette. À 125 €, les deux erreurs à la fois.",
+   "theme": "valeurs",
+   "review": false
+  },
+  {
+   "q": "Révision. Un immeuble rapporte 2,25 M€. L'acheteur veut l'OAT + 150 pb et compte 1,28 % d'indexation par an. L'OAT passe de 4,71 à 4,76 %. Que devient le prix qu'il peut payer ?",
+   "options": [
+    "-0,05 %",
+    "-5 %",
+    "-1,0 %",
+    "Il ne change pas, le loyer est le même"
+   ],
+   "answer": 2,
+   "explain": "Avant : 4,71 + 1,50 - 1,28 = 4,93 %, soit 2,25 / 4,93 % = 45,6 M€. Après : 4,98 %, soit 45,2 M€. La baisse est de 1,0 %. Un mouvement d'une seule journée sur l'OAT coûte ici environ 0,5 M€, si l'acheteur le répercute en entier.",
+   "theme": "taux",
+   "review": true
+  },
+  {
+   "q": "Révision. Un vendeur annonce 7,00 % de rendement acte en main, avec 1,4 M€ de loyer et 7 % de frais. Quel est le rendement sur le prix hors droits ?",
+   "options": [
+    "6,5 %",
+    "7,0 %",
+    "7,5 %",
+    "14,0 %"
+   ],
+   "answer": 2,
+   "explain": "Coût total : 1,4 / 7,00 % = 20,0 M€. Prix hors droits : 20,0 / 1,07 = 18,7 M€. Rendement : 1,4 / 18,7 = 7,5 %. Le prix hors droits est plus bas, donc le rendement est plus haut. Répondre 6,5 %, c'est diviser le taux au lieu du prix.",
+   "theme": "rendements",
+   "review": true
+  }
+ ],
+ "pitch": null,
+ "case": null,
+ "test": false,
+ "takeaway": "Le bilan dit ce qu'on a payé, l'expertise dit ce que ça vaut. Quand un gérant annonce une plus-value, demandez deux choses : le prix face à la dernière expertise, et ce que valent les immeubles qui restent."
+}
