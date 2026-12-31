@@ -1,0 +1,160 @@
+{
+ "date": "2026-12-31",
+ "generatedAt": "2026-12-31T07:00:00+01:00",
+ "theme": {
+  "key": "valeurs",
+  "title": "Jeudi : marché de l'investissement",
+  "week": 2,
+  "weekTitle": "Les valeurs"
+ },
+ "headline": "Le siège londonien de Penguin : payé 177,5 M£ en 2021, affiché à 138 M£ en 2026",
+ "brief": "Même immeuble, même surface, même locataire principal, et 22 % de moins au pied carré. Le prix au m² est le chiffre que tout le monde cite dans une transaction, et celui qu'on compare le plus mal. Aujourd'hui, vous apprenez à le corriger avant de le comparer, puis à vérifier le résultat avec le loyer.",
+ "ratesComment": "Mercredi, l'OAT 10 ans a fini à 4,75 % (-1 pb) et le Bund à 3,30 % (-2 pb). L'écart monte à 145,1 pb, contre 143,7 mardi : aucune clôture de décembre n'était aussi haute. Le Conseil constitutionnel a pourtant validé l'essentiel du budget 2027, donc la décision n'a pas suffi à resserrer l'écart. Les sources divergent encore : Reuters voyait mercredi l'OAT en hausse à 4,74 %, après une base plus basse la veille. Retenez le niveau, pas le sens d'un mouvement aussi petit. Le Treasury américain est à 5,09 % (+2 pb), après un compte rendu de la Fed où presque tous les membres jugent d'autres hausses probablement nécessaires. L'Euribor 3 mois de mardi est à 2,952 % (-2 pb) ; celui de mercredi n'était pas encore publié. En Espagne, l'inflation recule à 3,5 % en décembre, contre 4 % en novembre. Le bilan du mois, depuis le 30 novembre : OAT +10 pb, Bund +4 pb, écart +6 pb. Pour vous : l'OAT dépasse de 25 pb le haut de la fourchette du taux prime des bureaux du QCA (4,50 % fin septembre, JLL), une comparaison à faire sans oublier l'indexation du loyer.",
+ "agenda": [
+  {
+   "date": "2026-12-31",
+   "bank": "Euronext",
+   "event": "Demi-séance à Paris aujourd'hui, Bourse fermée demain 1er janvier",
+   "url": "https://live.euronext.com/en/resources/trading-hours-holidays",
+   "why": "La clôture du 31 décembre sert de référence à beaucoup de comptes annuels. C'est aussi la date à laquelle la plupart des SCPI arrêtent leurs valeurs : les expertises publiées au printemps parleront du marché d'aujourd'hui."
+  },
+  {
+   "date": "2027-01-06",
+   "bank": "Eurostat",
+   "event": "Première estimation de l'inflation de décembre en zone euro",
+   "url": "https://www.ecb.europa.eu/press/calendars/statscal/ges/html/sthicp.fr.html",
+   "why": "Elle était de 3,7 % en novembre. Le recul espagnol publié hier va dans le sens d'une baisse, mais un seul pays ne fait pas la zone euro."
+  },
+  {
+   "date": "2027-01-27",
+   "bank": "Fed",
+   "event": "Décision de politique monétaire, réunion des 26 et 27 janvier",
+   "url": "https://finance.yahoo.com/economy/policy/articles/fed-minutes-signal-more-rate-195000910.html",
+   "why": "Le compte rendu publié hier montre que deux membres auraient préféré 50 pb en décembre. Une nouvelle hausse est déjà largement attendue : c'est l'ampleur et la suite qui peuvent surprendre."
+  }
+ ],
+ "news": [
+  {
+   "tag": "Transaction",
+   "source": "CoStar ; Savills et Irish Times pour la vente de 2021",
+   "published": "2026-12-30",
+   "title": "Londres : Kennedy Wilson vend le siège de Penguin, affiché à 138 M£",
+   "url": "https://www.costar.com/article/2014087478/private-equity-group-books-first-acquisition-with-penguins-london-hq",
+   "summary": "One Embassy Gardens, à Nine Elms, compte 156 000 pieds carrés de bureaux, soit environ 14 500 m². L'acheteur est Veltar Capital Partners, une société d'investissement londonienne tout juste créée, dont c'est la première acquisition. Kennedy Wilson avait payé l'immeuble 177,5 M£ en juin 2021, avec un rendement de 4,5 % (Savills). CoStar donne le prix demandé, 138 M£, pas le prix signé.",
+   "why": "Au pied carré : 177,5 M£ / 156 000 = 1 138 £ en 2021, contre 138 M£ / 156 000 = 885 £ demandés, soit -22 %. Deux explications à vérifier. D'abord le rendement : à revenu inchangé (4,5 % x 177,5 = 8,0 M£), 138 M£ correspondent à 5,8 %. Ensuite le bail : il restait 8,3 ans à Penguin en juin 2021, donc un peu moins de 3 ans aujourd'hui s'il n'a pas été renouvelé, ce que l'article visible ne dit pas. Un bail qui raccourcit fait baisser le prix au m² sans que le quartier y soit pour rien."
+  },
+  {
+   "tag": "Fonds",
+   "source": "MeilleureSCPI.com",
+   "published": "2026-12-30",
+   "title": "La SCPI Remake Kross achète trois actifs pour 11,8 M€, en Italie et à Manchester",
+   "url": "https://www.meilleurescpi.com/actualites/scpi-remake-kross-11-8-meur-investis-dans-trois-nouveaux-actifs/",
+   "summary": "Un magasin de bricolage de 6 686 m² à Cassola, en Vénétie : 7,7 M€ et 7,75 % de rendement, avec 20 ans de bail ferme. Une boutique Pret A Manger de 309 m² à Manchester : 2,3 M€ et 7,8 %, avec 3,5 ans fermes. Un immeuble d'enseignement de 508 m², à Manchester aussi : 1,8 M€ et 7,6 %, avec 14 ans fermes. Les prix sont acte en main, donc frais compris.",
+   "why": "Trois rendements presque identiques, trois risques différents. Entre 3,5 et 14 ans de bail ferme dans la même ville, l'écart n'est que de 20 pb. L'acheteur de la boutique parie donc que Pret restera, ou que l'emplacement se relouera vite au même loyer. Si la boutique restait vide un an, elle perdrait environ 0,18 M€ de loyer, soit 7,8 % du prix payé. Demandez toujours ce que rapporte l'immeuble le lendemain du départ du locataire."
+  },
+  {
+   "tag": "Marché",
+   "source": "Europe Business News, d'après Le Monde et l'annonce de CBRE",
+   "published": "2026-12-30",
+   "title": "Alsace : Huawei met en vente son usine neuve de Brumath, qui n'a jamais produit",
+   "url": "https://europe-business-news.com/30/12/2026/huawei-brumath-usine-a-vendre-alsace/",
+   "summary": "Le site compte 51 789 m² sur environ 8 hectares. Il a été livré en septembre 2025 et n'a jamais fabriqué un équipement. L'investissement est estimé entre 200 et 300 M€. L'annonce ne donne pas de prix, et le site ne peut pas être vendu par lots, selon Rue89 Strasbourg.",
+   "why": "Le coût n'est pas la valeur. Ici, il se situe entre 3 900 et 5 800 € par m². Mais un acheteur regarde ce que le bâtiment peut rapporter. Prenez une hypothèse d'école : 60 € de loyer par m² et par an, et 7 % de rendement. La valeur serait de 60 / 7 % = 857 € par m², soit environ 44 M€. Ces deux chiffres sont inventés pour le calcul, ce n'est pas une estimation du site. Ils montrent pourquoi un bâtiment conçu pour un seul usage peut se vendre très loin de son coût, et pourquoi les ventes comparables manquent."
+  }
+ ],
+ "reading": {
+  "source": "Direction de l'immobilier de l'État, Charte de l'évaluation du Domaine",
+  "title": "Comment l'État évalue un immeuble : la comparaison, puis le revenu",
+  "url": "https://collectivites-locales.gouv.fr/files/migration/charte_domaine_epr02.pdf",
+  "minutes": 10,
+  "section": "Pages 5 à 7 (la valeur vénale et le choix de la méthode), puis pages 20 à 23 (fiche 1 sur la comparaison, fiche 2 sur le revenu). Laissez le reste, qui concerne la procédure.",
+  "why": "Le Domaine est le service qui estime les immeubles pour l'État et les collectivités. Le document date de quelques années, mais la méthode n'a pas changé, et il la décrit étape par étape. Notez qu'il croise les méthodes, comme l'exercice du jour.",
+  "questions": [
+   "Page 5 : le document oppose la valeur, « probable mais non certaine », et le prix. Expliquez la différence avec le siège de Penguin.",
+   "Page 20 : pourquoi un immeuble vendu en bloc se vend-il en général moins cher au m² que les mêmes surfaces vendues lot par lot ?",
+   "Page 21 : que recommande le document pour un bien conçu pour un seul usage ? Appliquez-le à l'usine de Brumath."
+  ]
+ },
+ "concept": {
+  "term": "Méthode par comparaison (prix au m²)",
+  "definition": "Estimer un immeuble à partir des ventes récentes d'immeubles semblables. On divise chaque prix par la surface pour obtenir un prix au m², on corrige les différences, puis on applique le résultat à l'immeuble étudié. Il y a quatre corrections à faire à chaque fois : les frais (tout ramener hors droits), la date de la vente, l'état du bâtiment, et la situation locative (niveau du loyer, durée du bail, vide). Les experts la croisent avec la capitalisation du revenu, qui divise le loyer par un taux de rendement. Les deux sont liées : prix au m² = loyer au m² / taux de rendement.",
+  "example": "Les deux achats de Remake Kross à Manchester. La boutique : 2,3 M€ / 309 m² = 7 443 € par m². L'immeuble d'enseignement : 1,8 M€ / 508 m² = 3 543 € par m². La première coûte 2,1 fois plus cher au m². Regardez maintenant le loyer que ces prix impliquent : 7 443 x 7,8 % = 581 € par m² et par an, contre 3 543 x 7,6 % = 269 €. Le loyer est lui aussi 2,2 fois plus élevé. La boutique n'est donc pas plus chère pour un investisseur : elle rapporte plus par m², et le rendement est presque le même.",
+  "pitfall": "Comparer des prix au m² qui ne mesurent pas la même chose. Un prix acte en main contient les frais, un prix hors droits non : avec 7 % de frais, vous vous trompez de 7 % avant même de commencer. La surface aussi change de définition : la boutique de Manchester compte ses deux sous-sols dans les 309 m², alors qu'un m² de cave ne vaut pas un m² de vitrine. Et un pied carré n'est pas un mètre carré : il en faut 10,764 pour en faire un."
+ },
+ "exercise": {
+  "prompt": "Vous estimez un immeuble de bureaux fictif de 3 000 m², loué 330 € par m² et par an net. Trois ventes comparables, dans le même quartier. A : 2 500 m², 20,0 M€ hors droits, vendu le mois dernier, même état. B : 4 000 m², 35,952 M€ droits inclus (7 % de frais), vendu le mois dernier, entièrement rénové, alors que votre immeuble demande 600 € de travaux par m². C : 3 200 m², 27,2 M€ hors droits, même état, vendu il y a deux ans ; les prix ont baissé de 6 % depuis. 1) Calculez le prix au m² corrigé de chaque vente, puis la valeur de l'immeuble avec leur moyenne. 2) Quelle erreur faites-vous sans aucune correction ? 3) Calculez la valeur par le revenu, à 4,50 %. Pourquoi est-elle plus basse ? 4) Le vendeur demande 25,2 M€ droits inclus. Qu'en pensez-vous ?",
+  "hint": "Pour B, retirez d'abord les frais (divisez par 1,07), puis les travaux. Pour la 3, calculez le loyer au m² que suppose le prix trouvé en 1, et comparez-le à 330 €.",
+  "solution": "1) A : 20,0 M€ / 2 500 = 8 000 €. B : 35,952 / 1,07 = 33,6 M€ hors droits, soit 8 400 € par m², moins 600 € de travaux = 7 800 €. C : 27,2 M€ / 3 200 = 8 500 €, x 0,94 = 7 990 €. Moyenne : 7 930 € par m². Valeur : 7 930 x 3 000 = 23,8 M€ hors droits. 2) Prix bruts : 8 000, 8 988 et 8 500 €, moyenne 8 496 €. Valeur : 25,5 M€, soit 7,1 % de trop. Remarquez que les trois prix corrigés tiennent dans 200 €, alors que les prix bruts s'étalent sur près de 1 000 € : c'est le signe que les corrections vont dans le bon sens. 3) Loyer : 330 x 3 000 = 0,99 M€. Valeur : 0,99 / 4,50 % = 22,0 M€, soit 7 333 € par m². C'est 7,5 % de moins que par comparaison. À 4,50 %, un prix de 7 930 € suppose un loyer de 7 930 x 4,50 % = 357 €. Votre locataire paie 330 €, soit 7,5 % de moins. La comparaison donne donc la valeur d'un immeuble loué au marché, le revenu celle de l'immeuble avec son bail actuel. L'écart ne se rattrape qu'à la relocation ou au renouvellement, et sans garantie. 4) 25,2 / 1,07 = 23,6 M€ hors droits, soit environ 7 850 € par m². Le vendeur vous fait payer presque tout de suite le loyer de marché. Avec le loyer réel, vous touchez 0,99 / 23,55 = 4,20 % hors droits et 0,99 / 25,2 = 3,93 % acte en main. Le prix se défend seulement si le bail se termine bientôt et si vous croyez aux 357 €. Sinon, votre point de départ est 22,0 M€ hors droits, soit 23,5 M€ droits inclus."
+ },
+ "quiz": [
+  {
+   "q": "Un bureau londonien est affiché à 885 £ par pied carré. Combien cela fait-il par m² ?",
+   "options": [
+    "82 £",
+    "885 £",
+    "9 526 £",
+    "95 260 £"
+   ],
+   "answer": 2,
+   "explain": "Un m² contient 10,764 pieds carrés : 885 x 10,764 = 9 526 £. À 82 £, vous avez divisé au lieu de multiplier. Un m² est plus grand qu'un pied carré, donc il coûte plus cher.",
+   "theme": "valeurs",
+   "review": false
+  },
+  {
+   "q": "Un immeuble de 5 000 m² s'est vendu 42,8 M€ droits inclus, avec 7 % de frais. Quel prix au m² retenir pour le comparer à une expertise ?",
+   "options": [
+    "8 000 €",
+    "7 961 €",
+    "8 560 €",
+    "9 159 €"
+   ],
+   "answer": 0,
+   "explain": "Une expertise est hors droits. 42,8 / 1,07 = 40,0 M€, soit 8 000 € par m². À 8 560 €, vous avez gardé les frais. À 7 961 €, vous avez multiplié par 0,93 au lieu de diviser par 1,07.",
+   "theme": "valeurs",
+   "review": false
+  },
+  {
+   "q": "Deux commerces se vendent avec un rendement de 7,5 %. Le premier est loué 600 € par m², le second 300 €. Que peut-on dire ?",
+   "options": [
+    "Le premier est deux fois trop cher",
+    "Le second est une meilleure affaire, son prix au m² est plus bas",
+    "Ils ont le même prix au m², puisque le rendement est le même",
+    "Le premier vaut 8 000 € par m², le second 4 000 €, et le rendement ne les départage pas"
+   ],
+   "answer": 3,
+   "explain": "600 / 7,5 % = 8 000 € et 300 / 7,5 % = 4 000 €. L'écart de prix vient entièrement du loyer. Pour choisir, il faut regarder si chaque loyer est au niveau du marché, et combien d'années il est garanti.",
+   "theme": "rendements",
+   "review": false
+  },
+  {
+   "q": "Révision. Une SCPI a acheté un immeuble 50 M€. L'expert l'estime à 44 M€. Elle le vend 45 M€ hors droits. Que faut-il dire ?",
+   "options": [
+    "Une perte de 10 %, donc une vente ratée",
+    "Une perte de 5 M€ sur l'achat, mais une vente 2,3 % au-dessus de l'expertise",
+    "Un gain de 1 M€ sur l'achat",
+    "Une vente 10 % sous l'expertise"
+   ],
+   "answer": 1,
+   "explain": "Face au bilan : 45 - 50 = -5 M€, soit -10 %. Face à l'expertise : 45 / 44 - 1 = +2,3 %. La perte vient de la baisse du marché depuis l'achat. La vente, elle, s'est mieux passée que prévu.",
+   "theme": "valeurs",
+   "review": true
+  },
+  {
+   "q": "Révision. Un immeuble acheté 100 M€ avec 60 M€ de dette perd 22 % de sa valeur. La dette n'a pas été remboursée. Que devient la LTV ?",
+   "options": [
+    "60 %",
+    "46,8 %",
+    "82 %",
+    "76,9 %"
+   ],
+   "answer": 3,
+   "explain": "La LTV est la dette divisée par la valeur actuelle : 60 / 78 = 76,9 %. À 60 %, vous avez gardé le prix d'achat. À 82 %, vous avez ajouté 22 points. Il ne reste que 18 M€ aux investisseurs sur les 40 M€ de départ, soit -55 %.",
+   "theme": "dette",
+   "review": true
+  }
+ ],
+ "pitch": null,
+ "case": null,
+ "test": false,
+ "takeaway": "Un prix au m² ne se compare qu'après quatre corrections : frais, date, état, loyer. Ensuite, multipliez-le par le taux de rendement : si le loyer obtenu n'est pas celui du bail, cherchez pourquoi."
+}
